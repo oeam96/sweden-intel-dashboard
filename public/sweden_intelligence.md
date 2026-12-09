@@ -1,975 +1,1736 @@
 # Sweden Intelligence Report
-Generated: 2026-12-07T22:00:55.418040+01:00
+Generated: 2026-12-09T23:47:29.298993+01:00
 Window: last 14 days
 
-## Gigantiska MFF-smällen – går mot en förlust på 200 miljoner
+## Polisen mötte Malmöbor för att prata om våld i nära relationer
 **Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-Malmö FF går mot en ny gigantisk ekonomisk förlust på runt 200 miljoner kronor. Mer än dubbelt så mycket som förra årets rekordförlust. – Det är klart att det är en jätteutmaning, säger ordföranden Zlatko Rihter på måndagens medlemsmöte.
+Runt 2 000 hushåll i Malmö fick under onsdagen besök när polisen knackade dörr för att prata om våld i nära relationer. En storsatsning inför julen för att synliggöra våld i hemmet.  – Många gånger vet man inte att man är utsatt för brott, säger polisinspektör Melda Halilovic.
 
-[Read Full Article](https://www.sydsvenskan.se/sport/gigantiska-mff-smallen-gar-mot-en-forlust-200-miljoner/)
+[Read Full Article](https://www.sydsvenskan.se/malmo/polisen-motte-malmobor-for-att-prata-om-vald-i-nara-relationer/)
 
 ---
 
-## Tränarsvaret från BoIS: ”Inget vi är intresserade av”
+## Gyökeres nätade förgäves – Real vann galet möte
 **Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-Här bemöter nyckelpersonerna Mjällbys bekräftade intresse för Robin Asterhed. Samtidigt har en annan tränare gjort sitt i BoIS.
+Viktor Gyökeres gjorde mål för tredje Champions League-matchen i rad. Det räckte inte långt i ett galet stormöte mot Real Madrid. Spanjorerna vann med 4–2 i London.
 
-[Read Full Article](https://www.hd.se/sport/tranarsvaret-fran-bois-inget-vi-ar-intresserade-av/)
-
----
-
-## Så delar ni lika på ansvaret i jul – psykologens tre tips
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-En uppmärksammad sketch från amerikanska Saturday Night Live har väckt debatt om hur systrar ofta tar ett större lass, medan bröderna duckar familjeansvaret. Det är en bild som många även i Sverige känner igen – inte minst när familjens ansvar ska delas.  Enligt psykologen och jämställdhetsexperten Sandra Lindström är det ett mönster som även syns i Sverige – och som bekräftas av svensk forskning. – Satir och humor som lyckas sätta fingret på ett samhällsfenomen som den här sketchen väcker reaktioner. Kvinnor tar generellt ett större omsorgsansvar visar forskningen, säger Sandra Lindström. Allvarliga konsekvenser  Även om sketchen går att skratta åt, bottnar den i en verklighet med allvarliga konsekvenser för kvinnor – inte minst för deras hälsa, förklarar Lindström. – Att kvinnors omsorgsarbete sker obetalt på den så kallade fritiden är något som påverkar kvinnors hälsa. När vi pratar om den ojämställda stressen så är fyra av fem som blir sjukskrivna för utmattning kvinnor. Det finns först småbarnsåren, men sedan tar inte omsorgsarbetet slut utan då övergår det till att vi också ska ta omsorg om äldre anhöriga, säger Sandra Lindström. Inför högtider som julen ökar belastningen ofta ytterligare, förklarar Lindström. Hon nämner exempel där farmödrar ringer sonens fru, i stället för sonen, för att ordna julfirandet. – Kvinnor bär ofta ett större ansvar i rollen som familjens projektledare. Inför högtider som julen ökar belastningen ytterligare – och den tenderar att i högre grad hamna på kvinnors axlar. – Man brukar prata om fripassagerare i samhället, personer som åtnjuter den kollektiva nyttan, men inte bidrar själva. Tre konkreta tips för en rättvis jul Men att behöva tjata om hjälp kan vara frustrerande – samtidigt som det är minst lika ansträngande att bära hela ansvaret själv. Sandra Lindström har konkreta tips om hur man kan prata med en passiv familjemedlem.  Hon riktar särskilt råden till de ”brorsor” som undviker ansvaret och ”sakta backar ut” så fort det är dags att göra något. 1. Ett första steg är att inte vänta på att någon ska be om hjälp, utan att själv ta initiativ och ta ansvar. – Man kan ta egna initiativ till att säga: Hur ska vi fira en härlig jul så att ingen ska behöva gråta och vara sönderstressad på julafton? Hur kan vi göra och vad kan jag göra för att dela på den här bördan? 2. Sedan gäller det att sluta se sin insats som att man ”hjälper till” – och i stället ta ett eget, självständigt ansvar. – Sluta tänka på dig själv som någon som hjälper till. Det är något helt annat än att känna: Jag är lika ansvarig. Så börja ta ansvar. Se att det också är din roll att göra det. 3. För det tredje: Fundera över konsekvenserna av att inte ta ansvar – och vems arbete som möjliggör din fritid? – Om du har mer fritid än din sambo eller din syster. Fundera då på vems bekostnad det är som du får mer tid till att göra roliga saker som att ligga på soffan, och vänta på att julmaten ska serveras? De här frågorna är viktiga för att undvika en orättvis fördelning av ansvaret. När vi låter saker och ting bara rulla på blir resultatet ofta ojämställt – eftersom det fortfarande är normen, förklarar Sandtröm. – Vi behöver fundera på de här frågorna tillsammans med de omkring oss. Hur kan vi tillsammans fördela ansvaret så att det blir en härlig högtid för alla?
-
-[Read Full Article](https://www.tv4.se/artikel/6BB5x5bW44rNwU1DeKPvcN/sa-delar-ni-pa-ansvaret-i-jul)
+[Read Full Article](https://www.hd.se/sport/gyokeres-natade-forgaves-real-vann-galet-mote/)
 
 ---
 
-## Fick ingen varning – mobilen var för gammal
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Anna-Lena Karlsson satt och väntade på att det nya varningssystemet SE-Alert skulle ljuda i mobilen klockan 15 på måndagen. Men hon blev utan det högljudda tjutet – hennes Iphone var för gammal. – Jag förstår inte riktigt hur de har tänkt, säger hon.
-
-[Read Full Article](https://www.dn.se/sverige/fick-ingen-varning-mobilen-var-for-gammal/)
-
----
-
-## Tidigare HIF-spelaren hittad död – mord utreds
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Den tidigare Helsingborgsspelaren Thando Mngomeni har hittats död på en gata i Johannesburg, Sydafrika. Polisen misstänker mord, rapporterar BBC.
-
-[Read Full Article](https://www.dn.se/sport/tidigare-hif-spelaren-hittad-dod-mord-utreds/)
-
----
-
-## Opposition enad – vill hindra AFD från makt
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Högernationalistiska AFD:s storseger i valet i tyska Sachsen-Anhalt i september sände chockvågor genom Tyskland. Nu ställer sig Socialdemokraterna bakom Kristdemokraternas kandidat till posten som ministerpresident för att hindra AFD från makten.
-
-[Read Full Article](https://www.hd.se/varlden/opposition-enad-vill-hindra-afd-fran-makt/)
-
----
-
-## Opposition enad – vill hindra AFD från makt
+## Gyökeres nätade förgäves – Real vann galet möte
 **Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-Högernationalistiska AFD:s storseger i valet i tyska Sachsen-Anhalt i september sände chockvågor genom Tyskland. Nu ställer sig Socialdemokraterna bakom Kristdemokraternas kandidat till posten som ministerpresident för att hindra AFD från makten.
+Viktor Gyökeres gjorde mål för tredje Champions League-matchen i rad. Det räckte inte långt i ett galet stormöte mot Real Madrid. Spanjorerna vann med 4–2 i London.
 
-[Read Full Article](https://www.sydsvenskan.se/varlden/opposition-enad-vill-hindra-afd-fran-makt/)
-
----
-
-## Sverige tog andra raka – vände mot Tjeckien
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Sveriges innebandyherrar låg under två gånger om mot Tjeckien, men kunde vända till seger med 6–3 i VM. Blågult står nu på två raka segrar och toppar sin grupp.
-
-[Read Full Article](https://www.dn.se/sport/sverige-tog-andra-raka-vande-mot-tjeckien/)
+[Read Full Article](https://www.sydsvenskan.se/sport/gyokeres-natade-forgaves-real-vann-galet-mote/)
 
 ---
 
-## Trumps hot vid nedstängning: Tar hem soldater
+## Hjärnarp besegrade IBK Finn Lund
 **Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-USA:s president Donald Trump hotar att ta hem soldater från Europa och dra in Ukrainastödet om kongressen inte godkänner statsbudgeten den här veckan.
-
-[Read Full Article](https://www.hd.se/varlden/trumps-hot-vid-nedstangning-tar-hem-soldater/)
-
----
-
-## Trumps hot vid nedstängning: Tar hem soldater
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-USA:s president Donald Trump hotar att ta hem soldater från Europa och dra in Ukrainastödet om kongressen inte godkänner statsbudgeten den här veckan.
-
-[Read Full Article](https://www.sydsvenskan.se/varlden/trumps-hot-vid-nedstangning-tar-hem-soldater/)
-
----
-
-## Så dyrt blir det att gifta sig vid Stonehenge
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Nu ska giftassugna kunna säga ja till varandra vid det förhistoriska monumentet Stonehenge i sydvästra England. Men smakar det så kostar det.
-
-[Read Full Article](https://www.hd.se/varlden/sa-dyrt-blir-det-att-gifta-sig-vid-stonehenge/)
-
----
-
-## Så dyrt blir det att gifta sig vid Stonehenge
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Nu ska giftassugna kunna säga ja till varandra vid det förhistoriska monumentet Stonehenge i sydvästra England. Men smakar det så kostar det.
-
-[Read Full Article](https://www.sydsvenskan.se/varlden/sa-dyrt-blir-det-att-gifta-sig-vid-stonehenge/)
-
----
-
-## Tidigare HIF-spelare hittad död – polisen utreder mord
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Sydafrikanska fotbollsspelaren Thando Mngomeni, som spelade en och en halv säsong i Helsingborgs IF, hittades mördad invid en väg i Johannesburg på måndagen.
-
-[Read Full Article](https://www.hd.se/sport/tidigare-hif-spelare-hittad-dod-polisen-utreder-mord/)
-
----
-
-## Mytomspunna platsen öppnar nu för bröllop
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Vill du att ditt bröllop ska bli något extra? Och är du dessutom lite av en historienörd?
-
-[Read Full Article](https://www.svd.se/a/Ebp9qo/gift-dig-vid-stonehenge-for-200-000-kronor?utm_medium=rss)
-
----
-
-## MFF:s rekordsmäll: Backar med 200 miljoner kronor
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Storklubben Malmö FF förväntas göra en förlust på runt 200 miljoner kronor 2026. – Vi hade vi en alldeles för hög kostnadskostym när vi inledde året, säger ordföranden Zlatko Rihter.
-
-[Read Full Article](https://www.hd.se/sport/mff-s-rekordsmall-backar-med-200-miljoner-kronor/)
-
----
-
-## Underrättelselarm och bitcoin-ras – detta vet vi om AI-kryptokrisen
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Bitcoin rasar. Spionmyndigheter och AI-jättar varnar för brister i kryptering. Vad händer egentligen med artificiell intelligens och säkerheten på internet? DN:s Linus Larsson svarar på fyra frågor om kryptopaniken.
-
-[Read Full Article](https://www.dn.se/ekonomi/underrattelselarm-och-bitcoin-ras-detta-vet-vi-om-ai-kryptokrisen/)
-
----
-
-## Trump hotar att ta hem alla USA:s soldater
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-USA:s president Donald Trump hotar att ta hem soldater från Europa och dra in Ukrainastödet om…
-
-[Read Full Article](https://www.svd.se/a/aGPxm5/trumps-hot-vid-nedstangning-tar-hem-soldater?utm_medium=rss)
-
----
-
-## De politiska knivarna kommer regna i Israel
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Gadi Eisenkot får vara beredd på attack
-
-[Read Full Article](https://www.tv4.se/artikel/1IZnfcnsfhUzeYkPJfK5AT/de-politiska-knivarna-kommer-regna-i-israel)
-
----
-
-## HK Malmös succéspelare klar för dansk klubb
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Efter en strålande säsongsinledning står det nu klart att storskytten Colin Tönnesen är klar för nya utmaningar. 20-åringen lämnar HK Malmö efter säsongen för spel med danska TTH Holstebro.
-
-[Read Full Article](https://www.sydsvenskan.se/sport/hk-malmos-succespelare-klar-for-dansk-klubb/)
-
----
-
-## Jacob Lundström: Nej, jag går inte på Dramaten för att se fumliga amatörer
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-I uppsättningen av Roy Anderssons filmklassiker ”En kärlekshistoria” får två teaterbesökare spela huvudrollerna. De gör så gott de kan – men Dramatens publikfrieri är feltänkt i grunden, skriver DN:s Jacob Lundström.
-
-[Read Full Article](https://www.dn.se/kultur/jacob-lundstrom-nej-jag-gar-inte-pa-dramaten-for-att-se-fumliga-amatorer/)
-
----
-
-## Då börjar texten lukta sommarprat
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Har essäbegreppet urvattnats? Nja, genrens uppsving har fört med sig ett mer svårfångat problem.
-
-[Read Full Article](https://www.svd.se/a/ez8L2O/det-ar-de-daliga-essaernas-problem?utm_medium=rss)
-
----
-
-## Brattåsdömd släpps: ”Tyder på frikännande”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Den dömde 45-åringen i Brattåsfallet släpps ur häktet i väntan på hovrättsdomen.
-
-[Read Full Article](https://www.svd.se/a/oMAQxj/brattasfallet-45-aringen-slapps-fri-nytt-dna-spar-hittat?utm_medium=rss)
-
----
-
-## Även drottning Kristina var utbränd
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Hon var överansträngd, sov för lite, arbetade för mycket och åt oregelbundet och fel.
-
-[Read Full Article](https://www.svd.se/a/aGP7vO/aven-drottning-kristina-var-utbrand?utm_medium=rss)
-
----
-
-## Lokala C-toppen lämnar partiet: ”Enormt skadat förtroende”
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-När Centerpartiet sade ja till en Kristerssonregering lämnade Östersundstoppen Effie Kourlos posten som distriktsordförande. Nu lämnar hon partiet helt. Hon anser att C redan har gett SD inflytande. – Man måste vara sann mot sig själv och sin övertygelse, säger Kourlos.
-
-[Read Full Article](https://www.dn.se/sverige/lokala-c-toppen-lamnar-partiet-enormt-skadat-fortroende/)
-
----
-
-## DN Debatt. ”Låt inte dålig AI-kompetens förstöra svensk öppenhet”
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-DN DEBATT. Med artificiell intelligens kan några knapptryckningar räcka för att tvinga fram hundratals arbetstimmar på våra myndigheter. Vissa vill nu begränsa öppenheten, men det vore fel att montera ner offentlighetsprincipen. Höj i stället kraven på AI-mognad hos myndigheterna och ge medborgarna bättre verktyg, skriver forskarna Mattias Wiggberg och Olle Engdegård.
-
-[Read Full Article](https://www.dn.se/debatt/lat-inte-dalig-ai-kompetens-forstora-svensk-oppenhet/)
-
----
-
-## Hundratals vill rädda övergivna ruckel i Skåne
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Intresset för att köpa ödehus i Skåne är stort.  Över 400 spekulanter har anmält sig hos projektet ”Hitta hem” som jobbar för att rädda tomma hus.  Men drömmen om att renovera ett gammalt ruckel kan krocka med en verklighet som får både tid och pengar att dra iväg.  – Räkna med att det tar minst dubbelt så lång tid som du tror, säger Linnéa Stolle, ordförande i föreningen Bevis – Byggnadsvård i Skåne.
-
-[Read Full Article](https://www.hd.se/skane/hundratals-vill-radda-overgivna-ruckel-i-skane/)
-
----
-
-## Mord på kock väcker vrede
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-En kinesisk man mördades i november i New Yorks tunnelbana. Mordet har fått Kina att reagera och New…
-
-[Read Full Article](https://www.svd.se/a/3B9d2e/mord-pa-kock-vacker-vrede-i-new-york-och-kina?utm_medium=rss)
-
----
-
-## Thand Ringqvist har gjort det igen
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Centerpartiet har flera akuta problem. Hur ska man hantera sina rebeller och hur ska partiet slippa…
-
-[Read Full Article](https://www.svd.se/a/qOAMAw/elisabeth-thand-ringqvists-och-centerpartiets-sanningsproblem?utm_medium=rss)
-
----
-
-## Nu tillåts bröllop vid världsarvet: Den mest unika platsen
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Par kan nu ingå juridiskt bindande äktenskap vid världsarvet Stonehenge i södra Storbritannien. Möjligheten att säga ja till varandra finns vid fyra tillfällen under 2027, men för ett högt pris. – En av de mest unika bröllopsplatserna i världen, sade Georgia Butters, chef för Stonehenge, till The Independent.
-
-[Read Full Article](https://www.dn.se/varlden/nu-tillats-brollop-vid-varldsarvet-den-mest-unika-platsen/)
-
----
-
-## Han är Kinas van Gogh: ”Kanske den som gjort flest kopior”
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-SHENZHEN. Kinas van Gogh kopierade som mest tio verk om dagen av den nederländske mästaren. Han målade, åt och sov. – Även om jag aldrig träffat van Gogh är han den person jag känner bäst i hela världen, säger Zhao Xiaoyong i sin ateljé i södra Kina.
-
-[Read Full Article](https://www.dn.se/kultur/han-ar-kinas-van-gogh-kanske-den-som-gjort-flest-kopior/)
-
----
-
-## Missen i Höganäs: Hesa Fredrik var helt tyst
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Ett missförstånd gjorde att de välbekanta signalerna från varningssystemet Hesa Fredrik uteblev i Höganäs på måndagen.
-
-[Read Full Article](https://www.hd.se/hoganas/missen-i-hoganas-hesa-fredrik-var-helt-tyst/)
-
----
-
-## Mats chockbesök – grävling klev in genom kattluckan
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Han bor på landet och har en kattlucka som gör det enkelt för katten att gå ut och in. Men en dag blev luckan vägen in för en betydligt större besökare. Det var hunden som först reagerade och började skälla högt, vilket fick Mats att undersöka vad som pågick. Grävling och vildsvin i maskopi När Mats kom in i rummet såg han en grävling i ett hörn. Kattluckan hade tidigare blivit sönderbiten av ett vildsvin, vilket gjorde det lättare för grävlingen att ta sig in. – De hade jobbat i maskopi, de där två, säger Mats. Han berättar att grävlingen troligen varit inne i huset ett dygn innan han själv kom hem.  – Jag upptäckte senare att jag hade en stor påse med hundmat som var lite sönderbiten nere i ena hörnet. Så det är inte bara husrum, han har fått mat hos mig också, den rackaren. Om tidigare möten Mats valde att hantera situationen med lugn och försiktighet.  – Man ska ju inte ta sådana där i nackskinnet för de har rejäla käkar. Jag pratade lite med den och kunde ställa några skivor så att han gick ut genom en dörr den här gången. Han har stött på grävlingar tidigare, både i stall och i närheten av sina djur, men aldrig fått blodvite. – Jag tror att de är rätt så snälla, egentligen, grävlingar. Att peta dem på näsan kanske inte är så bra. Mats berättar dock om ett möte som han minns väl.  – Om man blir jagad av en grävling, som jag trodde en gång, så var det nog för att de ser ju rätt så dåligt så de kan springa åt vilket håll som helst. Hans katt har också brottats med en grävling och fick några bett. Om en grävling letar sig in i huset någon gång i framtiden och stjäl mat vet Mats vad han ska göra. – Nästa gång ska jag ta betalt.
-
-[Read Full Article](https://www.tv4.se/artikel/6W28kgfbxGg2oSh3igpRJ9/mats-chockbesoek-graevling-klev-in-genom-kattluckan)
-
----
-
-## Nobelkocken förväntar sig ”sammanbiten tystnad”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det kan hända att brickor ramlar, knivar slinter och fingrar bränns när 47 kockar trängs i dagar i…
-
-[Read Full Article](https://www.svd.se/a/z0gyo1/nobelkocken-forvantar-sig-sammanbiten-tystnad?utm_medium=rss)
-
----
-
-## Jordbroborna håller tyst minut för ihjälskjutna 15-åringen
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-En 15-årig pojke sköts till döds i Jordbro söder om Stockholm på söndagskvällen. På måndagen samlades boende för en minnesceremoni och höll en tyst minut för pojken.  På brottsplatsen hade blommor och tända ljus lämnats för att hedra honom. – Jordbro är inte som det en gång var. Jag har en son i 17-årsåldern och jag är jätteorolig för vad som kan hända honom, säger en orolig mamma till TV4 Nyheterna. Förstärkt polisnärvaro Polisen fanns också på plats. – Vi är också här med förstärkt närvaro, tillsammans med aktörer från bland andra kommunen för att agera trygghetsskapande och finnas nära medborgarna här i Jordbro, säger lokalpolisområdeschefen Maria Argus Fallström till TV4 Nyheterna. Maria Argus Fallström vill inte kommentera om skjutningen har en koppling till gängkriminalitet. Hon säger samtidigt att Jordbro under en längre tid har varit ett område utsatt för gängkriminalitet. Ytterligare en person, en tonårspojke i 18-årsåldern, är målsägande i ärendet. Han uppges vara oskadd.  Tonåring gripen  En pojke i övre tonåren har gripits i anslutning till brottsplatsen. Enligt uppgifter till TV4 Nyheterna är den gripna pojken från Malmö. En husrannsakan har gjorts i hans bostad. Pojkens föräldrar har förhörts. Polisen ska även ha tagit datorer och mobiler i beslag. En förundersökning om mord och försök till mord samt grovt vapenbrott har inletts. Polisen söker i nuläget inte efter fler gärningsmän till skjutningen, men arbetet med att identifiera eventuella medhjälpare och anstiftare fortsätter.
-
-[Read Full Article](https://www.tv4.se/artikel/6pyLqHKCiV7WN0LhIoU8J3/jordbroborna-haller-tyst-minut-foer-ihjaelskjutna-15-aringen)
-
----
-
-## Efter stölden på Hembygdsparken – nu startas insamling
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Förra veckan stals nio belysningsarmaturer som satt uppsatta på två av museerna i Ängelholms hembygdspark. En stöld som fick Anders Boström att reagera starkt och starta en insamling till parken.
-
-[Read Full Article](https://www.hd.se/angelholm/efter-stolden-pa-hembygdsparken-nu-startas-insamling/)
-
----
-
-## HVB-tjejerna bad AI om hjälp inför morduppdrag i Malmö
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Den ena frågade Chatgpt om det var svårt att skjuta en människa. Den andra skickade in ett foto på en pistol och ville veta hur man använder den. De två tonårstjejerna från ett HVB-hem kom till Malmö på morduppdrag. De åkte fast av en slump.
-
-[Read Full Article](https://www.sydsvenskan.se/malmo/hvb-tjejernas-morduppdrag-i-malmo-bad-ai-om-hjalp/)
-
----
-
-## Johanna Frändén: Superklubbarnas affärsmodeller kan aldrig matcha allsvenskans magi
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Alla vill vinna i fotboll, men de europeiska superklubbarna är inte längre beroende av sportslig framgång för sina affärsmodeller. I ett parallellt universum firar ännu en klubb sitt första SM-guld i total eufori. Det har sagts tidigare, men det tål att upprepas: Svensk fotboll har få skäl att avundas de stora.
-
-[Read Full Article](https://www.dn.se/sport/johanna-franden-superklubbarnas-affarsmodeller-kan-aldrig-matcha-allsvenskans-magi/)
-
----
-
-## Trumps båge ska betalas med Tiktok-pengar
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Donald Trumps regering har hittat medel för att bekosta presidentens tänkta triumfbåge i Washington DC – 300 miljoner dollar som Tiktok har betalat i förlikning.
-
-[Read Full Article](https://www.hd.se/varlden/trumps-bage-ska-betalas-med-tiktok-pengar/)
-
----
-
-## Trumps båge ska betalas med Tiktok-pengar
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Donald Trumps regering har hittat medel för att bekosta presidentens tänkta triumfbåge i Washington DC – 300 miljoner dollar som Tiktok har betalat i förlikning.
-
-[Read Full Article](https://www.sydsvenskan.se/varlden/trumps-bage-ska-betalas-med-tiktok-pengar/)
-
----
-
-## Anne Carson föreläste om Homeros – inte om sig själv
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-”Vem i helvete”. Så inleder Anne Carson sin Nobelföreläsning i litteratur. Hon talar om Homeros och om hans användning av ordet ”vem” – i stället för om sig själv.
-
-[Read Full Article](https://www.hd.se/noje/anne-carson-forelaste-om-homeros-inte-om-sig-sjalv/)
-
----
-
-## Anne Carson föreläste om Homeros – inte om sig själv
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-”Vem i helvete”. Så inleder Anne Carson sin Nobelföreläsning i litteratur. Hon talar om Homeros och om hans användning av ordet ”vem” – i stället för om sig själv.
-
-[Read Full Article](https://www.sydsvenskan.se/noje/anne-carson-forelaste-om-homeros-inte-om-sig-sjalv/)
-
----
-
-## FN: Humanitära kriser kräver nära 400 miljarder
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Omfattande humanitära katastrofer i bland annat Sudan, Ukraina och Mellanöstern innebär att FN nästa år behöver motsvarande runt 382 miljarder kronor.
-
-[Read Full Article](https://www.hd.se/varlden/fn-humanitara-kriser-kraver-nara-400-miljarder/)
-
----
-
-## FN: Humanitära kriser kräver nära 400 miljarder
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Omfattande humanitära katastrofer i bland annat Sudan, Ukraina och Mellanöstern innebär att FN nästa år behöver motsvarande runt 382 miljarder kronor.
-
-[Read Full Article](https://www.sydsvenskan.se/varlden/fn-humanitara-kriser-kraver-nara-400-miljarder/)
-
----
-
-## Isobel Hadley-Kamptz: Martin Ådahl – från debattlysten ekonom till oväntad hjälte
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-I många år har Martin Ådahl (C) varit en av vänsterns älsklingsfiender. Nu är han en av dem i Centerpartiet som tydligast står emot partiets högersväng.
-
-[Read Full Article](https://www.dn.se/ledare/isobel-hadley-kamptz-martin-adahl-fran-debattlysten-ekonom-till-ovantad-hjalte/)
-
----
-
-## HIF hämtar 19-åring från Rosengård
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-HIF har presenterat sitt andra nyförvärv inför Elitettan 2027. Hanna Veberg har skrivit på ett tvåårsavtal. – Jag har landat i en trygg och bra miljö där jag kan utvecklas, säger hon i ett pressmeddelande.
-
-[Read Full Article](https://www.hd.se/sport/hif-hamtar-19-aring-fran-rosengard/)
-
----
-
-## Zelenskyj: Trump är inte min vän
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
 _No summary text available from RSS._
 
-[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80926&utm_medium=rss)
+[Read Full Article](https://www.hd.se/sport/hemmaplan/hjarnarp-tog-hem-segern-mot-ibk-finn-lund/)
 
 ---
 
-## Nytt skabbutbrott på Chalmers – så sprids sjukdomen
+## Omtalad Nvidia-rapport inlämnad
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Med andan i halsen lämnade chipbjässen Nvidia in en försenad rapport till amerikanska…
+
+[Read Full Article](https://www.svd.se/a/JnJdeb/omtalad-nvidia-rapport-inlamnad?utm_medium=rss)
+
+---
+
+## Enig centralbank höjer USA:s ränta – mer att vänta
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Centralbanken Federal Reserve (Fed) höjer styrräntan i USA med 0,25 procentenheter till intervallet 4,00–4,25 procent. Beslutet togs i total enighet – och Fed signalerar att mer är att vänta. Effekter är att vänta även i Sverige.
+
+[Read Full Article](https://www.hd.se/ekonomi/enig-centralbank-hojer-styrrantan-i-usa/)
+
+---
+
+## Enig centralbank höjer USA:s ränta – mer att vänta
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Centralbanken Federal Reserve (Fed) höjer styrräntan i USA med 0,25 procentenheter till intervallet 4,00–4,25 procent. Beslutet togs i total enighet – och Fed signalerar att mer är att vänta. Effekter är att vänta även i Sverige.
+
+[Read Full Article](https://www.sydsvenskan.se/ekonomi/enig-centralbank-hojer-styrrantan-i-usa/)
+
+---
+
+## Planen: Bygga människans första bostad på månen
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Italien och USA planerar att bygga en permanent bostad för människor på månen, skriver The Guardian. Italienska rymdstyrelsen ska tillsammans med Nasa skapa en trycksatt miljö där astronauter ska kunna leva och bo. Väntad kostnad: Ungefär 208 miljarder svenska kronor.
+
+[Read Full Article](https://www.dn.se/varlden/planen-bygga-manniskans-forsta-bostad-pa-manen/)
+
+---
+
+## Rysslands nya drag i soldatbristen – vill undvika massflykt
 **Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-Skabb är en smittsam hudsjukdom som orsakas av ett mikroskopiskt litet kvalster som gräver gångar i hudens yttersta lager och lägger ägg. Det är andra gången som Chalmers drabbas av skabb. I somras stängdes högskolan ner efter att flera medarbetare fått hudbesvär. Totalt upplevde 25 personer symtom varav fyra konstaterades ha skabb. Efter den nya spridningen har skolbyggnaden stängts. – Därefter, fram till den 11 februari, så är vi väldigt restriktiva med att låta medarbetare få tillträde till lokalerna, sa Chalmers presschef Henrik Dahlberg till Göteborgs-Posten i fredags.  Så sprids skabb Brenda Silva menar att det är sällsynt att en byggnad som Chalmers måste bomma igen ytterligare en gång på grund av skabb. – Det vanliga är att individer drabbas och sedan kan man se större utbrott eller fler fall på boende eller vårdinrättning, men i sådana här miljöer är det inte vanligt. Men hur exakt det här har hänt, det får ju Chalmers svara på, säger Silva. Hon berättar att skabbdjuret dör efter två till tre dagar om djuret inte finns i huden. Däremot kan inkubationstiden för skabbsmitta vara allt från tre till tio veckor, men själva djuret överlever inte i flera veckor. – Skabb är ett kvalster som smittar vid mycket nära intim kontakt eller nära hud-mot-hud-kontakt. Det måste vara lite längre kontakt så det är ingenting som smittar när man hälsar på någon med handen.  Symtom och behandling  Hon berättar att skabb framför allt ger symtom som klåda, ibland mycket kraftig, som kan drabba hela kroppen.  – Det som händer när man drabbas av skabb är att man reagerar mot dess avföring och då kan det bildas ett eksem. Klåda gör att man river. Det vanliga är skabbgångar, framför allt vid händer och fötter och man kan även se det i underlivet, nattetid.  Om man väl drabbas har Silva flera råd för behandling.  – Man behandlar det med en kräm. Man ska applicera det på hela kroppen och ha det på sig i 24 timmar. Sedan duschar man bort det och upprepar behandlingen en vecka senare. Om man har symtom ska man vända sig till sin vårdcentral. Det är inte alltid så lätt att se skabbdjuret utan man behöver ett tränat öga.  Det finns även en svårare typ av skabb, så kallad krustös skabb, som drabbar immunnedsatta personer och kräver särskild behandling. Brenda Silva betonar att man inte ska känna skam om man drabbas. 
+Under tisdagen antog ledamöterna i den ryska statsduman ett lagförslag som höjer den övre åldersgränsen för kvinnors militärtjänstgöring från 45 till 50 år från och med januari, rapporterar Moscow Times.  Samtidigt höjs även åldersgränsen för kvinnor i militärreserven enligt förslaget. För officerare höjs den från 50 till 55 år och för övrig militär personal från 45 till 50 år. Det skulle innebära att de kvinnor som förlorat sina jobb på grund av sin ålder nu får möjlighet att ansöka om att återgå till reserven, enligt Moscow Times. Lagförslaget går nu vidare till det ryska parlamentets överhus, federationsrådet, innan president Vladimir Putin kan underteckna det. Hänvisar till pensionsvillkor I oktober i år gjorde landets försvarsdepartement ett uttalande där de förklarade varför åldersgränserna bör höjas. De menade att det dels handlade om att stärka kvinnliga militärers sociala skydd, dels om att behålla erfarna ”specialister” inom de väpnade styrkorna. Som exempel uppgav de att kvinnor som ansluter sig till militären efter 25 års ålder riskerar att tvingas lämna tjänsten vid 45 års ålder innan de har hunnit tjäna in de 20 tjänsteår som krävs för att få förmånliga pensionsvillkor. Dixelius: Kan leda till massflykt  Rysslandskännaren Malcolm Dixelius pekar snarare på det faktum att Ryssland inte hinner rekrytera män i den takt som behövs för att fylla luckorna. – Det är också lägre kvalitet på de som anmäler sig frivilligt: dålig hälsa, missbruk med mera. Att man nu söker sig till kvinnor i reserven är en kortsiktig lösning för att undvika mobilisering av värnpliktiga.  En mobilisering av värnpliktiga skulle, enligt Dixelius, kunna få stora konsekvenser. – Det är impopulärt och riskerar att leda till massflykt från landet.  Samtidigt menar Dixelius att den ryska befolkningen i en allt större utsträckning är krigstrött och att det är osäkert hur stor viljan är bland kvinnor att gå ut i krig – särskilt när den ersättningen som tidigare lockade många till armén nu fortsätter att sjunka.  – Många som hört Putin predika ”traditionella könsroller” och behovet av ökat barnafödande kommer nog att uppfatta den här typen av ”omtanke” om kvinnor som cyniskt hyckleri, säger han.
 
-– Det här har inte med hygien att göra. Ni, jag, alla kan drabbas av det här, säger hon.
-
-[Read Full Article](https://www.tv4.se/artikel/7g98H5ccSUhGBiXMKui6MZ/efter-nya-skabbutbrottet-pa-chalmers-sa-sprids-smittan)
+[Read Full Article](https://www.tv4.se/artikel/2LH7I31L0Mzc8ibe5qz2Ze/rysslands-nya-drag-i-soldatbristen-vill-undvika-massflykt)
 
 ---
 
-## Larmet gick i Malmöbornas mobiltelefoner
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Förutom Hesa Fredrik hördes på måndagen även larm från mobiltelefoner när VMA testades. Testet genomfördes som en del av införandet av SE Alert, Sveriges nya nationella larmsystem. Var Malmöborna beredda på att mobilerna skulle börja tjuta?
-
-[Read Full Article](https://www.sydsvenskan.se/malmo/larmet-gick-i-malmobornas-mobiltelefoner/)
-
----
-
-## Adelsfamiljen får ja till nytt bolag som ägare till godset
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Snart finns en ny ägare till Svenstorps och Björnstorps gods utanför Lund. Släkten Gyllenkrok samlar tillgångar för miljarder i ett nytt aktiebolag. Nu har även regeringen gett grönt ljus.
-
-[Read Full Article](https://www.sydsvenskan.se/lund/adelsfamiljen-far-ja-till-nytt-bolag-som-agare-till-godset/)
-
----
-
-## Skrek när hon fick veta sanningen om sin pappa
+## Wall Street försiktigt efter hökaktigt räntebesked
 **Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-I 35 år försökte Ditte Brix Andersson hitta likheter i sitt eget och sin pappas utseende – utan att lyckas. Nu har hon stämt den danska staten i hopp om att kunna stoppa anonym spermiedonation. – Man har medvetet raderat information från min historia, säger hon.
+New York-börsen rörde sig försiktigt på onsdagen efter ett hökaktigt räntebesked från centralbanken Federal Reserve (Fed).
 
-[Read Full Article](https://www.dn.se/sverige/skrek-nar-hon-fick-veta-sanningen-om-sin-pappa/)
-
----
-
-## Joachim Flodin tog farfarsledigt: ”Fler borde ta chansen”
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-När mor- och farföräldrar kliver in som föräldralediga med barnbarnen är det oftast kvinnorna som tar ansvaret. 60-årige farfar Joachim Flodin är ett av undantagen. – Vi har fått ett speciellt band som jag tror kommer hålla hela livet, säger han.
-
-[Read Full Article](https://www.dn.se/sverige/joachim-tog-farfarsledigt-fler-borde-ta-chansen/)
+[Read Full Article](https://www.dn.se/ekonomi/wall-street-forsiktigt-efter-hokaktigt-rantebesked/)
 
 ---
 
-## 135 kvadratmeter stort hus i Staffanstorp sålt
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
+## Helsingborg förlorade trots mål av Milton Hållström och Milton Karlsson
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
 _No summary text available from RSS._
 
-[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/135-kvadratmeter-stort-hus-i-staffanstorp-salt-qCpxU/)
+[Read Full Article](https://www.hd.se/sport/hemmaplan/hallstrom-och-karlsson-malgorare-nar-helsingborg-forlorade/)
 
 ---
 
-## New owners take over villa
+## Uppgifter: FBI:s chef Kash Patel har besökt Moskva
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Flera källor uppger att den federala polisen FBI:s chef i USA, Kash Patel, har besökt Moskva. Uppgifter om resan har hållits hemliga.
+
+[Read Full Article](https://www.hd.se/varlden/uppgifter-fbi-s-chef-kash-patel-har-besokt-moskva/)
+
+---
+
+## Uppgifter: FBI:s chef Kash Patel har besökt Moskva
 **Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Flera källor uppger att den federala polisen FBI:s chef i USA, Kash Patel, har besökt Moskva. Uppgifter om resan har hållits hemliga.
+
+[Read Full Article](https://www.sydsvenskan.se/varlden/uppgifter-fbi-s-chef-kash-patel-har-besokt-moskva/)
+
+---
+
+## Uppgifter: FBI:s chef Kash Patel har besökt Moskva
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Flera källor uppger att den federala polisen FBI:s chef i USA, Kash Patel, har besökt Moskva.
+
+[Read Full Article](https://www.svd.se/a/z0goy1/uppgifter-fbi-s-chef-kash-patel-har-besokt-moskva?utm_medium=rss)
+
+---
+
+## Representanthuset röstar för att undvika nedstängning
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Representanthuset i USA har röstat igenom en tillfällig lag för att undvika en nedstängning av den amerikanska statsapparaten över jul- och nyårshelgerna.
+
+[Read Full Article](https://www.hd.se/varlden/representanthuset-rostar-for-att-undvika-nedstangning/)
+
+---
+
+## Representanthuset röstar för att undvika nedstängning
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Representanthuset i USA har röstat igenom en tillfällig lag för att undvika en nedstängning av den amerikanska statsapparaten över jul- och nyårshelgerna.
+
+[Read Full Article](https://www.sydsvenskan.se/varlden/representanthuset-rostar-for-att-undvika-nedstangning/)
+
+---
+
+## Han vårdade våra hemligheter i 38 år
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Det finns samhällsbärare som sällan får den offentliga uppskattningen som de förtjänar.
+
+[Read Full Article](https://www.svd.se/a/nLAxKd/denise-rudberg-kemtvatten-som-hallit-ihop-kvarteret?utm_medium=rss)
+
+---
+
+## Larm från USA:s fartyg – sjömän tar sina liv
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Åtta amerikanska sjömän har tagit sina liv när de varit utplacerade i Mellanöstern.
+
+[Read Full Article](https://www.svd.se/a/536a6O/larm-fran-usa-s-fartyg-sjoman-tar-sina-liv?utm_medium=rss)
+
+---
+
+## Dianas klänning klubbad för 60 miljoner kronor
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En omtalad svart klänning som prinsessan Diana bar timmar efter att hennes dåvarande make prins Charles i tv offentliggjort en otrohetsaffär har sålts på auktion för 60 miljoner kronor.
+
+[Read Full Article](https://www.hd.se/varlden/dianas-klanning-klubbad-for-60-miljoner-kronor/)
+
+---
+
+## Dianas klänning klubbad för 60 miljoner kronor
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En omtalad svart klänning som prinsessan Diana bar timmar efter att hennes dåvarande make prins Charles i tv offentliggjort en otrohetsaffär har sålts på auktion för 60 miljoner kronor.
+
+[Read Full Article](https://www.sydsvenskan.se/varlden/dianas-klanning-klubbad-for-60-miljoner-kronor/)
+
+---
+
+## Hemtjänsten släckte brand i kök
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Räddningstjänsten larmades till en brand i ett flerfamiljshus i Perstorp under onsdagskvällen.
+
+[Read Full Article](https://www.hd.se/perstorp/hemtjansten-slackte-brand-i-kok/)
+
+---
+
+## Uppgifter: Hammarby värvar målvakt från HIF
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+HIF och Hammarby är överens om Emil Rådahls flytt, skriver Expressen.
+
+[Read Full Article](https://www.hd.se/sport/hammarby-varvar-malvakt-fran-hif/)
+
+---
+
+## Förlust för Jonstorp – trots mål av Oscar Johansson och Melvin Krause
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
 _No summary text available from RSS._
 
-[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/nya-agare-tar-over-villa-8vc1L/)
+[Read Full Article](https://www.hd.se/sport/hemmaplan/forlust-for-jonstorp-trots-mal-av-oscar-johansson-och-melvin-krause/)
+
+---
+
+## Drottning Sonja förkyld – missar Nobelpriset
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Norges drottning Sonja kommer inte att närvara vid Nobelprisceremonin i Oslo i morgon, rapporterar NRK. Drottningen har blivit förkyld, uppger norska kungahuset.
+
+[Read Full Article](https://www.hd.se/varlden/drottning-sonja-forkyld-missar-nobelpriset/)
+
+---
+
+## Drottning Sonja förkyld – missar Nobelpriset
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Norges drottning Sonja kommer inte att närvara vid Nobelprisceremonin i Oslo i morgon, rapporterar NRK. Drottningen har blivit förkyld, uppger norska kungahuset.
+
+[Read Full Article](https://www.sydsvenskan.se/varlden/drottning-sonja-forkyld-missar-nobelpriset/)
+
+---
+
+## Enig centralbank höjer USA:s ränta – mer att vänta
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Centralbanken Federal Reserve (Fed) höjer styrräntan i USA med 0,25 procentenheter till intervallet 4,00–4,25 procent. Beslutet togs i total enighet – och Fed signalerar att mer är att vänta. Effekter är att vänta även i Sverige.
+
+[Read Full Article](https://www.dn.se/ekonomi/enig-centralbank-hojer-usas-ranta-mer-att-vanta/)
+
+---
+
+## Springer i väg – efter bonden gjort sitt val: ”Mycket i huvudet”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Wiwi Aronsson berättar i det nästsista avsnittet av ”Bonde söker fru” att hon har känslor för Anders och att hon absolut hade kunnat tänka sig ett liv på gården med skogsbonden. Men i slutvalet väljer Anders i stället Christina Lind. – Jag var ledsen, det var jag. Men samtidigt vet man ju att det går över. Det var ganska tufft ändå, säger Wiwi Aronsson till TV4 Nyheterna. – Vi tjejer har ju också en förmåga att lagra saker och plocka upp gamla känslor. Så blir man dumpad en gång får man alla känslor från alla tidigare gånger man har blivit dumpad också. Det blir ganska mycket känslor på en gång. ”En slags flyktreaktion” Efter att hon och Anders skilts åt sprang Wiwi från inspelningsplatsen. Dels för att bara ta sig från en plats till en annan, dels för att få utlopp för det hon kände. – Man var stressad och hade mycket i huvudet. Då är det lite lättare att bara gå in i joggarläge, säger hon. När det blir för mycket på jobbet eller i livet brukar Aronsson sätta sig på cykeln eller ge sig ut och springa för att varva ner. – Det var väl egentligen en slags flyktreaktion. Det blev lite mycket, så då började jag springa för att hitta tillbaka till mig själv på något vis. Har kontakt med Christina Efter valet hade hon egentligen hoppats att alla tre skulle kunna gå ut och äta middag, prata om upplevelsen, säga hej då och sedan åka hem. I stället blev avslutet abrupt.
+
+I dag har hon pratat med Anders en gång i telefon och skickat några sms, men mer kontakt än så har de inte haft.
+
+– Vi har ingen kontakt i dag. Däremot har hon fortsatt kontakt med Christina och Helena, som också var en av brevskrivarna på Anders gård. Hon har även kontakt med brevskrivare från andra gårdar. – Det är väldigt svårt att prata med någon utanför. De förstår inte vad jag menar. Har man inte varit i den här situationen kan man omöjligt förstå. De tänker liksom att det väl inte är något konstigt. Nej, men det blev konstigt när man levde i det, säger hon. Efter programmet har två eller tre män hört av sig, men det är inget som Wiwi har varit intresserad av. – Däremot har jag fått jättemycket meddelanden som varit kul från gamla elever, gamla kollegor och gamla fotbollskompisar från 80-talet.
+
+[Read Full Article](https://www.tv4.se/artikel/6KVk0MnPzAv9EF8NjhHvZ8/springer-i-vaeg-efter-bonden-gjort-sitt-val-mycket-i-huvudet)
+
+---
+
+## Hasse Eriksson: Trump krävde sänkning – fick höjning
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+USA:s centralbank Federal Reserve fortsätter att höja sin styrränta. Trots president Trumps envisa krav på sänkningar. DN:s ekonomireporter Hasse Eriksson svarar på frågor om vad beskedet betyder.
+
+[Read Full Article](https://www.dn.se/ekonomi/hasse-eriksson-trump-kravde-sankning-fick-hojning/)
+
+---
+
+## Försvarshemligheter gick med vanlig post
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Topphemliga handlingar om svensk kärnkraft skickades av misstag med den vanliga posten.
+
+[Read Full Article](https://www.svd.se/a/LonX3Q/stralsakerhetsmyndigheten-skickade-forslagshemligheter-med-posten?utm_medium=rss)
+
+---
+
+## Slut på slakt av småtuppar i EU
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Massdödande av miljontals nyfödda tuppkycklingar måste upphöra och burhöns förbjudas i EU – men tidigast på 2030-talet. Även pälsfarmerna hotas med framtida förbud.
+
+[Read Full Article](https://www.hd.se/ekonomi/slut-pa-slakt-av-smatuppar-i-eu/)
+
+---
+
+## Slut på slakt av småtuppar i EU
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Massdödande av miljontals nyfödda tuppkycklingar måste upphöra och burhöns förbjudas i EU – men tidigast på 2030-talet. Även pälsfarmerna hotas med framtida förbud.
+
+[Read Full Article](https://www.sydsvenskan.se/ekonomi/slut-pa-slakt-av-smatuppar-i-eu/)
+
+---
+
+## Uppgifter: Filer saknas fortfarande i Epsteinfallet
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Det saknas fortfarande handlingar i Epsteinfallet, avslöjar nu New York Times. USA:s justitiedepartement har uppgett att alla Epsteinfiler gjorts tillgängliga tidigare i år. Men enligt tidningen fattas det ännu underlag från bland annat FBI-förhör och bevismaterial.
+
+[Read Full Article](https://www.dn.se/varlden/uppgifter-filer-saknas-fortfarande-i-epsteinfallet/)
+
+---
+
+## Fredspristagaren kampanjar för fria val i Venezuela
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+GUANARE. Ett år efter att oppositionsledaren María Corina Machado, 59, fick Nobels fredspris startar hon sin kampanj för fria val i Venezuela. Hon tar hjälp av den katolska kyrkan för att nå väljarna. – Nästa år ska det hållas fria val, säger hon till DN.
+
+[Read Full Article](https://www.dn.se/varlden/fredspristagaren-kampanjar-for-fria-val-i-venezuela/)
+
+---
+
+## Gedins råd inför Nobel: ”Var intim direkt”
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+”Festernas fest” firar 125 år. Svenska Dagbladets reporter David Hellström oroar sig för om han…
+
+[Read Full Article](https://www.svd.se/a/R19dE2/raden-infor-nobelfesten-var-intim-direkt?utm_medium=rss)
+
+---
+
+## Adam Pålssons succé­recept: ”Fläskat på”
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Den svenska Netflixfilmen ”Bara till jul” har gjort succé internationellt.
+
+[Read Full Article](https://www.svd.se/a/PvRapJ/bara-till-jul-blev-succe-pa-netflix-adam-palssons-teori?utm_medium=rss)
+
+---
+
+## Daniel Swedin: Så kan Socialdemokraterna visa vägen igen
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Socialdemokraternas röstandel bland arbetare, partiets kärnväljare, har sjunkit i varje val sedan 2002. Varför rösta på ett parti som bara anpassar sig? Nu måste S börja påverka samhällsutvecklingen igen, skriver Daniel Swedin, politisk redaktör för Arbetet.
+
+[Read Full Article](https://www.dn.se/kultur/daniel-swedin-sa-kan-socialdemokraterna-visa-vagen-igen/)
+
+---
+
+## Grannar till solcellsbygge oroliga – arbete fortsätter trots förbud
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Många grannar har hört av sig till Haninge kommun med frågor och klagomål om den solcellspark som ska byggas i området. TV4:s reporter och fotograf går i skogsområdet intill bygget med två av dem. Vi kallar dem Märta och Anita, men de heter egentligen något annat och vill vara anonyma eftersom de är rädda för att råka illa ut om de berättar vad de vet. – Här brukade man plocka svamp, bär, promenera och träffa hundfolk. Det var jättekonstigt när det plötsligt dök upp schaktmassor. Det var betong blandat med armeringsjärn och plast. En massa byggskräp helt enkelt, och alla träden var fällda, säger Anita och fortsätter: – Det är inte en granne man vill ha. Det är nästan så man skulle föredra någon som spelar musik dygnet runt. Fick tillstånd att fylla upp marken Ett bolag fick för ett år sedan tillstånd att fylla upp marken med nästan 100 000 kubikmeter jord, sten och betong – för att jämna ut marken och bygga en solcellspark. Men efter flera klagomål från grannar så åkte Haninge kommunens egna inspektörer dit och då hittade de bland annat armeringsjärn, plast och glas i massorna. Inspektörerna fick dessutom fysiska symtom som ont i huvudet och halsen efter att ha undersökt platsen. Ägarbolaget polisanmäldes för miljöbrott och allt arbete förbjöds. Under promenaden får Märta problem med andningen. Hon har astma och säger att det blir så varje gång hon kommer dit. – Jag är trött och irriterad i halsen och har ont i huvudet. Vissa ställen där man kommer nära sticker det till som nålar i halsen, säger hon. Fortsatt arbete efter förbudet Kommunen förbjöd allt arbete på området från den 21 oktober. Filmer och bilder som TV4 har fått visar lastbilar, en slamsugningsbil och personer som rör sig på området kvällstid, efter att förbudet infördes. – De nonchalerar förbudet totalt. De har varit här, de har dumpat och de har grävt, säger Märta. Haninge kommun har tagit egna prover på massorna – och svaren visar att det finns avvikelser som måste åtgärdas. Men innan kommunen vill ställa upp på en intervju vill de ha de slutgiltiga analyserna och prata med företaget.  – Vi måste hinna ha en dialog med verksamhetsutövaren och vill inte föregå den, säger Rebecca Briving, bygg- och miljöchef på Haninge kommun.  Bolaget som ska bygga solcellsparken vill inte ställa upp på en intervju. I ett mejl skriver de att eventuella anmärkningar kommer att åtgärdas omedelbart. – Jag blir uppgiven, jag blir ledsen, jag blir arg. De har inte tagit någon hänsyn till oss som bor här i området. Det är fruktansvärt, säger Märta.
+
+[Read Full Article](https://www.tv4.se/artikel/1ZRBJLC47GuwUHcPHXxKK3/grannar-till-solcellsbygge-oroliga-arbete-fortsaetter-trots-foerbud)
+
+---
+
+## Fed höjer räntan – andra gången i år
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=81001&utm_medium=rss)
+
+---
+
+## Enig centralbank höjer USA:s ränta – mer att vänta
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Centralbanken Federal Reserve (Fed) höjer styrräntan i USA med 0,25 procentenheter till intervallet…
+
+[Read Full Article](https://www.svd.se/a/7PKax4/centralbanken-hojer-styrrantan-i-usa?utm_medium=rss)
+
+---
+
+## Skadorna kan ha varit självförvållade – utredning om mordförsök läggs ned
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Utredningen om det misstänkta mordförsöket på Föreningsgatan i Landskrona är nu nedlagd. Den 24-årige mannen som var misstänkt är nu släppt och helt friad från brottsmisstankar.  – Målsägandens skador kan ha varit en olycka eller självförvållade, säger åklagaren.
+
+[Read Full Article](https://www.hd.se/landskrona/skadorna-kan-ha-varit-sjalvforvallade-mordutredning-laggs-ned/)
+
+---
+
+## Mer japanskt på Väla – ramenrestaurang har öppnat
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Sushikedjan Sugoi öppnade sin första restaurang på Väla 2011. I veckan öppnade Cristopher Fortes kedjans andra restaurang på köpcentret – där man inte kommer att servera sushi.
+
+[Read Full Article](https://www.hd.se/helsingborg/mer-japanskt-pa-vala-ramenrestaurang-har-oppnat/)
+
+---
+
+## Glöm vitlöken – så slipper du bli sängliggande i jul
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Glöm vitlök i öronen och vitaminboost – det fungerar inte. Utöver vaccination finns det bara ett sätt att undvika att bli sängliggande i jul, menar tidigare statsepidemiologen Magnus Gisslén.
+
+[Read Full Article](https://www.dn.se/sverige/glom-vitloken-sa-slipper-du-bli-sangliggande-i-jul/)
+
+---
+
+## Linda Hambäck om nya filmen: ”Barn behöver ’ånga av sig’ och komma ner i varv”
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Alla vill ha vänner, men kan man verkligen bli kompis med en råtta som bor på en soptipp? Den animerade långfilmen ”Dante & miljonerna” handlar om vänskapen mellan en snäll gnagare och en ensam bankman. DN träffar regissören Linda Hambäck som inspirerats av såväl en brittisk pusseldeckare som en känd svensk barnfilm.
+
+[Read Full Article](https://www.dn.se/kultur/linda-hamback-om-nya-filmen-barn-behover-anga-av-sig-och-komma-ner-i-varv/)
+
+---
+
+## ”Låt erfarna bilförare få köra lätt motorcykel”
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Erfarna bilförare bör få möjlighet att köra lätt motorcykel på sitt vanliga B-körkort, om de går en…
+
+[Read Full Article](https://www.svd.se/a/EbpqJa/lat-erfarna-bilforare-fa-kora-latt-motorcykel-skriver-debattorer?utm_medium=rss)
+
+---
+
+## Elräkningen en ekonomisk huvudvärk
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.hd.se/min-mening/elrakningen-en-ekonomisk-huvudvark/)
+
+---
+
+## Blir första svenskan i dart-VM – ”spelat jättebra” efter pilbytet
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+I årets dart-VM skrivs svensk historia: Vicky Pruim blir den första kvinnan att representera Sverige i tävlingen. Karriären lyfte efter att hon bytte pilar för ett år sedan. – Jag hade aldrig kunnat ana att jag skulle kvalificera mig, säger 52-åringen inför den prestigefyllda tävlingen.
+
+[Read Full Article](https://www.dn.se/sport/blir-forsta-svenskan-i-dart-vm-spelat-jattebra-efter-pilbytet/)
+
+---
+
+## Myndighet: Risk för fortsatt höga elpriser
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Det råder förhöjd risk för fortsatt höga elpriser i vinter, enligt Energimyndigheten.
+
+[Read Full Article](https://www.dn.se/sverige/myndighet-risk-for-fortsatt-hoga-elpriser/)
+
+---
+
+## Myndighet: Risk för fortsatt höga elpriser
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Det råder förhöjd risk för fortsatt höga elpriser i vinter, enligt Energimyndigheten.
+
+[Read Full Article](https://www.hd.se/ekonomi/myndighet-risk-for-fortsatt-hoga-elpriser/)
+
+---
+
+## Myndighet: Risk för fortsatt höga elpriser
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Det råder förhöjd risk för fortsatt höga elpriser i vinter, enligt Energimyndigheten.
+
+[Read Full Article](https://www.sydsvenskan.se/ekonomi/myndighet-risk-for-fortsatt-hoga-elpriser/)
+
+---
+
+## Här är 10 evenemang och premiärer du inte ska missa
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Stor indiepopstjärna, älskad julklassiker och pjäs om nazistiska högdjur. DN:s Anders Haraldsson guidar till de mest sevärda konserterna, utställningarna, debatterna och premiärerna – boka innan det är för sent. Se fler tips och evenemang här – vi lägger till nya varje dag.
+
+[Read Full Article](https://www.dn.se/kultur/har-ar-10-evenemang-och-premiarer-du-inte-ska-missa-3/)
+
+---
+
+## WHO: ”Ebola kan bli nästan omöjligt att stoppa”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Det pågående ebolautbrottet i Kongo-Kinshasa, som TV4 Nyheterna tidigare rapporterat om, har redan dödat över 6 200 människor sedan maj i år. Nu riskerar ännu fler att smittas i samband med det ökade våldet mellan regeringsarmén och rebellgrupper. Chefen för världshälsoorganisationen WHO skriver på X att våldet kan komma att göra ebolautbrottet ”näst intill omöjligt att begränsa”. ”Mina djupaste kondoleanser till familj och vänner till dessa två unga män. Det är det senaste tragiska exemplet på hur otryggheten är det största hindret för att få denna epidemi under kontroll,” skriver Tedros Adhanom Ghebreyesus. Hälsochefens kommentarer kommer efter att två förare som hade transporterat medicinska förnödenheter i drabbade områden dödades under lördagen.  ”Fred är en förutsättning för hälsa. Fred är den bästa medicinen”, skriver han. ”Kan komma att sprida sig” Johan Eldebo är senior rådgivare på barnrättsorganisationen World Visions och har själv varit på plats under landets förra ebolaepidemi. Han menar att det pågående utbrottet nu riskerar att sprida sig långt över landgränserna. – Det är mycket allvarligt. På ett sätt är det ju en fortsättning på det som många var rädda för, eftersom det inte har varit under kontroll. Det här ökar risken för att det kan bli en större spridning, säger han. Länder som ligger i riskzonen är bland annat Burundi, Uganda och i förlängningen Kenya. I värsta fall kan viruset komma att sprida sig ännu längre om inte spridningen stoppas. I dagsläget finns det inget vaccin.  – Västvärlden har ju betydligt bättre tillgång till sjukvård, förstås. Men det är ju en väldigt dramatisk sjukdom som vi inte är vana vid här. Skulle en sjukdom av denna karaktär spridas här under vintermånaderna när vi ofta har högt tryck på sjukvården, så vore det ju inte bra, säger han. Regeringen tappar makt i öst Konflikten mellan regeringen och rebellgrupperna har nu eskalerat på grund av ökade spänningar och förändrade maktstrukturer. Regeringen har förlorat inflytande i landets östra delar, som är just de delar där smittspridningen är som värst. 95 procent av fallen har rapporterats där. Utbrottet, orsakat av Bundibugyo-stammen av viruset, är det dödligaste i DR Kongos historia. Eldebo menar att dramatiska förändringar måste ske för att ebolautbrottet inte ska bli nästan omöjligt att hantera. – Det ena är att hantera konflikten, det vill säga att hitta en lösning på att flera av dem som har hand om de sjuka samtidigt tvingats fly från sina hem. Sen behöver vi ju få till ett tillträde för humanitära organisationer att faktiskt kunna arbeta säkert i de här områdena, så att inte ambulanser och sjukvårdsinrättningar blir måltavlor, säger han.
+
+[Read Full Article](https://www.tv4.se/artikel/7qh4INWZrWP3tMUpd8wTs2/who-ebola-kan-bli-naestan-omoejligt-att-stoppa)
+
+---
+
+## Pressade elkunder kan få hjälp med chockräkning – erbjuds delbetalning
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Elbolagen har en anstormning av kunder som fasar för kommande chockräkningar. Vattenfall bemannar upp sin kundtjänst för att ta hand om alla samtal. En lösning kan vara att dela upp räkningarna. – Men vi vill inte att det byggs på för stor skuld. I slutänden ska ju allt betalas, säger Mikael Bladh, faktureringschef på Eon.
+
+[Read Full Article](https://www.dn.se/ekonomi/pressade-elkunder-kan-fa-hjalpt-med-chockrakning-erbjuds-delbetalning/)
+
+---
+
+## Varför går min förkylning aldrig över? Magnus Gisslén chattade med läsarna
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Hur vet man om det är influensa? Varför går min förkylning aldrig över? Och finns det några husmorsknep som fungerar? Överläkaren och tidigare statsepidemiologen Magnus Gisslén chattade med läsarna.
+
+[Read Full Article](https://www.dn.se/sverige/sjukdomstider-chatta-med-tidigare-statsepidemiologen/)
+
+---
+
+## Svenskarnas elilska växer – ministern: ”Prekär situation”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Antalet mejl om höga elpriser till Regeringskansliet ökade från 63 i oktober till 651 i november. Efter en vecka i december hade ytterligare 481 mejl kommit in – någonting som TV4 Nyheterna rapporterade om tidigare under onsdagen.  Exakt vad som står i breven varierar. En person frågar om tanken är att halva pensionen ska gå till höga elfakturor, medan en annan skriver att inget företag ska behöva stänga sin verksamhet för att elkostnaderna överstiger intäkterna. ”Jag vill kunna ge mina barn en trygg jul. Jag vill kunna hålla vårt hem varmt utan att behöva få ont i magen när elräkningen kommer. Är det verkligen för mycket begärt?” skriver en annan person. Bohlin: ”Prekär situation” När statsminister Ulf Kristersson (M) under förra veckan presenterade sin regering stod det klart att den tidigare migrationsministern Carl-Oskar Bohlin (M) ersätter Ebba Busch (KD) som ny energiminister.  Bohlin beskriver läget i södra Sverige som allvarligt. – Södra Sverige befinner sig just nu i en prekär situation med mycket höga elpriser till följd av historiska missgrepp i Sverige när det kommer till energipolitisk inriktning, men också naturligtvis på kontinenten, säger han till TV4 Nyheterna.  Enligt Bohlin är regeringens viktigaste uppgift på kort sikt att stötta södra Sverige. Han pekar bland annat på att regeringen vill få det aviserade elstödet på plats. Samtidigt undersöker Svenska kraftnät möjligheten att betala tillbaka så kallade flaskhalsintäkter till elkunderna. – Vi arbetar så fort vi bara kan. Det här hade naturligtvis kunnat gå ännu snabbare om inte regeringsbildningsprocessen hade dragit ut så mycket på tiden som den nu gjorde, säger han. Så ska elpriserna ner på sikt  På frågan om en sänkt elskatt kan bli aktuell ger Bohlin inget tydligt besked. – Jag har inga sådana besked i dag. Framåt får man naturligtvis utvärdera hur vi på bästa sätt kan stötta Sverige, säger han. På en lång sikt handlar det enligt honom om att få mer planerbar energiproduktion.  – Vi kan inte ha en ordning i Sverige där elpriset sticker upp i himlen så fort väderförutsättningarna för elproduktion inte finns. Vi behöver ha mer stabil elproduktion för att människor ska kunna veta vad elpriset blir i morgon, nästa månad och så vidare, säger han.
+
+[Read Full Article](https://www.tv4.se/artikel/2cFwN9ZD6KDkQEMYUxFO0J/svenskarnas-elilska-vaexer-ministern-prekaer-situation)
+
+---
+
+## Ny covidvariant sprids: ”Man ska inte vara särskilt orolig”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Covid-19-pandemin satte djupa spår i Sverige med hårda restriktioner kring juletid. Några år senare fortsätter nya versioner och mutationer av viruset att dyka upp. Den senaste varianten, PJ2.1., har tillsammans med influensan gjort att antalet patienter som behöver sjukhusvård och intensivvård har ökat, enligt Folkhälsomyndigheten. Samma symtom som covid Statsepidemiologen Anders Johansson menar att den nya covidvarianten är nära släkt med omikron och att symtomen är samma som tidigare: förkylning, halsont, feber och hosta. – Det är ingen skillnad på symtomen, säger han. Johansson är tydlig med att det inte finns anledning att oroa sig för den nya varianten, men att personer i riskgrupp borde vaccinera sig. – Är man 75 och äldre är man i riskgruppen. Då borde man vaccinera sig, säger han. Influensan slår hårdare Johansson säger att influensan är mer allvarlig än covid. Förra året var det fler som blev inlagda på grund av influensa än covid och andelen som fick allvarlig sjukdom var större bland dem som fick influensa. – Influensan har ändrat sig så mycket att det finns fler mottagliga personer. Då blir det fler som blir sjuka och fler som blir allvarligt sjuka. Det kan också drabba lite yngre personer hårdare än covid-19, säger han. Testning för covid rekommenderas främst för personer i riskgrupp, men är inte farligt för yngre. När det gäller influensan rekommenderas vaccination redan från 65 års ålder. Även yngre personer i riskgrupp bör vaccinera sig. – Influensavaccin erbjuds även till betydligt yngre personer. Det är inget fel att ta den alls, säger Johansson.
+
+[Read Full Article](https://www.tv4.se/artikel/5RXDeRoxvKsinxZwtMTS0J/ny-covidvariant-sprids-man-ska-inte-vara-saerskilt-orolig)
+
+---
+
+## Ledare: Larmet går – högerextrema styr åter i Tyskland
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+För första gången sedan andra världskriget leds en tysk delstat av ett högerextremt parti. Om AFD når hela vägen till makten i Berlin blir konsekvenserna enorma.
+
+[Read Full Article](https://www.dn.se/ledare/larmet-gar-hogerextrema-styr-ater-i-tyskland/)
+
+---
+
+## Trumps förmögenhet minskar – Truth Social och kryptovalutor ligger bakom
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Trumps förmögenhet har minskat med 7,2 miljarder kronor under 2026, enligt Bloomberg Billionaires Index. Bakom nedgången ligger bland annat börsras för bolaget bakom Truth Social och fallande värde på en Trump-kopplad kryptovaluta.
+
+[Read Full Article](https://www.dn.se/ekonomi/trumps-formogenhet-minskar-truth-social-och-kryptovalutor-ligger-bakom/)
+
+---
+
+## ”Jag känner igen Anne Carsons röst från hennes allra första böcker”
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Lars-Håkan Svensson berättar hur det är att översätta Nobelpristagarens litteratur: ”Det har varit en ytterst stimulerande uppgift”.
+
+[Read Full Article](https://www.hd.se/kultur/jag-kanner-igen-anne-carsons-rost-fran-hennes-allra-forsta-bocker/)
+
+---
+
+## 88-årig kvinna bestulen på smycken och pengar
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En 88-årig kvinna i Ängelholm har blivit bestulen på värdesaker och besparingar efter att ha lurats av en falsk bankman.
+
+[Read Full Article](https://www.hd.se/angelholm/88-arig-kvinna-bestulen-pa-smycken-och-pengar/)
+
+---
+
+## ”Jag känner igen Anne Carsons röst från hennes allra första böcker”
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Lars-Håkan Svensson berättar hur det är att översätta Nobelpristagarens litteratur: ”Det har varit en ytterst stimulerande uppgift”.
+
+[Read Full Article](https://www.sydsvenskan.se/kultur/jag-kanner-igen-anne-carsons-rost-fran-hennes-allra-forsta-bocker/)
+
+---
+
+## 39-årig man inför rätta – hittades i 6-årig flickas säng
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+När mamman tittade till sin dotter på kvällen upptäckte hon en främmande man i flickans säng. Det visade sig vara en dömd sexualbrottsling. Nu ställs den 39-åriga mannen inför rätta igen, misstänkt för flera brott.
+
+[Read Full Article](https://www.sydsvenskan.se/lund/39-arig-man-infor-ratta-hittades-i-6-arig-flickas-sang/)
+
+---
+
+## Åtta döda i ukrainsk attack mot Ryssland
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80998&utm_medium=rss)
+
+---
+
+## Blir Sverige en digital koloni för datacenter?
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Slumpar vi bort vår el mot alltför lite i gengäld, eller bör vi välkomna datahallarna?
+
+[Read Full Article](https://www.svd.se/a/Ebp8Q5/blir-sverige-en-digital-koloni-for-datacenter?utm_medium=rss)
+
+---
+
+## Rysk konvoj eskorteras av krigsfartyg utanför Sverige
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En rysk fartygskonvoj eskorteras på onsdagen av ett krigsfartyg utanför Sveriges kust. Flera gånger i veckan passerar fartyg med koppling till Rysslands militär och vapenindustri och de är tänkbara måltavlor för Ukraina. – Ukraina har en ambition att nå Ryssland på oväntade ställen. Men det måste vägas emot riskerna, säger Hans Liwång vid Försvarshögskolan.
+
+[Read Full Article](https://www.dn.se/varlden/rysk-konvoj-eskorteras-av-krigsfartyg-utanfor-sverige/)
+
+---
+
+## Skatteverket agerar efter skenskrivningar: ”Lex Ulla-Lena”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Efter TV4 Nyheternas uppmärksammande av Ulla-Lena Lindqvist som upptäckte att flera hundra personer stod skrivna på hennes sommarstuga lyckades hon få upprättelse. Skatteverket tog bort alla som var felaktigt skrivna på adressen efter påtryckningar från finansminister Elisabeth Svantesson (M), och Ulla-Lena själv. Nu har Skatteverket lanserat en ny digital tjänst för att fler ska kunna få samma upprättelse. Där kan privatpersoner gå in och se vilka som är skrivna på småhusen man äger. I samma tjänst kan man även anmäla om nån står felaktigt skriven där. – Jag tycker att det är helt fantastiskt att det här problemet är löst nu. Jag gick ju in direkt och testade och det är hur enkelt som helst att gå in och ta reda på de här uppgifterna. Det är verkligen en befrielse, säger Ulla-Lena Lindqvist. ”Lex Ulla-Lena” Även Ulla-Lenas ombud från Centrum för rättvisa, Fredrik Bäärnhielm Thorslund, är positiv till den nya tjänsten. – I grunden är det här väldigt bra. Det här har ju varit en känd lucka i systemet att fritidshusägare har varit mer eller mindre rättslösa när människor har skrivit sig på deras stugor. Och det här uppdraget fick ju Skatteverket i våras av regeringen efter att Ulla-Lenas fall uppmärksammades stort i media, så det blir ju en sorts lex Ulla-Lena, säger han. För Ulla-Lena har kampen mot staten fått utdelning. Nu hoppas hon att fler ska hjälpas. – Det känns konstigt också att man måste dra igång en så stor apparat för att myndigheterna skulle ta till sig och börja jobba med problemet. Men huvudsaken är att det har fått resultat som också kan hjälpa andra, säger hon. Finns förbättringspotential Skatteverket skriver i sitt pressmeddelande att de planerar att förbättra den digitala tjänsten under våren. Privatpersoner ska då kunna se om personer med ett samordningsnummer, ett slags personnummer för dem som inte är folkbokförda i Sverige, är kopplade till adressen.  I Ulla-Lenas fall hade en stor del av de skrivna på hennes stuga samordningsnummer och hade angett den som en kontaktadress, motsvarigheten till en folkbokföringsadress. Fredrik Bäärnhielm Thorslund välkomnar att Skatteverket planerar att göra tjänsten ännu bättre för de som har samma problem. – För att det här ska funka på ett tillfredsställande sätt måste en lösning för även det komma på plats, så att även de här kontaktadressregistreringarna kan anmälas och åtgärdas. Det är väldigt viktigt, säger han.
+
+[Read Full Article](https://www.tv4.se/artikel/3XGSMMtq4moCsYNtHt5DUw/skatteverket-agerar-efter-skenskrivningar-lex-ulla-lena)
+
+---
+
+## Nobelpristagaren Anne Carson träffar elever på Rinkeby bibliotek: ”Hon verkade kaffesugen”
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Elever från Enbacksskolan i Tensta och Askebyskolan i Rinkeby välkomnade årets Nobelpristagare i litteratur Anne Carson till Rinkeby bibliotek – med luciatåg, fika och diktuppläsning. – Jag frågade om det är kallt att bo på Island och varför hon skriver om mytologi, säger niondeklassaren Ahmed Abdinasir Ali.
+
+[Read Full Article](https://www.dn.se/kultur/nobelpristagaren-anne-carson-traffar-elever-pa-rinkeby-bibliotek-hon-verkade-kaffesugen/)
+
+---
+
+## Spotify kapar 400 jobb – oro även i Sverige
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Spotify varslar 400 personer och ändrar reglerna för distansarbete. Draget väcker hård kritik från…
+
+[Read Full Article](https://www.svd.se/a/vkAJ3X/spotify-varslar-400-personer-andrar-regler-for-distansarbete?utm_medium=rss)
+
+---
+
+## Hus i Löddeköpinge får ny ägare
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/hus-i-loddekopinge-far-ny-agare/)
 
 ---
 
 ## New owners of villa
 **Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
 _No summary text available from RSS._
 
-[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/nya-agare-till-villa-nOCFk/)
+[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/nya-agare-till-villa-5HiKF/)
 
 ---
 
-## Åkerianställd greps för stora stölder av diesel
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det NV-skånska åkeriet har haft stora problem med svinn av diesel. Nu misstänks en av förarna för att ha stulit diesel för en halv miljon kronor. Han greps på bar gärning av företagets fordonschef efter en tids spaning.
-
-[Read Full Article](https://www.hd.se/orkelljunga/akerianstalld-greps-for-stora-stolder-av-diesel/)
-
----
-
-## Min tvååring började skrika åt prinsessan Madeleines tv-serie
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det finns något obehagligt med enfaldig överklassfåfänga som tillåts ströva fritt. Allt med ”Jakten på Nuna” är obeskrivligt slappt och obegåvat.
-
-[Read Full Article](https://www.hd.se/kultur/min-tvaaring-borjade-skrika-at-prinsessan-madeleines-tv-serie/)
-
----
-
-## Insändare. Noterat av DN:s läsare den 7 december
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-INSÄNDARE. Dagens Nyheters läsare ger sin syn på läget i Sverige och världen samt DN:s innehåll måndagen den 7 december.
-
-[Read Full Article](https://www.dn.se/insandare/noterat-av-dns-lasare-den-7-december-3/)
-
----
-
-## Brattåsdömd släpps ur häktet
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Den 45-årige man som tidigare dömts till 14 års fängelse för medhjälp till dubbelmordet i Brattås 2005 släpps ur häktet i väntan på hovrättens dom. Det meddelar Hovrätten för nedre Norrland i ett pressmeddelande.
-
-[Read Full Article](https://www.hd.se/sverige/brattasdomd-slapps-ur-haktet/)
-
----
-
-## Brattåsdömd släpps ur häktet
+## 70-talsvilla i Höllviken har priset har ökat kraftigt
 **Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Den 45-årige man som tidigare dömts till 14 års fängelse för medhjälp till dubbelmordet i Brattås 2005 släpps ur häktet i väntan på hovrättens dom. Det meddelar Hovrätten för nedre Norrland i ett pressmeddelande.
-
-[Read Full Article](https://www.sydsvenskan.se/sverige/brattasdomd-slapps-ur-haktet/)
-
----
-
-## Emma Bouvin: Beslutet ligger i händerna på två rabbiner i 90-årsåldern
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Inom en vecka kan Benjamin Netanyahus tid vid makten vara över. Gadi Eisenkot satsar på att bli Israels nästa premiärminister – och om han lyckas blir han den första som röstas igenom utan att vara säker på vad han egentligen har för stöd. Hur ska det gå till? DN:s Emma Bouvin svarar på fem frågor.
-
-[Read Full Article](https://www.dn.se/varlden/emma-bouvin-beslutet-ligger-i-handerna-pa-tva-rabbiner-i-90-arsaldern/)
-
----
-
-## Nu tjöt mobilerna – men med fördröjning
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Larmet kom – men med någon minuts fördröjning. Inför testet var SOS Alarm inloggad i systemet för länge, vilket gjorde att de kastades ut när det väl var dags. – Vi var väl för ivriga, säger Henrik Larsson vid Myndigheten för civilt försvar (MCF).
-
-[Read Full Article](https://www.sydsvenskan.se/sverige/nu-ska-mobilerna-tjuta-igen/)
-
----
-
-## Flera rånoffer hotade med pistol i Helsingborg
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Inom loppet av åtta dagar har tre väpnade rån eller rånförsök skett i Helsingborg. Nu ska polisen undersöka om det finns ett samband. Samtidigt är en man gripen efter söndagens händelse.
-
-[Read Full Article](https://www.hd.se/helsingborg/flera-ranoffer-hotade-med-pistol-i-helsingborg/)
-
----
-
-## Efter knivlarmet på Västervångsskolan – pojke misstänks för fler brott
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Den 16-årige pojke som sitter häktad misstänkt för förberedelse till mord är nu misstänkt för ytterligare brott som ska ha skett förra hösten.
-
-[Read Full Article](https://www.hd.se/landskrona/efter-knivlarmet-pa-vastervangsskolan-pojke-misstanks-for-fler-brott/)
-
----
-
-## Tv och klockor stals vid bostadsinbrott
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-En bostad på Industrigatan i centrala Perstorp drabbades av inbrott i förra veckan.
-
-[Read Full Article](https://www.hd.se/angelholm/tv-och-klockor-stals-vid-bostadsinbrott/)
-
----
-
-## Max Hjelm: Vad tänkte Säpo när de lämnade Ebba Buschs hem oskyddat?
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Sådant här ska inte få hända.
-
-[Read Full Article](https://www.dn.se/ledare/max-hjelm-vad-tankte-sapo-nar-de-lamnade-ebba-buschs-hem-oskyddat/)
-
----
-
-## Tolkningar av Nobelpriset lyser upp Stockholm
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Totalt 19 ljusinstallationer lyser nu upp delar av Tensta och centrala Stockholm. Veckan av ljuskonst ämnar fira Nobelveckan och att priset delades ut för första gången för 125 år sedan.
-
-[Read Full Article](https://www.dn.se/sverige/tolkningar-av-nobelpriset-lyser-upp-stockholm/)
-
----
-
-## Årets prosabok kommer rakt från fronten i Ukraina
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-De bästa böckerna om krig skrivs oftast efteråt. När röken skingrats och erfarenheterna sjunkit in. Likafullt har det redan kommit en rad starka böcker av ukrainska författare. Årets bok är Artem Tjechs drabbande ”Lek med förklädnad”, enligt Jan Eklund.
-
-[Read Full Article](https://www.dn.se/kultur/arets-prosabok-kommer-rakt-fran-fronten-i-ukraina/)
-
----
-
-## MFF-stjärnan: ”Fruktansvärt att mina barn blev lidande”
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-MFF-mittbacken Pontus Jansson figurerade i en stor polisförundersökning startade ett drev mot honom. – Det var fruktansvärt att min fru och mina barn blev så lidande, säger han inför att hans biografi släpps.
-
-[Read Full Article](https://www.sydsvenskan.se/sport/mff-stjarnan-fruktansvart-att-mina-barn-blev-lidande/)
-
----
-
-## Våldtäktsman var skriven på hennes adress: ”Blev livrädd”
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-En pensionär gladde sig åt sin nya lägenhet. Då upptäckte hon att en våldtäktsman som förgripit sig på åldringar var folkbokförd hos henne. – Jag var livrädd att någon skulle komma hit och hämnas, säger hon.
-
-[Read Full Article](https://www.dn.se/sverige/valdtaktsman-var-skriven-pa-hennes-adress-blev-livradd/)
-
----
-
-## Han är en folkbildare med pannben
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Vad händer när det statslösa sinnet, där klanen har högsta auktoritet, möter det förstatligade…
-
-[Read Full Article](https://www.svd.se/a/JnJOvm/han-ar-en-folkbildare-med-pannben?utm_medium=rss)
-
----
-
-## Boende med gemensam el nekas stödpengar: ”Får inget tillbaka”
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Bostadsrättsföreningen Fries har installerat solceller och ”gjort allt” för att sänka elkostnaderna i sina två fastigheter.  Trots det får man inget elstöd i vinter – alla brf:er med gemensam el är uteslutna. Nu tvingas föreningen höja avgiften.
-
-[Read Full Article](https://www.sydsvenskan.se/lund/boende-med-gemensam-el-nekas-stodpengar-far-inget-tillbaka/)
-
----
-
-## Eisenkot utmanar ”israelisk rasism”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Benjamin Netanyahus dagar vid makten kan vara räknade. Men hur annorlunda skulle Israel bli med den…
-
-[Read Full Article](https://www.svd.se/a/g3WQgL/israel-hur-annorlunda-blir-israel-med-gadi-eisenkot-som-premiarminister?utm_medium=rss)
-
----
-
-## Vilma Andersson visade inga känslor i rättssalen
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Så var första rättegångsdagen
-
-[Read Full Article](https://www.tv4.se/artikel/1O14o6ahBPDUy3YGofypaj/vilma-andersson-visade-inga-kaenslor-i-raettssalen)
-
----
-
-## Mina Asp Romefors: Försäljningen är en dödsstöt för Letterboxd
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-The New York Times har köpt filmälskarnas favoritapp, ett socialt nätverk för cineaster som kan logga och dela sina filmupplevelser. Det är dödstöten för appens undegroundkänsla och oberoende.
-
-[Read Full Article](https://www.dn.se/kultur/mina-asp-romefors-forsaljningen-ar-en-dodsstot-for-letterboxd/)
-
----
-
-## ”Det finns ett snabbt sätt att sänka elkostnaderna”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Energibranschen delar den oron inför kommande elräkningar. Men lösningen är inte enbart ett…
-
-[Read Full Article](https://www.svd.se/a/aGPBy2/det-finns-ett-snabbt-satt-att-sanka-elkostnaderna-skriver-energiforetagens-vd?utm_medium=rss)
-
----
-
-## LU:s rektor om utvisade forskaren: ”Ställer frågor om yttrandefrihet”
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Efter utvisningen av Lundaforskaren från Frankrike försvarar universitetets rektor honom. – Att Andreas Malm greps och utvisades från Frankrike ställer frågor om yttrandefrihet och rättssäkerhet, säger Erik Renström.
-
-[Read Full Article](https://www.sydsvenskan.se/lund/lu-s-rektor-om-utvisade-forskaren-vi-ar-inne-pa-en-farlig-vag/)
-
----
-
-## Nytt inbrottsförsök utanför Jonstorp
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-På lördagskvällen hörde en kvinna i 40-årsåldern hur det ryckte i dörren. Polisen rubricerar det som försök till inbrott.
-
-[Read Full Article](https://www.hd.se/hoganas/nytt-inbrottsforsok-utanfor-jonstorp/)
-
----
-
-## Dömdes för Brattåsmorden – släpps ur häktet
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Den 45-årige man, som i september dömdes för dubbelmordet i Brattås 2005, har släppts ur häktet i väntan på hovrättens dom. Hans advokat Jonas Vedin dömer ut bevisningen som otillräcklig. – När det dessutom kommer fram en konkret, alternativ förklaring till vad som kan ha hänt så försämrades oddsen för åklagaren väsentligt, säger han.
-
-[Read Full Article](https://www.dn.se/sverige/brattasdomd-slappt-ur-haktet/)
-
----
-
-## GW:s sågning efter frisläppandet: ”Ett magnifikt magplask”
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-45-årige Johan Jacobsson, dömd till 14 års fängelse för medhjälp till dubbelmordet i Brattås 2005, släpps nu från häktet i väntan på hovrättsdomen, skriver Hovrätten för Nedre Norrland i ett pressmeddelande. Hovrättsförhandlingarna i rätten har pågått sedan den 25 november 2026 och avslutades vid lunch på måndagen. Bara dagar före hovrättsförhandlingarna i Brattåsmorden lämnades ny dna-bevisning in. Det handlar om dna-spår som hittats på en fårskinnsfäll som användes för att täcka över ett av mordoffren. Förundersökningen visar att spåret kommer från en dömd kriminell i området.  ”En situation han inte kunde hantera” Enligt polisprofessorn Leif GW Persson finns bara en rimlig förklaring till att Johan Jacobsson nu släpps på fri fot.  – Jakobsson dömdes i tingsrätten för medhjälp till mord i två fall. Det åtalet måste man nu ha ogillat då, och anledningen till att man gjort det är helt säkert de här nya uppgifterna som framkommit efter den första rättegången. – Så faller det här åtalet då för medhjälp till mord. Då ska han ju frikännas, fortsätter han. Leif GW bedömer att den nya bevisningen innebär att det inte går att slå fast att Jakobsson varit inblandad i själva morden. – Tolkningen är då att det här inte är tillräckligt styrkt och underbyggt, utan det kan mycket väl vara på det viset som han har hävdat, nämligen att han inte på något vis har varit inblandad i själva morden. Utan att han bara hamnat i en situation som han då inte har kunnat hantera. ”Magnifikt magplask” GW är skarpt kritisk till hur Brattås-utredningen skötts av polis och åklagare. – Och ska man beskriva det polisiära åklagarmässiga som har förevarit i det här sammanhanget så är det ju bara då att konstatera att tyvärr så har man gjort sig skyldig till ännu ett magnifikt magplask, vill jag påstå. – Botten, en dålig polisutredning och sedan som kronan på verket ännu en usel polisutredning
-
-Krimprofessorn uttrycker medlidande med de anhöriga efter dagens besked. – Om det är någon som jag känner för så är det ju de anhöriga till Tord och Gerd  som ju har fått sin situation ytterligare förvärrad genom det här som nu har hänt. Det kan inte ha varit någon rolig upplevelse, det som hände idag, fortsätter han. Om Jakobsson frikänns kan han enligt Leif få skadestånd efter att ha suttit häktad i drygt ett halvår.
-
-[Read Full Article](https://www.tv4.se/artikel/122WXOsNXAd3z2PjGWM9Wr/gw-sagar-brattas-utredningen-finns-bara-en-rimlig-tolkning)
-
----
-
-## Ryska soldater dör i en svindlande takt
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Hur står det ukrainska samhället pall mot vedergällande terrorbombning?
-
-[Read Full Article](https://www.svd.se/a/JnJ4MP/ryska-soldater-dor-i-en-svindlande-takt?utm_medium=rss)
-
----
-
-## Yvonne Lombard är död: ”Älskad och saknad”
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Skådespelaren Yvonne Lombard är död, meddelar hennes familj. Hon somnade in på måndagen, ”älskad och saknad av familj och många vänner”, skriver familjen i ett uttalande.
-
-[Read Full Article](https://www.hd.se/noje/yvonne-lombard-ar-dod/)
-
----
-
-## Historiskt om Sachsen-Anhalt får en högerradikal president
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-BERLIN. Den tyska delstaten Sachsen-Anhalt kan få ett högerextremt styre på tisdag. AFD:s toppnamn Ulrich Siegmund är segerviss, eftersom de övriga partierna inte kan enas om en gemensam kandidat.
-
-[Read Full Article](https://www.dn.se/varlden/historiskt-om-sachsen-anhalt-far-en-hogerradikal-president/)
-
----
-
-## Nu tjöt mobilerna – men med fördröjning
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Larmet kom – men med någon minuts fördröjning. Inför testet var SOS Alarm inloggad i systemet för länge, vilket gjorde att de kastades ut när det väl var dags. – Vi var väl för ivriga, säger Henrik Larsson vid Myndigheten för civilt försvar (MCF).
-
-[Read Full Article](https://www.hd.se/sverige/nu-tjot-mobilerna-men-med-fordrojning/)
-
----
-
-## Oxfam: Biståndsnedskärningar gav ebola två månaders försprång i Kongo
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Vattenstationer och latriner som byggdes mot förra utbrottet hade förfallit. Nästan 800 dog medan de reparerades, enligt Oxfam. 
- The post  Oxfam: Biståndsnedskärningar gav ebola två månaders försprång i Kongo  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/oxfam-bistandsnedskarningar-gav-ebola-tva-manaders-forsprang-i-kongo/)
-
----
-
-## Sveriges beslut: EM-kvalar inte hemma mot Belarus
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Fotbollsherrarna inleder EM-kvalet nästa år med ett riktigt tungviktsmöte på hemmaplan. Antingen Norge eller England väntar den 25 september. Nästa hemmamatch – mot Belarus – kommer inte att spelas i Sverige.
-
-[Read Full Article](https://www.dn.se/sport/sveriges-beslut-em-kvalar-inte-hemma-mot-belarus/)
-
----
-
-## Greps av polisen, släpptes – och gjorde om allt igen
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Flera larm kom in om en vårdslös bilist i centrala Landskrona på lördagen. En narkotikapåverkad man greps och fördes till arresten – men när han släpptes gick han raka vägen till bilen och gjorde om det hela igen. Nu misstänks 32-åringen för sex brott på ett dygn.
-
-[Read Full Article](https://www.hd.se/landskrona/greps-av-polisen-slapptes-och-gjorde-om-allt-igen/)
-
----
-
-## Brattåsdömd släpps ur häktet
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
 _No summary text available from RSS._
 
-[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80924&utm_medium=rss)
+[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/70-talsvilla-i-hollviken-har-priset-har-okat-kraftigt/)
 
 ---
 
-## Succésäsongen förändrade allt för Roganovic
+## Tomt i Svedala för 1,9 miljoner
 **Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Han ledde HK Malmö till en historisk SM-final, vann skytteligan och utsågs till ligans MVP. Efter ett explosionsartat genombrott är 20-årige Nikola Roganovic nu en av tio kandidater till Skånebragden 2026.  – Det är ett kvitto på att man är på en god väg, säger handbollsstjärnan, som nu siktar mot VM i sitt nya hemland Tyskland.
-
-[Read Full Article](https://www.sydsvenskan.se/sport/succesasongen-forandrade-allt-for-roganovic/)
-
----
-
-## Blodrött för Tesla och Nvidia på Wall Street
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
 _No summary text available from RSS._
 
-[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80923&utm_medium=rss)
+[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/tomt-i-svedala-for-1-9-miljoner/)
 
 ---
 
-## Bråk i Höganäs – man misstänks för misshandel
+## Svenska blodsugare sprider skräck på Sundance-festivalen
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Elin Grönbloms ”Bloodsuckers” får världspremiär på Sundancefestivalen i början av 2027. Den psykologiska thrillern har valts ut till festivalens Midnight-sektion, ett skyltfönster för nyskapande genrefilm från hela världen.
+
+[Read Full Article](https://www.dn.se/kultur/svenska-blodsugare-sprider-skrack-pa-sundance-festivalen/)
+
+---
+
+## Så har Stortorget sett ut genom åren
 **Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-Under natten mot lördagen fick polisen larm om misshandel i östra Höganäs. En man i 50-årsåldern hade blivit slagen och sparkad, men ville inte följa med ambulansen.
+Stortorget är Ängelholms hjärta. Här har handel bedrivits, bilar parkerat och Rögles matcher visats på storbildskärm. Häng med på en tidsresa som började för 500 år sedan.
 
-[Read Full Article](https://www.hd.se/hoganas/brak-i-hoganas-man-misstanks-for-misshandel/)
+[Read Full Article](https://www.hd.se/angelholm/sa-har-stortorget-sett-ut-genom-aren/)
 
 ---
 
-## Kristofer Ahlström: Vår VMA-beredskap är god – var god dröj en minut
+## Efter elprischocken: Julie vinbar stänger varmköket
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+När elräkningen nästan tredubblades bestämde sig ägarna till Julie vinbar för att ta till drastiska metoder: Tills vidare serverar de bara kalla rätter.  – Vi stänger allting som drar ström som inte är absolut nödvändigt för kärnverksamheten, säger delägaren Martin Sjöstrand.
+
+[Read Full Article](https://www.sydsvenskan.se/dygnet-runt/efter-elprischocken-julie-vinbar-stanger-varmkoket/)
+
+---
+
+## Elin Peters svarar: Hur ska jag besvara den tjatiga frågan?
 **Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-VMA nummer 2 har skickats ut till svenska folket. Med en minuts försening och vissa språkliga skavanker nådde katastroflarmet svenskarnas mobiler. Kristofer Ahlström fick provköra sin dödsångest.
+DN's food editor Elin Peters answers questions about food knowledge, restaurant dishes and good etiquette.
 
-[Read Full Article](https://www.dn.se/kultur/kristofer-ahlstrom-var-vma-beredskap-ar-god-var-god-droj-en-minut/)
+[Read Full Article](https://www.dn.se/mat-dryck/elin-peters-svarar-hur-ska-jag-besvara-den-tjatiga-fragan/)
 
 ---
 
-## Är centerledaren en ny Håkan Juholt?
+## Nya sjukdomsfall på SSAB – grannar kräver svar
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+LULEÅ. SSAB har pausat arbetet med att bygga ett nytt stålverk i Luleå – efter ett 20-tal nya sjukdomsfall under den senaste veckan. Stålbolagets grannar vill veta vad som gör människor sjuka. – Jag vill ha fakta, säger pensionären Gemila Roberts.
+
+[Read Full Article](https://www.dn.se/sverige/nya-sjukdomsfall-pa-ssab-grannar-kraver-svar/)
+
+---
+
+## Kostymförrådet är länsat – och Tahongaflygeln hamnar i gruschefens vardagsrum
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Den klassiska flygeln från pianobaren Tahonga ska hamna i ett vardagsrum i Nordanå. Rekvisitan från musikalen ”Sällskapsresan” kan bli utställning framöver. På onsdagen fylldes Nöjesteatern med alla som skulle hämta prylarna de köpt på auktionen förra veckan.
+
+[Read Full Article](https://www.sydsvenskan.se/dygnet-runt/kostymforradet-ar-lansat-och-tahongaflygeln-hamnar-i-gruschefens-vardagsrum/)
+
+---
+
+## Väg 21 öppen igen efter olycka
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En trafikolycka inträffade strax efter halv fem på onsdagseftermiddagen. Det finns inga uppgifter om personskador.
+
+[Read Full Article](https://www.hd.se/klippan/segt-i-trafiken-pa-vag-21-vid-klippan-efter-olycka/)
+
+---
+
+## Ukrainas premiärminister: Fler ska bli värnpliktiga
 **Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-PODD |
+Ukrainas premiärminister Serhij Koretskyj vill att fler ukrainare blir värnpliktiga genom att skärpa…
 
-[Read Full Article](https://www.svd.se/a/dJlB6o/svd-s-podd-politiken-elisabeth-thand-ringqvist-gor-samma-misstag-som-hakan-juholt?utm_medium=rss)
+[Read Full Article](https://www.svd.se/a/PvRQ37/ukrainas-premiarminister-fler-ska-bli-varnpliktiga?utm_medium=rss)
 
 ---
 
-## Busch första ord om intrånget: ”Det är såklart väldigt tufft”
+## Biljetterna sålde slut till Nick Cave i Malmö – extrakonsert sätts in
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Biljetterna till Nick Caves konserter i Malmö i sommar ska släppas på fredag. Men redan på onsdagen släpptes det förköpsbiljetter till fans som anmält sig till artistens nyhetsbrev. Fast intresset var så stort att biljetterna tog slut snabbt. Därför sätts det nu in en extrakonsert i Malmö.
+
+[Read Full Article](https://www.sydsvenskan.se/dygnet-runt/biljetterna-salde-slut-till-nick-cave-i-malmo-extrakonsert-satts-in/)
+
+---
+
+## Vilma Anderssons egna ord: ”Jag var ganska iskall och målinriktad”
 **Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-Under lördagskvällen misstänks en man ha tagit sig in i KD-ledaren Ebba Buschs hus utanför Uppsala.  Enligt uppgifter till Aftonbladet var Säpos livvakter tillfälligt borta då mannen slog till och Ebba Busch tvingades använda sitt personlarm.  Nu kommenterar Sveriges nya utrikesminister själv händelsen, under en pressträff i Helsingfors. – Det har varit ett ovälkommet besök från en man hemma i min bostad utanför Uppsala, det är såklart väldigt allvarligt. Jag är trygg, jag är stabil, mina barn är trygga. Och nu så är ju det här föremål för en polisutredning, säger Busch och fortsätter: – Det är såklart väldigt tufft när det sker i det som ska vara ens trygga plats hemmavid men nu behöver utredningen få ha sin gilla gång.  Hyllar polisen KD-ledaren hyllar polisens insats. – Jag noterar att polisen agerade otroligt snabbt och att mannen också kunde gripas snabbt och att jag kunde agera resolut för att få ut den här mannen också, säger Ebba Busch. En man är misstänkt i ärendet. – Med hänsyn till att det är en pågående utredning kan jag för närvarande inte lämna några närmare uppgifter om själva händelsen eller den misstänkte. Jag har lämnat utredningsdirektiv till utredarna vid Säkerhetspolisen och när dessa direktiv är utförda ska vi träffas och gå igenom ärendet, säger senior åklagare Mats Ljungqvist i ett pressmeddelande. På fri fot Den misstänkte är numera försatt på fri fot. Säkerhetsexperten Dick Malmlund menar att svenska ministrar måste få ett bättre skydd. – I min värld ska man inte kunna ta sig in i bostaden när personen är, eller inte är, hemma. Skyddet måste finnas där dygnet runt, året om. Så det har väl brustit på något sätt. Det håller inte nivån det ska hålla, säger Dick Malmlund. På måndagen har Sveriges nya utrikesminister besökt Finlands utrikesminister Elina Valtonen i Helsingfors. Ministrarna har diskuterat bilaterala frågor och aktuella utrikes- och säkerhetspolitiska frågor, såsom Rysslands anfallskrig mot Ukraina, stödet till Ukraina och aktuella Natofrågor.
+Förhördes under fem timmar i rätten – påstår att han inte ville döda
 
-[Read Full Article](https://www.tv4.se/artikel/1oQs9cYXhkRmBABFBmuQwu/busch-foersta-ord-om-intranget-det-aer-saklart-vaeldigt-tufft)
-
----
-
-## Därför dröjde VMA-larmet i telefonerna
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Larmet kom – men med någon minuts fördröjning. Inför testet var SOS Alarm inloggad i systemet för länge, vilket gjorde att de kastades ut när det väl var dags. – Vi var väl för ivriga, säger Henrik Larsson vid MCF.
-
-[Read Full Article](https://www.dn.se/sverige/darfor-drojde-vma-larmet-i-telefonerna/)
+[Read Full Article](https://www.tv4.se/artikel/67bf9FAQx9Y0fIwfEA4H9q/vilma-anderssons-egna-ord-jag-var-ganska-iskall-och-malinriktad)
 
 ---
 
-## Ingegärd Waaranperä: Roliga, vassa Yvonne Lombard var ett unikum i svensk teater
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Först togs hon inte riktigt på allvar. Var Yvonne Lombard för rolig? Men sedan gjorde hon verklig skillnad för att Sveriges kvinnliga skådespelare ska få lov att åldras i sitt yrke, skriver DN:s Ingegärd Waaranperä.
-
-[Read Full Article](https://www.dn.se/kultur/ingegard-waaranpera-roliga-vassa-yvonne-lombard-var-ett-unikum-i-svensk-teater/)
-
----
-
-## Sagoprinsessa blev scenisk kunglighet
+## Pengarna är slut – Järvaveckan ställs in
 **Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-09 (today)
 
-Yvonne Lombard stod för en sant unik teaterprestation med sina mer än 70 år på teaterscenen.
+Politikevenemanget Järvaveckan ställs in nästa år. ”Det är klart att det inte går att ersätta och vi…
 
-[Read Full Article](https://www.svd.se/a/kMRzR9/skadespelerskan-yvonne-lombard-avliden-97-ar-gammal?utm_medium=rss)
+[Read Full Article](https://www.svd.se/a/nLA6dJ/jarvaveckan-stalls-in-2027-pa-grund-av-svarare-ekonomiska-forutsattningar?utm_medium=rss)
+
+---
+
+## ”Maria” om våldtäktsdomen: Aldrig haft sexsomni
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Tidigt på morgonen vaknar ”Maria” av att mannen hon tillbringat natten med har sex med henne. Tingsrätten friade mannen från våldtäkt eftersom Maria kan ha agerat sexuellt i sömnen. – Jag har aldrig haft sömnstörningar, säger hon.
+
+[Read Full Article](https://www.dn.se/sverige/maria-om-valdtaktsdomen-aldrig-haft-sexsomni/)
+
+---
+
+## Magdalena Andersson avfärdar avgångskrav
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+S-ledaren Magdalena Andersson är fokuserad på att bilda en ”stark opposition” mot regeringen. Hon tänker inte avgå. – Nu kommer jag att sitta kvar, säger Andersson.
+
+[Read Full Article](https://www.hd.se/sverige/magdalena-andersson-avfardar-avgangskrav/)
+
+---
+
+## Magdalena Andersson avfärdar avgångskrav
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+S-ledaren Magdalena Andersson är fokuserad på att bilda en ”stark opposition” mot regeringen. Hon tänker inte avgå. – Nu kommer jag att sitta kvar, säger Andersson.
+
+[Read Full Article](https://www.sydsvenskan.se/sverige/magdalena-andersson-avfardar-avgangskrav/)
+
+---
+
+## C-upproret rättade in sig i ledet - röstade igenom budgeten
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Ådahl: ”En vänta-och-se-budget”
+
+[Read Full Article](https://www.tv4.se/artikel/2IuY6HsCEm7gW48VeHVkOI/c-upproret-raettade-in-sig-i-ledet-roestade-igenom-budgeten)
+
+---
+
+## Åtal väcks mot influeraren Tate
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Åklagare i Storbritannien väckte åtal på fyra nya punkter mot den kontroversielle och självutnämnde…
+
+[Read Full Article](https://www.svd.se/a/M530wJ/atal-vacks-mot-influeraren-tate-i-storbritannien?utm_medium=rss)
+
+---
+
+## Bästa ädelosten:
+ ”Får övriga att blekna”
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Smakpanelen har testat blåmögelostar och hittat en delikat fullpoängare.
+
+[Read Full Article](https://www.svd.se/a/dJlW8w/test-basta-adelosten-till-pepparkakorna?utm_medium=rss)
+
+---
+
+## Snösmocka närmar sig – väntas 15 centimeter
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Snön drar in över Sverige och kan ge uppemot tre decimeter. I Stockholm ligger en gul varning fram…
+
+[Read Full Article](https://www.svd.se/a/4E14Ag/snon-drar-in-over-stockholm-gul-varning-utfardad?utm_medium=rss)
+
+---
+
+## Insändare. Noterat av DN:s läsare den 9 december
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+INSÄNDARE. Dagens Nyheters läsare ger sin syn på läget i Sverige och världen samt DN:s innehåll onsdagen den 9 december.
+
+[Read Full Article](https://www.dn.se/insandare/noterat-av-dns-lasare-den-9-december-4/)
+
+---
+
+## Angående min barnmorska – vad får jag för skattepengarna?
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.sydsvenskan.se/malmo/angaende-min-barnmorska-vad-far-jag-for-skattepengarna/)
+
+---
+
+## Magdalena Andersson avfärdar avgångskrav
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+S-ledaren Magdalena Andersson är fokuserad på att bilda en ”stark opposition” mot regeringen. Hon tänker inte avgå. – Nu kommer jag att sitta kvar, säger Andersson.
+
+[Read Full Article](https://www.dn.se/sverige/magdalena-andersson-avfardar-avgangskrav/)
+
+---
+
+## Magdalena Andersson avfärdar avgångskrav
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+S-ledaren Magdalena Andersson är fokuserad på att bilda en ”stark opposition” mot regeringen.
+
+[Read Full Article](https://www.svd.se/a/GPaEvB/magdalena-andersson-avfardar-avgangskrav?utm_medium=rss)
+
+---
+
+## Hemtjänsten i Klippan rankas bäst i Sverige
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Målmedvetet arbete ger resultat. Klippans hemtjänst har utsetts till landets bästa i en välkänd ranking.  – Vi har jobbat hårt för detta, det betyder jättemycket, säger Ingela Holmström, verksamhetschef för äldreomsorgen i Klippans kommun.
+
+[Read Full Article](https://www.hd.se/klippan/hemtjansten-i-klippan-ar-bast-i-sverige/)
+
+---
+
+## Kristina Lindquist: Har Sverige blivit mindre fritt? Ta en öl
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Civilsamhällesorganisationen Civicus har nedgraderat Sveriges status från ”öppet” till ”begränsat”. Här gäller det att vakta sin tunga, konstaterar Kristina Lindquist.
+
+[Read Full Article](https://www.dn.se/kultur/kristina-lindquist-har-sverige-blivit-mindre-fritt-ta-en-ol/)
+
+---
+
+## Nya anklagelser riktas mot häktad influencer
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80996&utm_medium=rss)
+
+---
+
+## Snön är på ingång – kan ligga kvar
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Ny snö är på ingång runt om i Sverige. I Stockholm har en gul varning utfärdats då uppemot 15 centimeter ska falla – och det vita täcket kan bli kvar, även i söder. – Det är generellt kallt i Sverige och minusgrader, säger meteorologen Toni Fuentes.
+
+[Read Full Article](https://www.dn.se/sverige/snon-ar-pa-ingang-kan-ligga-kvar/)
+
+---
+
+## EU:s nya handelsvapen mot USA och Kina: ”En snabbladdad bazooka”
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+BRYSSEL. EU ska snabbt kunna slå tillbaka om till exempel USA eller Kina använder handelsutpressning som politiskt maktmedel. Bland annat föreslås en ”kill switch” – att kommissionen själv får införa nya tullar och importrestriktioner.
+
+[Read Full Article](https://www.dn.se/varlden/eus-nya-handelsvapen-mot-usa-och-kina-en-snabbladdad-bazooka/)
+
+---
+
+## Regeringens budget får grönt ljus – C röstar för
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.svd.se/a/0p33lG?pinnedEntry=80995&utm_medium=rss)
+
+---
+
+## Häktad tonåring erkänner brott
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Åklagare om skjutningarna i Jordbro: ”Vi kan i dagsläget inte se att de unga offren har någon koppling till gängkriminalitet.”
+
+[Read Full Article](https://www.dagen.se/nyheter/haektad-tonaring-erkaenner-brott/10675054)
+
+---
+
+## Skånetrafiken märker ökning av AI-skrivna klagomål
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Allt fler resenärer tycks använda AI för att formulera klagomål och frågor till Skånetrafiken. Det kan leda till att ärendena blir mer svårtolkade och tidskrävande än vad problemen egentligen är. – Ofta handlar det bara om hur kunden ska få tillbaka ersättning för en resa, säger Jimmi Nordqvist, enhetschef för support och system på Skånetrafiken.
+
+[Read Full Article](https://www.dn.se/sverige/skanetrafiken-marker-okning-av-ai-skrivna-klagomal/)
+
+---
+
+## Regeringen får igenom budget med SD-stöd – alla C-ledamöter på plats röstade för
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Regeringens budget för 2027 röstas igenom i riksdagen med Sverigedemokraternas stöd. De SD-kritiska C-ledamöterna valde också att stödja regeringen.
+
+[Read Full Article](https://www.dn.se/sverige/regeringen-far-igenom-sin-budget-med-sd-stod-alla-c-ledamoter-rostade-for/)
+
+---
+
+## Rökspår över skånska himlen – såg ut som kraschande flygplan
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+I går eftermiddag såg flera nordvästskåningar vad som såg ut att vara ett svart rökspår över himlen. Tipsare som hörde av sig till HD befarade att det hela kunde handla om ett flygplan som var på väg att störta, men förklaringen var enklare än så.
+
+[Read Full Article](https://www.hd.se/skane/rokspar-over-skanska-himlen-sag-ut-som-kraschande-flygplan/)
+
+---
+
+## Därför slutar skånska stjärnan: ”Nyfiken på livet utanför simningen”
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Sveriges bästa bröstsimmare avslutar karriären. Ett oväntat men noga genomtänkt beslut av 28-åriga Sophie Hansson, som har varit Helsingborgs simsällskap trogen hela simkarriären. – Jag har fått uppleva mer än den där lilla tonåriga Sophie ens kunde drömma om, säger VM- och EM-guldmedaljören.
+
+[Read Full Article](https://www.sydsvenskan.se/sport/darfor-slutar-skanske-stjarnan-nyfiken-pa-livet-utanfor-simningen/)
+
+---
+
+## Åklagaren om intrånget: Han har ju en förklaring
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Den man som misstänks ha sökt upp utrikesminister Ebba Busch (KD) i hennes hem har berättat varför, enligt åklagaren. – Han har ju en förklaring till detta, så klart, säger Mats Ljungqvist till Expressen.
+
+[Read Full Article](https://www.sydsvenskan.se/sverige/aklagaren-om-intranget-han-har-ju-en-forklaring/)
+
+---
+
+## Tonåring från Malmö erkänner dödsskjutning i Jordbro: ”Blivit tvingad”
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En 16-årig pojke häktas misstänkt för dödsskjutningen av en pojke i 15-årsåldern i Jordbro söder om Stockholm i söndags. I de inledande förhören erkänner pojken men säger att han blivit tvingad att skjuta efter att ha blivit utpressad.
+
+[Read Full Article](https://www.hd.se/skane/tonaring-fran-malmo-erkanner-dodsskjutning-i-jordbro-blivit-tvingad/)
+
+---
+
+## Slut på slakt av småtuppar i EU
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Massdödande av miljontals nyfödda tuppkycklingar måste upphöra och burhöns förbjudas i EU – men…
+
+[Read Full Article](https://www.svd.se/a/R19AMA/slut-pa-slakt-av-smatuppar-i-eu?utm_medium=rss)
+
+---
+
+## Uppgifter: Påstår att han ville bjuda Ebba Busch på bakverk
+**Outlet:** Dagens Nyheter (DN)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Mannen som misstänks ha tagit sig in hos utrikesminister Ebba Busch (KD) har en historik av psykisk ohälsa och påstod att han ville bjuda på bakverk, enligt uppgifter till DN.
+
+[Read Full Article](https://www.dn.se/sverige/uppgifter-pastar-att-han-ville-bjuda-ebba-busch-pa-bakverk/)
+
+---
+
+## Bohlin har rätt om elen – på en enda punkt
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Nyinstallerad energiminister, Carl-Oskar Bohlin (M).
+
+[Read Full Article](https://www.sydsvenskan.se/opinion/bohlin-har-ratt-om-elen-pa-en-enda-punkt/)
+
+---
+
+## Värsta ”brottet” på festen enligt Hovet?
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.svd.se/a/5367ge/varsta-brottet-pa-festen-enligt-hovet?utm_medium=rss)
+
+---
+
+## Författaren Torbjörn Säfve är död
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Författaren och dramatikern Torbjörn Säfve är död. Det meddelar familjen till TT.
+
+[Read Full Article](https://www.svd.se/a/pMAR8E/forfattaren-torbjorn-safve-ar-dod?utm_medium=rss)
+
+---
+
+## Ingvar Carlsson får Sveriges främsta utmärkelse
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Före detta statsministern Ingvar Carlsson tilldelas utmärkelsen Kungliga serafimerorden. Det är Sveriges främsta utmärkelse och det blir första gången sedan 1974 som en svensk medborgare som inte är medlem av kungahuset får den.
+
+[Read Full Article](https://www.sydsvenskan.se/sverige/ingvar-carlsson-far-sveriges-framsta-utmarkelse/)
+
+---
+
+## Författaren Torbjörn Säfve är död
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80993&utm_medium=rss)
+
+---
+
+## Tårtmakaren: Släckte ljuset på Nobelfesten
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+När ljuset tonas ned i Blå hallen vet gästerna att det är dags för Nobelbankettens klimax – paraden…
+
+[Read Full Article](https://www.svd.se/a/R19A05/tartmakaren-jag-slackte-ljuset-pa-nobelfesten?utm_medium=rss)
+
+---
+
+## Vägrar avslöja: ”Gick inte att få majoritet”
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Elskatten blir högre nästa år – trots att såväl M, KD och L som SD lagt förslag om ett stopp.
+
+[Read Full Article](https://www.svd.se/a/wdeBdn/vagrar-avsloja-gick-inte-att-fa-majoritet?utm_medium=rss)
+
+---
+
+## Författaren Torbjörn Säfve är död
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Författaren och dramatikern Torbjörn Säfve är död. Det meddelar familjen till TT. Säfve var bland annat känd för sina romaner om Vladimir Majakovskij och Ivan Aguéli.
+
+[Read Full Article](https://www.sydsvenskan.se/noje/forfattaren-torbjorn-safve-ar-dod/)
+
+---
+
+## Ica plockar bort julreklam efter protester från kristna
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Reklamen fick syrisk-ortodoxa kyrkan att avboka julkassar från Ica.
+
+[Read Full Article](https://www.dagen.se/nyheter/ica-plockar-bort-julreklam-efter-protester-fran-kristna/10674393)
+
+---
+
+## ”Shamanen” opererad – tarmar hade flyttat på sig
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Norges prinsessa Märtha Louises make Durek Verrett har opererats akut, rapporterar VG.
+
+[Read Full Article](https://www.hd.se/varlden/shamanen-opererad-tarmar-hade-flyttat-pa-sig/)
+
+---
+
+## Efter hjärtproblemen: Eriksen avslutar karriären
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Christian Eriksen avslutar fotbollskarriären. Dansken har inte spelat sedan i somras då han kollapsade under en match – för andra gången. – Ingen läkare eller någon annan har sagt åt mig att sluta, säger han i en video på Instagram.
+
+[Read Full Article](https://www.sydsvenskan.se/sport/christian-eriksen-avslutar-karriaren/)
+
+---
+
+## Liten snöchans under fredagen – men ingen vit skrud på Lucia
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Vita flingor väntar, men det blir knappast något snötäcke till Lucia i Helsingborg. Däremot finns chans till solglimtar under helgen.
+
+[Read Full Article](https://www.hd.se/vadret/liten-snochans-under-fredagen-men-inget-vit-skrud-pa-lucia/)
+
+---
+
+## Hon knegar på bygget och elitsatsar i Rögle: ”Hade blivit galen annars”
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Jobb och hockey tolv timmar varje dag. 20 000 steg innan träningen. Johanna Kellander behöver kombinera två karriärer för att kunna spara ihop till sin dröm – och inte bli knäpp i huvudet.
+
+[Read Full Article](https://www.hd.se/sport/hon-knegar-pa-bygget-och-elitsatsar-i-rogle-hade-blivit-galen-annars/)
+
+---
+
+## Felicia Ferreira: ”Saknaden är sjukt stor min fina bror, du var bara 15 år”
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Barnens sorg efter mordet i Jordbro är hela Sveriges angelägenhet.
+
+[Read Full Article](https://www.dagen.se/ledare/felicia-ferreira-saknaden-aer-sjukt-stor-min-fina-bror-du-var-bara-15-ar/10674580)
+
+---
+
+## HIF värvar anfallare från Värnamo
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Den 19-åriga anfallaren Linéa Nordén är klar för HIF på ett tvåårsavtal. Närmast kommer hon från spel i IFK Värnamo i division 1.
+
+[Read Full Article](https://www.hd.se/sport/hif-varvar-anfallare-fran-varnamo/)
+
+---
+
+## ”Det här var en del av hennes hämnd”
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Ett av världens kändaste modeplagg har auktionerats ut – till mycket högre pris än väntat.
+
+[Read Full Article](https://www.svd.se/a/xJ307Q/prinsessan-dianas-hamndklanning-auktioneras-ut?utm_medium=rss)
+
+---
+
+## Diplomat: ”Märkligaste tillsättningen jag sett”
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Flera sittande ambassadörer fick se sig förbigångna när en statssekreterare utsågs till Sveriges…
+
+[Read Full Article](https://www.svd.se/a/bknPBe/kritik-mot-utnamningen-av-charlotte-kugelberg-till-fn-ambassador?utm_medium=rss)
+
+---
+
+## ”Sydafrikaner ser mitt pris som seger över Trump”
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Navanethem ”Navi” Pillay, mottagare av Nobels fredspris, säger att landsmännen i Sydafrika ser hennes pris som en seger över USA:s president Donald Trump.
+
+[Read Full Article](https://www.hd.se/varlden/sydafrikaner-ser-mitt-pris-som-seger-over-trump/)
+
+---
+
+## EU vill ha snabbare handelsvapen vid tvister
+**Outlet:** Svenska Dagbladet (SvD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+EU-kommissionen vill ha ett lättare och snabbare handelsvapen vid sidan om sin ”bazooka” för att…
+
+[Read Full Article](https://www.svd.se/a/Qrm6XR/eu-laddar-om-sin-handelsbazooka?utm_medium=rss)
+
+---
+
+## 16-åring erkänner mord i Jordbro – styrdes från utlandet
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En 16-årig pojke häktas på sannolika skäl misstänkt för mord, mordförsök och grovt vapenbrott efter dödsskjutningen i Jordbro söder om Stockholm i söndags, där en 15-årig pojke sköts till döds.  Det framgår nu att den misstänkte 16-åringen ska ha varit styrd från personer utomlands, enligt försvarsadvokat Christer Wersäll. – Bakom dådet ligger ett allvarligt hot mot honom själv och mot hans familj. Ett mordhot, säger han. Kan du utveckla det? – Det förefaller vara styrt från någon person som befinner sig utomlands som har så att säga väglett honom. Det finns också en bakomliggande utpressningshistoria och jag kan inte tyvärr gå in ytterligare på detta med tanke på förundersökningssekretessen, säger advokat Wersäll. ”Han har erkänt” I förhören säger den misstänkte 16-åringen att han ”inte har några invändningar mot åklagarens åtalspunkter”. Advokat Wersäll tolkar det som ett erkännande. – Det får uppfattas så, säger han. Åklagare Daniel Insulander vill inte gå in på detaljerna i åtalet. – Vår uppfattning är att brotten har begåtts i en gängkontext men vi kan i dagsläget inte se att de unga offren har någon koppling till gängkriminalitet, säger åklagare Daniel Insulander.  – Vi har en bild av motivet. Vi har bild om hur det ser ut. Sen om de visar sig stämma i slutändan får vi se, fortsätter han. Minnesstund i Jordbro Under måndagen hölls en minnesstund för den 15-åriga pojke som sköts till döds. Hundratals samlades för en tyst minut.  Ytterligare en minderårig pojke sitter anhållen misstänkt för anstiftan till mord, mordförsök och vapenbrott. Han nekar till brott, enligt sin försvarsadvokat, rapporterar SVT Nyheter.
+
+[Read Full Article](https://www.tv4.se/artikel/4viVwcMKPQoCjZ3HYBwEXw/16-aring-erkaenner-mord-i-jordbro-styrdes-fran-utlandet)
+
+---
+
+## Finländsk skyttetränare ska ge Sverige nya framgångar
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+När förre tränaren Jean Marc Chabloz lämnade jobbet som skyttetränare i landslaget föll valet av ersättare på finländske Jonne Kähkönen. Han har tidigare varit tränare åt stjärnorna i det italienska landslaget och ser en skillnad mellan den svenska och den italienska landslagskulturen
+
+– Med det här laget har det varit ganska lätt. Alla gillar att jobba tillsammans och använder varandra till att köra hårdare eller lugnare på ett eller annat pass, säger Jonne Kähkönen.
+
+– De var lite mer ”vad är det bästa för mig”, ler Jonne.  Nya idéer i träningen Elvira Öberg beskriver tränarbytet som motiverande. Hon tillbringar nu mycket tid med både Kehkönen och landslagets andra skyttetränare Johan Hagström – Det har blivit ganska mycket nytt i och med att jag har jobbat nästan bara med Jean-Marc tidigare. Så jag har ju fått nästan två nya skyttetränare. Att få in lite nytt, lite nya idéer, lite nya tankar, kanske ett nytt perspektiv på skyttet har ändå varit motiverande tycker jag, säger hon. Fokus på helheten  Sebastian Samuelsson ser positiva effekter av Kähkönens bakgrund i Italien.
+
+– I grunden så är han ju ändå en lugn och stabil finne, så att man matchar ändå rätt bra. Men det är klart att vi är medvetna också om att han har jobbat med några av de bästa skidskyttarna i världen och det är klart att det är väldigt intressant att höra hur de fungerar på träning och vad de är duktiga på och att man kanske kan försöka snappa upp någonting som Vittozzi eller Giacomel har gjort, säger Samuelsson.
+
+Skidskyttarnas tredje världscupvecka inleds torsdag 10 december i franska Le Grand Bornand.
+VM avgörs i Estland i februari 2027.
+
+[Read Full Article](https://www.tv4.se/artikel/24mcNzkrBDvW5LetjykWpH/finlaendsk-skyttetraenare-ska-ge-sverige-nya-framgangar)
+
+---
+
+## Tomt i Bunkeflostrand för 7,6 miljoner
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.sydsvenskan.se/fastighetsaffarer/tomt-i-bunkeflostrand-for-7-6-miljoner/)
+
+---
+
+## Åsljunga Mekaniska: Intäkterna ökade 2026
+**Outlet:** Helsingborgs Dagblad (HD)
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Åsljunga Mekaniska Aktiebolag omsatte nästan 4,4 miljoner kronor senaste året.
+
+[Read Full Article](https://www.hd.se/foretagsnytt/asljunga-mekaniska-intakterna-okade-2026/)
+
+---
+
+## Stänger hela byggarbetsplatsen – efter sjukdomslarm
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+SSAB stänger ner hela området på Svartön där det nya stålverket byggs. Detta efter att flera arbetare har insjuknat. Enligt NSD är beslutet taget i förebyggande syfte och av säkerhetsskäl, och inte om något nytt sjukdomsfall eller gaslarm.  – Vi bekräftar att all byggverksamhet har stoppats på området, vilket berör några hundra byggnadsarbetare, säger Martin Gidlund, pressansvarig på SSAB till TV4 Nyheterna. Symptombilden omfattar näsblod, svårigheter med andningen, sköldkörtelproblem och förlamande trötthet. Andrej Horkovy som arbetar som mättekniker vid stålverket efterfrågar åtgärder.  – Det får inte fortsätta så här i framtiden. De måste göra något. Det handlar om hälsan för arbetarna, säger han. ”Ser allvarligt på uppgifter” Fackförbundet Byggnads uppger för TV4 Nyheterna att förbundet ska hålla ett möte med SSAB senare under tisdagen. – Vi ser allvarligt på uppgifterna om att områden stängs av vid SSAB:s bygge i Luleå. På mötet med SSAB kl. 13 vill vi få besked om varför områdena stängs, om någon kan ha utsatts för risker och vilka åtgärder som krävs innan arbetet kan återupptas, säger Claes Danell, ordförande för Byggnads Norrbotten. – Det måste vara säkert för alla som jobbar där, även för dem som är anställda hos underentreprenörerna, fortsätter han. Över 40 målsägande Det pågår en förundersökningen om miljöbrott med anledning av sjukdomsfallen. Miljöåklagaren Åse Schoultz, som leder förundersökningen, uppger att det finns drygt 40 målsägande.  Schoultz vill inte kommentera misstankarna närmare med hänvisning till den pågående utredningen, men uppger för TV4 Nyheterna att det är en komplicerad utredning. – Det är en svår och komplicerad utredning. Vi kommer behöva medicinsk expertis i utredningen, säger Åse Schoultz till TV4 Nyheterna. Polisen utreder en separat utredning om misstänkt arbetsmiljöbrott och vållande till sjukdom efter att boende i området anmält hälsobesvär. Myndigheten vill nu komma i kontakt med samtliga personer som känt liknande symptom.
+
+[Read Full Article](https://www.tv4.se/artikel/7ubdy3gTnP5WolluGuXrlv/staenger-hela-byggarbetsplatsen-efter-sjukdomslarm)
+
+---
+
+## Siw Malmkvist får Vasaorden – belönad av kungen
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Artisterna Siw Malmkvist och Lill Lindfors samt regissören Marie-Louise Ekman kan nu kalla sig kommendörer av Vasaorden. Kungen belönar trion för deras ”exceptionella insatser”.
+
+[Read Full Article](https://www.sydsvenskan.se/noje/siw-malmkvist-blir-riddare-belonad-av-kungen/)
+
+---
+
+## Vad skulle du säga om du mötte Jesus?
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Morgonmötet är en podd från Dagens ledarredaktion
+
+[Read Full Article](https://www.dagen.se/podd/vad-skulle-du-saega-om-du-moette-jesus/10673250)
+
+---
+
+## Kravet: Förbjud självförbättrande AI-verktyg
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Härvan kring Nvidiachefen Jensen Huang visar hur farligt det är att inte strikt reglera teknikbolag, enligt senator Elizabeth Warren, ledande demokrat i senatens bankutskott. Hon skärper nu tonen mot AI-bolagen, rapporterar Wall Street Journal.
+
+[Read Full Article](https://www.sydsvenskan.se/ekonomi/kravet-forbjud-sjalvforbattrande-ai-verktyg/)
+
+---
+
+## Larm: Kollaps för Gazas vattensystem
+**Outlet:** Sydsvenskan
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Massförstörelse och hårda israeliska restriktioner innebär att tillgången till vatten i Gaza är på katastrofalt låga nivåer. Varningen kommer från Läkare utan gränser (MSF), som kräver att Israel lättar på sin blockad.
+
+[Read Full Article](https://www.sydsvenskan.se/varlden/larm-kollaps-for-gazas-vattensystem/)
+
+---
+
+## Kyliga stämningen – efter budgetbråket om ”julfrid”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+SD och S i ordtjafs • ”Den stora lögnen”
+
+[Read Full Article](https://www.tv4.se/artikel/14D1OvQI1ts2148xl7c8bf/kyliga-staemningen-efter-budgetbraket-om-julfrid)
+
+---
+
+## ”Måste välja något annat för att förpackningen är så dum”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+En svåröppnad sillburk eller en skruvkork på julmusten som inte går att få upp. För de 1,5 miljoner svenskar med nedsatt handstyrka kan det innebära smärta, frustration och ett behov av att be om hjälp. Nu har Reumatikerförbundet granskat vilka förpackningar som är svårast att öppna. Glasburkar och flaskor med skruvlock toppar listan. – Just den typen av förpackning är det som man har absolut svårast för. ”Locket sitter som berg”, säger folk i undersökningen, berättar Stina Nordström, generalsekreterare för Reumatikerförbundet. Det är inte bara reumatiker som har svårt att öppna förpackningar. Ju äldre vi blir desto sämre handfunktion får vi. – Den försämringen inträder redan i 60-årsåldern. Så behovet av lättöppnade förpackningar kommer ju inte att minska, det kommer att öka, säger Stina Nordström. ”Förlorar självständighet” 33-åriga Glitter-Anna Halvarsson, tandsköterska, lever med reumatism. Hon kan inte öppna vissa förpackningar utan hjälpmedel. – Men det är inte meningen att jag ska behöva köpa en sak till för att komma in i min matförpackning. Många gånger måste jag välja bort det jag vill ha på grund av att jag vet att jag inte kan komma in i förpackningen själv. Hon beskriver det som ett väldigt påfrestande vardagsproblem. – Jag är väldigt aktiv och gör jättemycket, men det här är inte kul. Det här är skitjobbigt. Man måste fråga efter hjälp och förlorar sin självständighet – det är så jobbigt, säger Glitter-Anna Halvarsson. ”Gör det användarvänligt” På listan över de fem svåraste förpackningarna att öppna ses även plast-, tetra- och metallförpackningar. Just plastförpackningar med flärp tycker hon är extra krångliga. – Det är väldigt icke-ergonomiskt. Är du lite fuktig så får du inget tag. Det är ett sådant fint pincettgrepp, det blir jättesvårt. Det slutar med att man får ta sax eller kniv och då blir risken att du skadar dig i stället, säger Glitter-Anna Halvarsson. På Reumatikerförbundet vill man se bättre samverkan mellan livsmedels- och förpackningsbranschen. – Gör det användarvänligt från början, säger Stina Nordström. Hon lyfter fram innovationer som det tvådelade skruvlocket, som gör det lättare att öppna glasburkar, som funnits på marknaden i tio år. Men även kartongförpackningen med ett plastlock som man flärpar upp, i stället för att försöka skruva upp en hårt åtskruvad kork.
+
+[Read Full Article](https://www.tv4.se/artikel/2ZUrT9HMYXxB3ymTYCd62m/foerpackningar-staenger-ute-maenniskor-med-nedsatt-grepp)
+
+---
+
+## Finsk familj gripen i Norge efter att ha gömt sig för myndigheter i flera år
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Tips ledde polisen till gård där bönemöten regelbundet arrangeras.
+
+[Read Full Article](https://www.dagen.se/nyheter/finsk-familj-gripen-i-norge-efter-att-ha-goemt-sig-foer-myndigheter-i-flera-ar/10670208)
+
+---
+
+## Då är David Druid tillbaka
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Vidare skriver han i inlägget att det som framkommer i klippen är inget han är stolt över. ”Jag förstår att det har väckt starka reaktioner”. David Druid skriver att det finns mer att säga och att han förstår att många har frågor. ”Men med hänsyn till alla som berörs väljer jag att inte prata om mitt privatliv ytterligare”. Tog paus i höstas Det var i höstas som Druid tog en paus från radioprogrammet efter att filmklipp publicerats i sociala medier där programledaren går till verbal attack mot en kvinna. Det är oklart när händelsen filmades. ”Att filma någon mitt i ett privat bråk gör att man kan fånga rätt otrevliga uttalanden. Men jag är verkligen inte stolt över en del av det som jag säger i de klipp som publicerats”, sa Druid då i en kommentar. Druid var planerad att leda ”Musikhjälpen” som gick i mål i helgen, men valde att hoppa av efter att ha funderat över hur uppmärksamheten kring honom skulle kunna påverka programmet. I ett mejlsvar till TV4 Nyheterna kommenterar nu Sveriges radios rikschef Charlotta Friborg hans återkomst: ”Vi har haft en dialog med David och fört interna diskussioner. Vi har varit tydliga sedan en tid tillbaka att vi vill se honom tillbaka i sändning och eftersom David inte var med i Musikhjälpen passade denna vecka. Vi kommer inte att ge detaljer kring det vi diskuterat men vi har alltså nu tagit beslut att det blir bra att David börjar programleda Morgonpasset igen imorgon”. ”Vi hoppas att de som är kritiska tar till sig att David tar avstånd” Charlotta Friborg skriver vidare att de har full förståelse för de starka känslor som materialet som publicerades väcker oavsett vem som reagerar och att meningarna kan gå isär. ”Vi har även fått många reaktioner på både de som vill ha tillbaka David tillsammans med de som är kritiska. Vi hoppas att de som är kritiska tar till sig att David tar avstånd från den sätt han har utryckt sig på och att de, likt vi, kan respektera att detta är frågor som rör hans privatliv varför varken vi eller han kommer att diskutera innehållet i klippen i mer detalj”, skriver hon. Att Druid själv gick ut i dag och tog avstånd från det som syns i klippen tycker man är bra. ”Vi har också tydligt tidigare tagit avstånd från det han säger i de här klippen. I nuläget har det inte framkommit något i våra diskussioner som gör att vi ändrar bedömningen att David kan jobba vidare hos oss”. David Druid leder ”Morgonpasset” i P3 tillsammans med Linnea Wikblad, Margret Atladottir och Branne Pavlovic.
+
+[Read Full Article](https://www.tv4.se/artikel/21Jex2RXn8qgZajndY4LxN/da-aer-david-druid-tillbaka)
+
+---
+
+## Snabb nudelmiddag med biff och svamp
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Jennie Walldén bjuder på en snabb och smakrik middag med tjocka udonnudlar, strimlad biff, stekta champinjoner och lök. Allt vänds runt i en sås med japansk soja, honung, vitlök och generöst med nymalen svartpeppar.  Se Jennie Walldéns recept
+
+[Read Full Article](https://www.tv4.se/artikel/6RB7weOP4u0DFE8cd942Tp/snabb-nudelmiddag-med-biff-och-svamp)
+
+---
+
+## Hon fick jobb vid 65 – efter 600 ansökningar: ”Påfrestande tid”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Helene Högberg Kessy jobbade som säljledare på ett vårdbemanningsföretag när hennes roll försvann i en omorganisering, något som Aftonbladet tidigare berättat om. Som 62-åring visste hon att det skulle bli tufft att hitta ett nytt jobb. – Eftersom jag har jobbat med den här frågan i över tio år så visste jag att det skulle bli ett veritabelt helvete. Det var en fruktansvärt påfrestande tid, en konstant stress. Att ständigt få avslag och ”nej” tär på självkänslan, säger hon. Automatiseras med AI Att inte få svar eller att få ett nej råkar alla som söker jobb ut för ibland, men forskning visar att det är svårare att få ett nytt jobb om du är över 55 år och har hamnat utanför arbetsmarknaden. Det kom en rapport från Arbetsförmedlingen tidigare i år som visar att äldre fastnar längre i arbetslöshet. – Det är inte ovanligt att du är arbetslös över två år, säger Helene Högberg Kessy. En av förklaringarna är att alltmer rekrytering blir automatiserad med hjälp av AI. Då riskerar vissa grupper att sorteras bort. – När AI ska ranka ens cv är det vissa grupper som faller ut. Man riskerar att ta med olika fördomar, som till exempel ålderism, med in i systemen, säger Jenny Fornlund, författare. Ministern: ”Oacceptabelt” Hon föreläser om problemen med ålderism på arbetsmarknaden och ger tips på hur man ska gå till väga för att hitta ett nytt jobb även senare i livet. Ett är att inte se sitt cv som en självbiografi, utan bara skriva det som är relevant för tjänsten du söker. – Så har du 30 års erfarenhet till exempel, skriv de senaste 10 till 15 åren – resten kan man klumpa ihop. Ta fram det som är viktigast och relevant, säger Jenny Fornlund. Den politiker som fått detta på sitt bord är sjukvårds- och äldreminister, Jakob Forssmed (KD). Han säger till Nyhetsmorgon att han vill förändra attityder och att han därför leder det nyinrättade rådet mot ålderism. – Vi kan inte ha en situation där människor bara för att man har nått en viss ålder inte får chans att få bidra. Jag tycker att det är helt oacceptabelt, säger Jakob Forssmed (KD). Gick i pension – fick jobb Men ord räcker inte för Helene Högberg Kessy. Hon vill se konkreta åtgärder. – För att bara snacka runt… Det händer ju ingenting. Och det måste bli någonting som verkligen tar tag i det här, säger hon. Hon hann gå i pension innan jobbet dök upp. – Till slut tänkte jag: ”Nu skiter jag i det här, nu går jag i pension”. Och det gjorde hon den 1 december förra året. Hon firade med champagnefrukost tillsammans med en väninna och postade det på Facebook. – Dagen efter ringer en kompis och säger: ”Har du något uppdrag just nu?” I dag jobbar hon som begravningshandläggare i en församling och trivs jättebra. – Det är så oerhört viktigt att känna tillhörighet, för det är ju det man inte gör när man söker jobb, man står ju hela tiden utanför, säger hon.
+
+[Read Full Article](https://www.tv4.se/artikel/4oqxuPWuInKTigr2leSJqo/hon-fick-jobb-vid-65-efter-600-ansoekningar)
+
+---
+
+## Så googlade svenskarna i år
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Valresultatet kommer på tredje plats, hantavirus på fjärde och David Driud på femte. Listan bygger på sökningar som haft hög trafik och ökat mest jämfört med året före. ”Hur ser valet ut just nu?” toppar listan över frågor som börjar med ”hur”, följd av ”Hur röstar man?”. Andra ville veta vad som händer i Iran och vad ett sonderingsuppdrag är. Det som överraskade Sami Tahir, kommunikationsansvarig på Google Sverige, var hur vitt skilda saker människor frågade om. – Folk undrar varför Emmanuel Macron hade på sig solglasögon på Världsforumet i Davos eller varför folk bär rosa fotbollsskor under fotbolls-VM, säger han. Sökte på mobilen – fick rådet att lägga bort den När TV4 Nyheterna frågar folk på stan vad de senast sökte på berättar Vera Tullgren om en sömnlös natt. – Jag googlade varför jag inte kunde somna. Jag var uppe hela natten i går, säger hon. Ett av råden hon fick var att lägga undan mobilen. Milan Heikkilä Jurcevic letade efter samlarföremål i GTA 6. Han uppskattar att han har spelat i 120 timmar. Spelet hann ta sig in på åttonde plats på årets lista, bara några dagar efter släppet, enligt Sami Tahir. Fler skriver hela frågor Enligt Google ställer svenskarna allt oftare längre frågor och följer upp dem i söktjänsten. Ibland visas en AI-sammanfattning ovanför sökträffarna. Den som upptäcker ett fel i svaret kan anmäla det direkt, uppger företaget. – Vi jobbar ständigt med att se till att svaren är så korrekta som möjligt, säger Sami Tahir.
+
+[Read Full Article](https://www.tv4.se/artikel/4qcelY6bssXO6fHTbzKfcV/detta-googlade-svenskarna-mest-pa-i-ar)
+
+---
+
+## Skyskrapa i Riyad attackerad
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Sent på tisdagen svensk tid kom uppgifter om att Kingdom Centre – ett av huvudstaden Riyads mest kända landmärken – träffats i en luftattack. Huruvida det rör sig om en robot eller drönare är ännu oklart, men projektilen uppges ha träffat skyskrapans nedre del vilket lett till rökutveckling, enligt en AFP-journalist på plats. 13 personer, varav sex utländska medborgare, uppges ha skadats, enligt saudiska myndigheter. Prins Alwalid bin Talal, ordförande i tornets ägarbolag, skriver på sociala medier att skador på byggnaden ska repareras under onsdagen.  Lägger skulden på Huthi  Från saudiskt håll läggs skulden på Huthirörelsen, som också tagit på sig attacken. Huthierna påstår att anfallet föregicks av en varning mot att närma sig tornet. Den saudiske miljardären Alwaleed bin Talal, som äger Kingdom Tower via sitt Holding-bolag, skriver i ett inlägg på X att han hade beställt reparation av skadorna  Militären i Saudiarabien säger sig ha bekämpat åtminstone två ballistiska robotar som färdats mot huvudstaden under tisdagskvällen. Attacken ägde rum bara två dagar efter det att huthierna riktade in sig på 267 meter höga Al-Faisaliah Tower, en annan välkänd byggnad i Riyad. Det finns inga uppgifter om skadade eller omkomna svenskar, uppger UD:s presstjänst för TV4 Nyheterna. ”Svenskar i området uppmanas vidta försiktighet, följa lokala myndigheters anvisningar samt ta del av reseinformation via Sweden Abroad och appen UD Resklar”, skriver UD.
+
+[Read Full Article](https://www.tv4.se/artikel/GxPpZITltFDOD4RW4bTqC/skyskrapa-i-riyad-attackerad)
+
+---
+
+## Så kan pedofilkartan utnyttjas av fruktad våldsgrupp: ”Stor risk”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Sajtens syfte är tydligt: ”Hänger ut våldtäktsmän & pedofiler”.  På deras interaktiva Sverigekarta syns 4 346 små prickar i olika färger. Klickar man på en prick visas personens namn, vilket brott personen ska ha dömts för och ett målnummer till domen. Men när TV4 Nyheterna granskar omkring 500 av prickarna visar det sig att fler än var femte person inte har dömts för det brott som anges. Det förekommer också felaktiga namn- och adressuppgifter. I flera fall har exempelvis personers mellannamn angetts som tilltalsnamn, vilket riskerar att leda till att helt fel personer pekas ut. För alla uthängda kan konsekvenserna bli förödande, inte minst om uppgifterna hamnar hos våldsamma aktörer. Systematiska våldsdåd och förnedringar Pedohunting Sweden är en löst sammansatt gruppering som enligt polisen ”kan liknas vid ett medborgargarde där man tar lagen i egna händer”. PHS står för systematiska våldsdåd och brutala förnedringar som publiceras online.  Det finns flera uppmärksammade fall som gått till domstol där medborgargardet gått till attack, bland annat i Göteborgsområdet, Östersund och Solna – där fyra män sparkade sönder en 47-årings revben och huvud.  Åklagaren Ida Annerstedt drev målet mot fem PHS-medlemmar i Örnsköldsvik som lurade en man i en fälla och därefter gick till brutal attack. Hon reagerar starkt mot kartan över påstådda sexförbrytare som fått spridning på nätet. – Det är jättetråkigt och en oroväckande utveckling när det läggs ut sådana kartor, säger hon. Den våldsamma grupperingen verkar över stora delar av Sverige, visar TV4 Nyheternas granskning från förra året. När det nu också finns en Sverigekarta över påstådda barnvåldtäktsmän i omlopp är risken stor att de uthängda söks upp av PHS-medlemmar, menar åklagaren. – Det är klart att varje möjlighet en sådan gruppering har att försöka hitta personer som de tror har begått ett sexualbrott, skulle de kunna använda. Oavsett om uppgifterna stämmer eller inte, säger Ida Annerstedt. Har gått på ostraffade förut Pedohunting Swedens vanliga tillvägagångssätt påminner ofta om Dumpens – men bara till en början. De senaste åren har PHS främst använt sig av fiktiva unga flickor som lockbete för att hitta sina offer, innan de gått till blodiga attacker.  Men om personer verkligen har varit sexförbrytare eller pedofiler har inte alltid varit viktigt. – I de ärenden som jag varit involverad i och som jag har tagit del av finns det flera händelser där Pedohunting Sweden är involverade, där de utsatt en person för brott som inte är en dömd sexualbrottsling, säger Annerstedt. Kartan tas ner – tillfälligt TV4 Nyheterna har sökt hemsidan där kartan finns publicerad utan framgång. Efter TV4 Nyheternas granskning har man dock agerat. Hemsidan hävdar att databasen som har integrerats i det befintliga kartsystemet de använder, uppges ha manipulerats av grundaren och att den innehåller felaktigheter. Kartan har därför tillfälligt tagits bort tills uppgifter från den externa databasen är rensade, skriver man.
+
+TV4 Nyheterna söker personen bakom databasen som hemsidan uppges ha använt.
+
+[Read Full Article](https://www.tv4.se/artikel/2z4FTWtE4T41eKqXiA9wEx/sa-kan-pedofilkartan-nyttjas-av-valdsmaen-det-aer-stor-risk)
+
+---
+
+## Budgeten klubbad – men vallöften får vänta
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Lovade sänkt skatt och avskaffad förskoleavgift • Kan dyka upp i ändringsbudget
+
+[Read Full Article](https://www.tv4.se/artikel/tt-261209-budget1-b3125e57/budgeten-klubbad-men-valloften-far-vanta)
+
+---
+
+## Grattis på namnsdagen Anna Karlsson!
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+”Jag tänker ofta på att jag är benådad och det är en stor tröst”
+
+[Read Full Article](https://www.dagen.se/familj/grattis-pa-namnsdagen-anna-karlsson/10651547)
+
+---
+
+## Pensionerade domprosten: ”Kyrkan är inte ett museiföremål”
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Harald Cohén läser den nya bibelöversättningen med stor uppskattning.
+
+[Read Full Article](https://www.dagen.se/familj/pensionerade-domprosten-kyrkan-aer-inte-ett-museifoeremal/10660287)
+
+---
+
+## Ungdomspastorn i Linköping pingst omplacerades – nu är granskningen klar
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Församlingens styrelse efter långt församlingsmöte: ”Bitvis väldigt känslosamt.”
+
+[Read Full Article](https://www.dagen.se/nyheter/ungdomspastorn-i-linkoeping-pingst-omplacerades-nu-aer-granskningen-klar/10671607)
+
+---
+
+## Hög tid att kyrkan förlorar vigselrätten
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Äktenskap och legalisering av andra samlevnadsformer bör vara en statlig angelägenhet, skriver Per-Olof Ekdahl.
+
+[Read Full Article](https://www.dagen.se/debatt/hoeg-tid-att-kyrkan-foerlorar-vigselraetten/10663840)
+
+---
+
+## De hemlösas julbord fick hjälp av Vänsterledaren Nooshi Dadgostar
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Flera politiker väntas dyka upp som volontärer fram till julen.
+
+[Read Full Article](https://www.dagen.se/nyheter/de-hemloesas-julbord-fick-hjaelp-av-vaensterledaren-nooshi-dadgostar/10670091)
+
+---
+
+## Alex Schulman har rätt om utrikesminister Ebba Busch
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Erik Helmerson: Oerhört viktigt att lyfta de förföljda kristna
+
+[Read Full Article](https://www.dagen.se/ledare/alex-schulman-har-raett-om-utrikesminister-ebba-busch/10671755)
+
+---
+
+## 77 kristna ledare: Rätten till liv står över vår rätt till självbestämmande
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-09 (today)
+
+Självbestämmandet måste ha gränser, just därför att varje människas liv har en värdighet som ingen annan förfogar över, skriver 77 kristna ledare
+
+[Read Full Article](https://www.dagen.se/debatt/77-kristna-ledare-raetten-till-liv-star-oever-var-raett-till-sjaelvbestaemmande/10663157)
+
+---
+
+## Risk för nedstängningskaos i USA – julen kan bli räddningen
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Kongressen i USA måste komma överens om statsbudgeten den här veckan för att undvika en nedstängning av statsapparaten, något som brukar skapa kaos i bland annat flygtrafiken.  President Donald Trump har under gårdagen hotat med att skicka hem soldater från Europa samt dra in stödet till Ukraina om inte kongressen kommer överens. Andreas Utterström tror att det bara är spel för gallerierna. – Jag tror att på kort sikt är det ett sätt för honom att bråka och skapa en konflikt i media och på sociala medier. Hela hans politiska varumärke bygger ju på konflikt. Men på lång sikt tror jag inte att han har varken uthållighet eller något att vinna på det här.  Tror på julfrid i Washington Nedstängning av statsapparaten är något som endast ska ske i nödfall när kongressen inte kan komma överens – ändå har det hänt sex gånger bara sedan 2018. Senaste gången varade nedstängningen i 76 dagar, vilket skapade stora rubriker. – Det här är USA när det är som värst, säger Utterström. Han tror däremot att denna gång kan bli annorlunda. – Demokraterna hoppas kunna skjuta upp omröstningen till mars, vilket är bra för dem eftersom de då har en majoritet i kongressen. Samtidigt köper sig Trump tid för att försöka lösa kriget i Iran, och republikanerna räddar ansiktet genom att undvika en nedstängning.  Han tillägger: – Sen är det ju så att ledamöterna i kongressen vill nog kunna åka hem och fira jul, utan kaos i flygtrafiken. Julfrid är attraktivt även i Washington. – Kan det vara så att tomten är den bästa diplomaten? frågar Utterström sig. Trump måste vänja sig Efter januari nästa år kommer spelplanen för både kongressen och senaten att se annorlunda ut då demokraterna vann mellanårsvalet, i den så kallade Blå vågen.  President Trumps utspel på Truth Social ser Utterström som en klassisk taktik från Trump där han försöker vinna poäng från Maga-rörelsen som stöttar honom. Hans hot om Ukraina är gammalt, och har aldrig slagit in, säger Utterström.  – Trump måste vänja sig vid att det från och med januari är demokraterna som bestämmer i kongressen, säger Utterström.
+
+[Read Full Article](https://www.tv4.se/artikel/3TPYNd1NkihOQNZgChFlQ3/risk-foer-nedstaengningskaos-i-usa-julen-kan-bli-raeddningen)
+
+---
+
+## Här avslöjar Björn Frantzén sina knep i köket: ”Världspremiär”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Har du inte varit på någon av Björn Frantzéns enheter har du nu chansen att få en inblick i hur stjärnkocken jobbar. Tillsammans med sina två främsta vapendragare, kockarna Daniel Everts och Charlie Benitez, lagar Frantzén mat som deltagarna i ”100 knivar” senare ska efterlikna. ”Världspremiär i tv”, skriver Frantzén i ett sms till TV4 Nyheterna. ”Sveriges topp tre tekniskt duktiga” För deltagarna Felipe Tamayo i det blå laget och Micke Jingryd i det gula, som båda lagar fine dining-mat, blev idolernas närvaro stressande. – Det här är folk man fan har följt sedan man gick i gymnasiet och man vet ju vilka de här människorna är. Jag har stor respekt för dem, faktiskt, säger Tamayo. – Sveriges topp tre tekniskt duktiga och smaksäkra kockar, säger Jingryd. Jingryds lagkamrat, Kristian ”Joppe” Uggeldahl, jämför i stället situationen med att ha spelat rock’n’roll hela livet och sedan hamna i en symfoniorkester utan att ha sett en fiol. – När de kom in var man inte kaxig. Då börjar man tvivla: ”Kan jag laga mat när de här står framför mig?” säger han till TV4 Nyheterna. Svårt att svara på Frantzéns frågor När Joppe, som är van vid att laga streetfood, får frågor av Frantzén medan han lagar stjärnkockens mat blir det svårt att få fram orden. – Nej, man får tunghäfta. Jag får inte fram ett ljud. Man bara fryser till. Jag trodde aldrig att det fanns i mig. Jag brukar alltid vara avslappnad, rätt cool och säker i min matlagning. Men där och då var det bara... Nej, det gick inte. Under programmets gång får han kämpa med sitt självförtroende, men får hela tiden pepp från sina lagkamrater i gult. – De stöttade mig jävligt bra. De pushade mig, och jag gick igång och tänkte: ”Fan, slappna av nu. Du kan ju det här, det är det här du gör varje dag.” Men inte med de råvarorna och samma förutsättningar som de har. Så nej, de var hjältar, säger han. Trots sina framgångar i programmet kommer det inte på tal för honom att lämna foodtruck- och streetfoodlivet bakom sig. – Nej, jag kommer fortsätta med det jag gör. Laga foodtruckkäk, streetfood och på hemma hos-fester. Men det blir lite fine dining också, lite hemmamiddagar. Men absolut inte på trestjärnig nivå, säger Joppe.
+
+[Read Full Article](https://www.tv4.se/artikel/53WFFkJkb1nmwaLAcHQSkv/haer-avsloejar-bjoern-frantzen-sina-knep-i-koeket-vaerldspremiaer)
+
+---
+
+## Hon rensades ut ur L – var går gränsen hos C?
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+_No summary text available from RSS._
+
+[Read Full Article](https://www.tv4.se/artikel/6Xk6XKeg8cZoMqePxo8k5i/hon-rensades-ut-ur-l-var-gar-da-graensen-hos-c)
+
+---
+
+## Skrattar med kollegorna – dagen efter mordet
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Se nya filmerna från polisens spaningsinsats
+
+[Read Full Article](https://www.tv4.se/artikel/67QGZqbPcx3Ugr4k2Pman1/haer-skrattar-vilma-andersson-med-kollegorna-dagen-efter-mordet)
+
+---
+
+## Stort engagemang för att hjälpa Victoria undan kylan: ”Finns hopp”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Efter att ha drabbats av en hjärnblödning tvingades Victoria Clarin att börja leva på sjukpenning. Höstens ökande elpriser gjorde att hon behövde stänga av värmen i sitt eget hem för att ha råd att bo kvar, något som TV4 Nyheterna tidigare berättat om i ett reportage om energifattigdom. Victoria har det så kallt som tio grader inomhus. Nu har privatpersoner som berörts av Victorias historia startat insamlingar för att hjälpa till.  Maria Svensson, en av de tre som startat en av insamlingarna, berättar varför hon valt att engagera sig. – Det slår ju undan benen på vem som helst. Då känns det viktigt att finnas där för varandra. För mig är det en självklarhet, säger hon. – Det skapar ju känslor. De tre organisatörerna hittade varandra via kommentarsfältet på TV4 Nyheternas Instagram-inlägg om Victoria. Tillsammans har de startat en insamling via Facebook och en via sajten GoFundMe, där målet just nu ligger på 25 000 kronor. ”Helt galet” För Victoria Clarin är det ”helt overklig”, beskriver hon. Uppmärksamheten efter inslaget är inte något hon räknat med. – Alltså, det är helt galet. Helt galet. Alltså, man känner verkligen att det finns hopp för mänskligheten, säger hon. Förutom insamlingarna har Victoria även blivit kontaktad av företag som vill hjälpa henne på traven. Ett företag har skänkt henne en pelletskamin. Ett annat har erbjudit sig att fixa hennes skorsten. För Victoria är det ovant att ta emot hjälp. – Det är ju fantastiskt. Samtidigt så känner jag att vad fan, jag är inte värd det, säger hon. – Jag har aldrig någonsin haft problem att bekosta detta själv. Så det här handlar inte om att jag tigger. Det här handlar om att jag har hamnat i en sits som vem som helst av oss kan hamna i, tillägger hon. Vill få andra att prata om det I samband med ökade kostnader, inte minst elpriset, får allt fler det svårare att ha råd med sina levnadskostnader. Victoria vill att fler berättar sina historier. – Jag gjorde detta med förhoppningen att folk kanske vågar prata om en sån här grej, för det är ju ganska pinsamt att sitta på det här viset och inte ha möjlighet att värma sitt eget hem, säger hon. Framåt hoppas hon att uppmärksamheten och engagemanget för hennes historia ska spilla över och göra skillnad även för andra. – Jag vet min historia och vill inte att någon annan ska behöva sitta och frysa. Om jag kan hjälpa andra att våga prata om det här har min historia inte varit helt förgäves.
+
+[Read Full Article](https://www.tv4.se/artikel/39yKNzEpFGY4E15VNCcCmg/stort-engagemang-foer-att-hjaelpa-victoria-undan-kylan-finns-hopp)
+
+---
+
+## L utesluter tidigare partiledaren – efter stödet till avhopparen
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Partisekreteraren: ”Kampanjat för ett annat parti”
+
+[Read Full Article](https://www.tv4.se/artikel/2OHYC9ird1cu9lAhccYopk/l-utesluter-tidigare-partiledaren-etikgranskning)
+
+---
+
+## Pingstförsamling i sorg efter att 15-årig medlem skjutits ihjäl
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Solnapastorn Manuel Henriquez besökte församlingen i Skarpnäck där pojken döptes
+
+[Read Full Article](https://www.dagen.se/nyheter/pingstfoersamling-i-sorg-efter-att-15-arig-medlem-skjutits-ihjael/10673318)
+
+---
+
+## Till minne av Sune Elofson
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Detta minnesord om honom har skrivits av Arne Winerdal
+
+[Read Full Article](https://www.dagen.se/familj/till-minne-av-sune-elofson/10669999)
+
+---
+
+## Risk för snösmocka – här drar ovädret in: ”Kan bli riktigt stökigt”
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Stora mängder snö kan falla på kort tid på torsdag. Det finns även risk att snökanoner bildas, alltså att kall luft drar in över det varmare Östersjön. Då bildas moln som kan ge kraftiga snöbyar när de når land. I Stockholm har SMHI utfärdat en gul varning för snöfall.  Snöfallet kan fram till torsdag eftermiddag ge 10-15 cm, skriver SMHI, och bilister uppmanas att avsätta längre tid för sin resa och anpassa hastigheten. Under torsdag och fredag innebär det risk för besvärligt vinterväder i delar av östra Svealand, framför allt längs Roslagskusten. Vägar kan snabbt bli snötäckta och sikten försämras kraftigt, något som kan påverka sikten och väglaget. När temperaturen sjunker ökar dessutom risken för halka. – Det kan bli riktigt stökigt i trafiken, framför allt på torsdag kväll, säger meteorolog Madeleine Westin.  Temperaturer kring noll grader som sedan sjunker innebär dessutom ökad risk för halka. Framför allt kan trafiken på E4 och E18 i Uppland påverkas, med svårframkomliga vägar och kraftigt försämrad sikt. Kan få stora mängder snö Snöbyarna kan bli mycket lokala. Det innebär att vissa platser kan få stora mängder snö medan det bara kommer mindre mängder på andra håll i närheten.  Exakt var snön kommer att falla och hur stora mängder det kan bli är fortfarande osäkert.  – Det finns anledning att följa väderutvecklingen extra noga det närmaste dygnet, säger Madeleine Westin. Kylan håller i sig till helgen, men nästa vecka, under lucia och framåt, väntas vädret bli mildare.
+
+[Read Full Article](https://www.tv4.se/artikel/5p7yaSKhtua1THsDtwLL7o/snoekanon-pa-vaeg-haer-drar-ovaedret-in-riktigt-stoekigt)
+
+---
+
+## Vilma Andersson grips i skogen – se polisens film
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Togs på bar gärning – skulle gräva ner offret
+
+[Read Full Article](https://www.tv4.se/artikel/uXVlMTNagA92m3kEktN83/haer-grips-vilma-andersson-se-filmen)
+
+---
+
+## Riksbankens företagsundersökning:  ”Vi ser en uppgång, men det är inte den där schvungen”
+**Outlet:** Riksbanken
+**Category:** Central Bank | **Date:** 2026-12-08 (1 day old)
+
+Riksbankens företagsundersökning i november visar att storföretagen upplever konjunkturläget som stabilt sedan augusti, men de betonar att utvecklingen är på rätt väg. Företagen ser överlag positivt på den fortsatta utvecklingen och bedömer att den svenska ekonomin är stark, med motståndskraftiga företag och en relativt god köpkraft hos hushållen. Samtidigt finns ett kostnadstryck som behöver hanteras.
+
+[Read Full Article](https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/riksbankens-foretagsundersokning--vi-ser-en-uppgang-men-det-ar-inte-den-dar-schvungen/)
+
+---
+
+## Väljarna straffar C efter turbulensen – rasar i ny mätning
+**Outlet:** TV4 Nyheterna
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Novus vd: ”En radikal nedgång”
+
+[Read Full Article](https://www.tv4.se/artikel/719oL1qJVL840CMTCEr4a0/vaeljarna-straffar-c-efter-turbulensen-rasar-i-ny-maetning)
+
+---
+
+## Tänd ett ljus för fred på Centralstationen i Stockholm
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Act Svenska kyrkan på plats mitt i folkvimlet
+
+[Read Full Article](https://www.dagen.se/nyheter/taend-ett-ljus-foer-fred-pa-centralstationen-i-stockholm/10668130)
+
+---
+
+## Gadi Eisenkot måste kompromissa med religiösa partier i Israel
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Arne Lapidus: Kontroversielle Benjamin Netanyahu lämnar ett djupt splittrat och polariserat land efter sig
+
+[Read Full Article](https://www.dagen.se/nyheter/gadi-eisenkot-maste-kompromissa-med-religioesa-partier-i-israel/10671761)
+
+---
+
+## Hosiannaskolans rektor: Så löser vi undervisningen fram till jul
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Åklagaren: Många förhör har hållits efter branden.
+
+[Read Full Article](https://www.dagen.se/nyheter/hosiannaskolans-rektor-sa-loeser-vi-undervisningen-fram-till-jul/10670414)
+
+---
+
+## Släpp taget om stafett­pinnen och låt nästa generation springa
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Esther Flores Sedman: Generationsväxling börjar långt innan det är dags att lämna över
+
+[Read Full Article](https://www.dagen.se/ledare/slaepp-taget-om-stafettpinnen-och-lat-naesta-generation-springa/10669962)
+
+---
+
+## Tron får inte omdefinieras av en lokal majoritet
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Inte heller de mest uppriktiga goda gärningarna kan göra en ny lära apostolisk, skriver Erik Gestrinius i en slutreplik.
+
+[Read Full Article](https://www.dagen.se/debatt/tron-far-inte-omdefinieras-av-en-lokal-majoritet/10659934)
+
+---
+
+## Togs gisslan av Hamas – nomineras till Nobels fredspris 2027
+**Outlet:** Dagen
+**Category:** General News | **Date:** 2026-12-08 (1 day old)
+
+Amit Soussana, 43, var första kvinna av de frigivna att offentligt berätta om det sexuella våld hon utsattes för.
+
+[Read Full Article](https://www.dagen.se/nyheter/togs-gisslan-av-hamas-nomineras-till-nobels-fredspris-2027/10668706)
 
 ---
 
 ## Styrelsemedlem förskingrade 35 miljoner kronor från Svenska kyrkan
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 Döms att betala tillbaka mångmiljonbelopp och får flerårigt fängelsestraff.
 
@@ -979,7 +1740,7 @@ Döms att betala tillbaka mångmiljonbelopp och får flerårigt fängelsestraff.
 
 ## Åklagare: Misstänkt hemfridsbrott hos Ebba Busch
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 Ebba Busch: Jag kunde agera resolut för att få ut mannen
 
@@ -987,380 +1748,9 @@ Ebba Busch: Jag kunde agera resolut för att få ut mannen
 
 ---
 
-## Tre gripna för misstänkt terrorfinansiering
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Tre personer har gripits misstänkta för finansiering av islamistisk terrorism, uppger Säpo.
-
-[Read Full Article](https://www.sydsvenskan.se/sverige/tre-gripna-for-misstankt-terrorfinansiering/)
-
----
-
-## Ebba Busch om intrånget: ”Inte ett välkommet besök”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-_No summary text available from RSS._
-
-[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80921&utm_medium=rss)
-
----
-
-## Medieprofil vräks – hovrätten ändrar dom om bulvanuthyrning
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-En medieprofil blev nyligen av med sin lägenhet i centrala Stockholm efter en utdragen hyrestvist. Han tvingas även stå för rättegångskostnader på närmare en miljon kronor. Bakgrunden är två hovrättsdomar som delvis ritar om spelplanen för andrahandsuthyrning. – Man förändrar tidigare praxis, säger juristen Sebastian Ländin på Urban Rights.
-
-[Read Full Article](https://www.dn.se/ekonomi/medieprofil-vraks-hovratten-andrar-dom-om-bulvanuthyrning/)
-
----
-
-## Klippans toppolitiker lämnar med 69 000 i månaden
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Klippans avgående ordförande för kommunstyrelsen får behålla merparten av sitt arvode ett år framåt. Även om hon får nytt jobb. Men från nästa mandatperiod ändras villkoret. – Jag blir den sista personen som får den här fördelen, säger Anna Andresen (M).
-
-[Read Full Article](https://www.hd.se/klippan/klippans-toppolitiker-lamnar-med-69-000-i-manaden/)
-
----
-
-## Två Golden Globe-nomineringar till Ludwig Göransson
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Ludwig Göransson nomineras återigen till Golden Globe-galan. Svensken har två vinstchanser för musiken ur ”The odyssey” – och tävlar mot Taylor Swift i en av kategorierna.
-
-[Read Full Article](https://www.sydsvenskan.se/noje/golden-globe-nominering-till-ludwig-goransson/)
-
----
-
-## Två Golden Globe-nomineringar till Ludwig Göransson
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Ludwig Göransson nomineras återigen till Golden Globe-galan. Svensken har två vinstchanser för musiken ur ”The odyssey” – och tävlar mot Taylor Swift i en av kategorierna.
-
-[Read Full Article](https://www.hd.se/noje/tva-golden-globe-nomineringar-till-ludwig-goransson/)
-
----
-
-## Bildspel: Yvonne Lombard 1929–2026
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-_No summary text available from RSS._
-
-[Read Full Article](https://www.dn.se/kultur/yvonne-lombard-1929-2026/)
-
----
-
-## Ytterell måste göra vad Pourmokhtari inte kunde
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Klimat- och miljöminister Emma Ytterell (C).
-
-[Read Full Article](https://www.sydsvenskan.se/opinion/ytterell-maste-gora-vad-pourmokhtari-inte-kunde/)
-
----
-
-## Skolpersonal utslagna efter julbord – 27 magsjuka
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Mer än hälften av personalen på en grundskola i Jönköping är utslagna i magsjuka efter ett julbord, skriver Jönköpings-Posten.
-
-[Read Full Article](https://www.sydsvenskan.se/sverige/skolpersonal-utslagna-efter-julbord-27-magsjuka/)
-
----
-
-## ”Allt i min bok är baserat på fakta”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-SvD:s Anders Q Björkman skrev i en krönika om faktagranskning inom aktuell…
-
-[Read Full Article](https://www.svd.se/a/aGPpR4/randi-mossige-norheim-forfattare-till-nar-du-var-idiot-svarar-anders-q-bjorkman-om-sin-bok-om-vipeholm?utm_medium=rss)
-
----
-
-## Yvonne Lombard är död – ”älskad och saknad”
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Skådespelaren Yvonne Lombard är död, meddelar hennes familj. Hon somnade in på måndagen, ”älskad och saknad av familj och många vänner”, skriver familjen i ett uttalande.
-
-[Read Full Article](https://www.sydsvenskan.se/noje/yvonne-lombard-ar-dod/)
-
----
-
-## Nya tiderna ger fördel till proffsen
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Amerikanska börser är nu öppna 23 timmar per dygn. Draget ser ut att gynna finansjättarna – men…
-
-[Read Full Article](https://www.svd.se/a/lMEk0G/de-drabbas-av-usa-borsernas-nya-oppettider?utm_medium=rss)
-
----
-
-## Samtal om skjutvapen i Billesholm var falsklarm – polisanmäls
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Vid 12-tiden fick polisen i en ett larm om en man med ett skjutvapen skulle befinna sig i Billesholm. Efter att polisen genomsökt området landade utryckningen i en polisanmälan om falsklarm.
-
-[Read Full Article](https://www.hd.se/bjuv/larm-om-skjutvapen-i-billesholm-var-falsklarm-polisanmals/)
-
----
-
-## Sipri: 2025 rekordår för världens vapenjättar
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Intäkterna bland världens största vapenföretag slog rekord under 2025, enligt en rapport från Sverigebaserade Sipri. Bland annat är det Ukrainakriget som bidragit till rusningen efter krigsmateriel.
-
-[Read Full Article](https://www.sydsvenskan.se/varlden/sipri-2025-rekordar-for-varldens-vapenjattar/)
-
----
-
-## Ebolan spred sig inte i Nigeria
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Oron var stor när ebolautbrottet i höstas nådde Afrikas folkrikaste land. Men nu andas Nigeria ut, och förklarar sig fritt från den fruktade blödarsjukdomen.
-
-[Read Full Article](https://www.sydsvenskan.se/varlden/ebolan-spred-sig-inte-i-nigeria/)
-
----
-
-## Knivbeväpnad man åkte fast på Citygross i Höganäs
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Strax före stängningsdags på lördagskvällen blev en man i 30-årsåldern gripen misstänkt för ringa stöld. Han är nu även misstänkt för brott mot knivlagen.
-
-[Read Full Article](https://www.hd.se/hoganas/knivbevapnad-man-akte-fast-pa-citygross-i-hoganas/)
-
----
-
-## Skådespelaren Yvonne Lombard är död: ”En stjärna har slocknat”
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Skådespelaren Yvonne Lombard har dött vid 97 års ålder, meddelar hennes familj till TT. Hon var framför allt känd för sina komediroller på scen och film. ”Yvonne var enastående, det finns ingen som hon”, skriver kollegan och vännen Sissela Kyle i en kommentar.
-
-[Read Full Article](https://www.dn.se/kultur/skadespelaren-yvonne-lombard-ar-dod/)
-
----
-
-## Facebook om bedragarna: ”De är otroligt välorganiserade”
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-I granskningen ”Fakebook” visar Kalla fakta att de nya kontrollsystemen som ska stoppa bluffannonser på Facebook har stora brister. När Kalla faktas reportrar testade att publicera 40 annonser späckade med tydliga tecken på bedrägeri släpptes alla utom fyra igenom Metas kontrollsystem. Dessutom fick reportrarna erbjudande om att boosta annonserna med hjälp av AI-genererade bilder. Kalla fakta och TV4 Nyheterna har förgäves sökt Meta för en intervju – tills nu.  – Det är såklart fruktansvärt att vi har brottslingar som försöker stjäla folks pengar. Det är tveklöst så att vi måste bidra med att göra det vi kan för att stoppa de här kriminella från att missbruka våra plattformar i det här och det kräver ett stort arbete från oss såklart, säger Janne Elvelid, chef för samhällsfrågor på Meta. Samarbeta med andra aktörer Elvelid slår fast att det finns mer att göra men att det också kräver ett stort samarbete mellan en rad olika aktörer. – Vi kan inte lösa det här stora samhällsproblemet helt själva, utan vi måste samarbeta med polis, banker och alla andra som är med i kedjan som bedragare utnyttjar, säger han. Enligt Elvelid har man på Meta sett en positiv utveckling under det senaste året i hur företaget säkerställer att de får bort annonsmissbruket mer effektivt.   – Det innebär inte att jobbet är klart. Och på frågan: Borde vi inte göra mer? Absolut! Det ska vara en nollvision, säger han. – Men det är också otroligt välfinansierade och välorganiserade kriminella. Så fort vi försöker sätta stopp för en sak, då hittar de på något nytt. Men det måste vi fortsätta att kämpa mot, fortsätter Janne Elvelid. Ninni förlorade miljoner En av alla drabbade är Ninni Carr som behövde pengar för att bygga ut familjens ridskoleverksamhet. Efter att ha sett en annons på Facebook investerade hon några tusen i Bitcoin. Det slutade med att hon fick skulder på flera miljoner. – Jag trodde inte att det gick att hjärntvätta mig men det gjorde det, har Ninni tidigare berättat för Kalla fakta.  Janne Elvelid tycker att det är otroligt beklagligt att människor luras på Metas plattformar. – Jag har all förståelse för att det är en fruktansvärd händelse för dem som drabbas av det här, men de kan veta att vi gör det vi kan och kämpar allt hårdare för att säkerställa att vi får bukt med det.
-
-[Read Full Article](https://www.tv4.se/artikel/tRVSzI23Zdu6M5l8jQhJW/facebook-om-bedragarna-de-aer-otroligt-vaelorganiserade)
-
----
-
-## Yvonne Lombard är död
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-_No summary text available from RSS._
-
-[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80917&utm_medium=rss)
-
----
-
-## Bergfeldts svar om kritiken – hoppar inte av
-**Outlet:** Dagens Nyheter (DN)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Carina Bergfeldt tänker inte hoppa av som julvärd – trots kritiken mot henne och SVT. – Nej, jag är skitglad över att jag ska vara julvärd, säger hon.
-
-[Read Full Article](https://www.dn.se/kultur/bergfeldts-svar-om-kritiken-hoppar-inte-av/)
-
----
-
-## Tesla och Space X blåser av sammanslagning
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det hade kunnat bli tidernas största företagssammanslagning. Men nu blåser Tesla och Space X av de planerna. Tesla-aktien rasar.
-
-[Read Full Article](https://www.sydsvenskan.se/ekonomi/tesla-och-space-x-blaser-av-sammanslagning/)
-
----
-
-## Bergfeldts svar om kritiken – hoppar inte av
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Carina Bergfeldt tänker inte hoppa av som julvärd – trots kritiken mot henne och SVT. – Nej, jag är skitglad över att jag ska vara julvärd, säger hon.
-
-[Read Full Article](https://www.sydsvenskan.se/noje/bergfeldts-svar-om-kritiken-hoppar-inte-av/)
-
----
-
-## Bergfeldts svar om kritiken – hoppar inte av
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Carina Bergfeldt tänker inte hoppa av som julvärd – trots kritiken mot henne och SVT.
-
-[Read Full Article](https://www.svd.se/a/OyQBM1/carina-bergfeldt-anmaler-kulturnyheterna-i-svt-till-granskningsnamnden?utm_medium=rss)
-
----
-
-## Live report on the war in Ukraine and the security situation in Europe
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Follow our live reporting on the war in Ukraine and the security situation in Europe.
-
-[Read Full Article](https://www.hd.se/varlden/direktrapport-om-kriget-i-ukraina-och-sakerhetslaget-i-europa/)
-
----
-
-## Live report on the war in Ukraine and the security situation in Europe
-**Outlet:** Sydsvenskan
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Follow our live reporting on the war in Ukraine and the security situation in Europe.
-
-[Read Full Article](https://www.sydsvenskan.se/varlden/direktrapport-om-kriget-i-ukraina-och-sakerhetslaget-i-europa/)
-
----
-
-## Bergfeldts besked – efter kritiken: Kommer inte hoppa av
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det har stormat kring Carina Bergfeldt sedan det framkommit att programledaren anmält ”Kulturnyheterna” i SVT till Granskningsnämnden för en nyhetsartikel om hennes SVT-program ”Alla mina bokstäver”, där hon utforskar om hon kan ha adhd. Anmälan rapporterades i medierna efter att hon utsetts till årets julvärd. Att en SVT-profil anmäler ett SVT-program har fått flera krönikörer att höja på ögonbrynen och lyfta frågan om inte hela historien kommer att påverka julstämningen i rutan. Grinchen Carina Bergfeldt har jämförts med den sure Grinchen, barnboksfiguren som förstör julen, av en krönikör i Expressen. Aftonbladet har rekommenderat ”extraval” av SVT om julvärden. Även en programledarkollega har gjort humor av historien. Jag hade varit tryggare (som julvärd), jag har inte stämt någon i tv-huset, skämtade Messiah Hallberg i ”Morgonpasset i P3”. Carina Bergfeldt skrattar när hon får höra vad Messiah Hallberg har sagt. Ja, det får de väl tycka. Men jag går på vad SVT tycker och SVT har varit väldigt tydliga med vad de vill och jag kommer att göra allt jag kan för att göra tittarna nöjda. Hon känner stöd från SVT: Att folk tycker saker är en sak. För mig är det viktigt vad SVT tycker och det är viktigt vad tittarna tycker. Och båda de två har varit väldigt glada över att jag är julvärd, hela tiden. Ångrar inget Hon ångrar inte sin anmälan. Jag vet varför jag skickade in den och jag står väldigt mycket för varför jag skickade in den. Carina Bergfeldt betonar att hon inte vänder sig mot ”Kulturnyheternas” bevakning av henne och ”Alla mina bokstäver”. Det handlar inte om att jag försvarar programmet med alla taggar utåt. Det handlar om hur journalistik bedrivs på SVT. Carina Bergfeldt vänder sig i sin anmälan bland annat mot hur kritiken mot en expert som förekommer i serien beskrivs i ”Kulturnyheternas” bevakning och att redaktionen vinklat artikeln på att serien kallats för ”medicinreklam”. Osakligt, hävdar Bergfeldt. Hon är medveten om att det kan se konstigt ut i allmänhetens ögon att hon som journalist anmäler en annan redaktion på SVT. Ja, det kan det göra. Jag har hela tiden hoppats att Granskningsnämnden ska få lösa detta själva utan utomstående tyckare. Sedan har andra människor tyckt en massa saker. Det kan de få göra. Jag har bestämt mig för att vänta på Granskningsnämndens beslut. Sedan kan jag säga precis vad jag tycker om alltihopa. Men jag väntar till dess.
-
-[Read Full Article](https://www.tv4.se/artikel/tt-261207-julvarden1-25ecd29e/bergfeldts-svar-om-kritiken-hoppar-inte-av)
-
----
-
-## En till nyckelspelare lämnar ÄFF
-**Outlet:** Helsingborgs Dagblad (HD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Robin Streifert har gjort sitt i ÄFF – åtminstone för den här gången.
-
-[Read Full Article](https://www.hd.se/sport/en-till-nyckelspelare-lamnar-aff/)
-
----
-
-## Tesla och Space X blåser av sammanslagning
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-_No summary text available from RSS._
-
-[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80916&utm_medium=rss)
-
----
-
-## Tesla och Space X blåser av sammanslagning
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det hade kunnat bli tidernas största företagssammanslagning. Men nu blåser Tesla och Space X av de…
-
-[Read Full Article](https://www.svd.se/a/9BOVaW/tesla-och-space-x-blaser-av-sammanslagning?utm_medium=rss)
-
----
-
-## Andersson nekar till mord: ”Inte för avsikt”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-27-åriga Vilma Andersson nekar till mord – men medger att han dödade och styckade den 25-åriga…
-
-[Read Full Article](https://www.svd.se/a/OyQ2dE/rattegangen-mot-vilma-andersson-inledd-erkanner-styckning?utm_medium=rss)
-
----
-
-## Scenkonsten till nya kulturministern: Anslagen har urholkats i flera år
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Niels Paarup-Petersen (C) blir kulturminister. Teatrar och orkestrar vill se mer pengar direkt, och ett grepp om de stigande hyrorna. 
- The post  Scenkonsten till nya kulturministern: Anslagen har urholkats i flera år  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/scenkonsten-till-nya-kulturministern-anslagen-har-urholkats-i-flera-ar/)
-
----
-
-## Busch om inbrottet: ”Var ensam med barnen”
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Ebba Busch (KD) befann sig hemma med sina barn under helgen när en man trängde sig in i bostaden.
-
-[Read Full Article](https://www.svd.se/a/Xo8Bpb/inbrott-hos-ebba-busch-i-uppsala?utm_medium=rss)
-
----
-
-## AW:n ”gick över styr” – nu möts ägarna i rätten
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det pågår en strid på toppnivå i mäklarkedjan Historiska Hem efter en afterwork som ”gått över styr”.
-
-[Read Full Article](https://www.svd.se/a/ARlxgz/afterwork-i-centrum-for-maklarnas-maktstrid?utm_medium=rss)
-
----
-
-## Här är bästa och sämsta over ear-hörlurarna
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det finns inga genvägar till det perfekta ljudet. Det klassiska citatet från farbror Barbro kan Testfakta slå fast stämmer, efter att ha gjort ett stort test av brusreducerande hörlurar av over ear-modell. Man har låtit ett laboratorium i Tyskland testa tolv hörlurar av olika märken. Bland toppmodellerna är skillnaderna i ljud små och den personliga preferensen spelar stor roll. Någon vill kanske ha ett väldigt precist ljud, en annan en varmare klang, menar man på laboratoriet. Vad du lyssnar på viktigt Hörlurarna i testet har aktiv brusreducering, ANC. Tekniken använder små mikrofoner för att fånga upp omgivningens ljud, varpå hörlurarna skapar ett motljud som dämpar det som når örat. Kåporna på over ear-hörlurar hjälper också till att fysiskt stänga ute ljud och hur tätt de sluter runt öronen påverkar den totala upplevelsen. Testfakta har tittat på ljudkvalitet, användarvänlighet, brusreducering, mikrofon, batteritid och komfort. Olika lurar är bra på olika saker. När man väljer hörlurar är det således viktigt att veta vad man ska lyssna på. – Vi har spelat rock, pop, klassiskt och ljudbok och det finns faktiskt skillnader. Det är viktigt att veta vad man mest använder dem till, säger Klaus Hahn, vd för Testfakta. Bäst och sämst i test Testvinnaren är Apple AirPods Max 2 och fungerar väl oavsett om man lyssnar på rock, klassisk musik eller en ljudbok. Panelen uppskattar det balanserade ljudet, den fylliga basen och hur lätt det är att urskilja instrumenten. Hörlurarna är också enkla att komma i gång med. – Apple är egentligen bra på nästan allt. Och de är bäst på mikrofonen, som de också måste klara när man får ett samtal, säger Klaus Hahn. Men de är tunga och dyra – och har du ingen Iphone är det inte så lätt att parkoppla dem. Testets jumbo, Feel Studio 710, Fil, har bra ljudkvalitet när det gäller ljudbok, men inte lika bra när det gäller musik. Stora skillnader i batteritid Det är stora skillnader i pris mellan lurarna. De billigaste kostar runt en femhundring medan de dyraste går på runt 6 000 kronor. Det är även stora skillnader i batteritid. Marshall Monitor III är bäst och klarar 70 timmar i laboratoriets provning. Det är tre och en halv gånger så länge som Apples lurar, som slutar spela redan efter 20 timmars lyssning.  – Det är otroligt stora skillnader. Sen är det ju frågan igen: vad använder du dem till? Hur lång är resan och vad det än må vara, säger Klaus Hahn i Nyhetsmorgon.
-
-[Read Full Article](https://www.tv4.se/artikel/1Pjx0JqL9kJHpTlh6CUXIJ/baest-och-saemst-i-test-bland-over-ear-hoerlurar)
-
----
-
-## Pysslingens flygtur blir ett generöst äventyr
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Marionetteaterns ”Nils Holgersson” är en vacker och visuellt finurlig äventyrssaga.
-
-[Read Full Article](https://www.svd.se/a/qOA60m/pysslingens-flygtur-blir-ett-generost-aventyr?utm_medium=rss)
-
----
-
-## Världskulturmuseerna får 35 miljoner kronor
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Världskulturmuseerna får 35 miljoner kronor extra nästa år för att inte behöva stänga…
-
-[Read Full Article](https://www.svd.se/a/QrmB8x/varldskulturmuseerna-far-35-miljoner-kronor?utm_medium=rss)
-
----
-
-## Åklagare bekräftar misstänkt brott mot Busch
-**Outlet:** Svenska Dagbladet (SvD)
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-_No summary text available from RSS._
-
-[Read Full Article](https://www.svd.se/a/wA9Gmd/senaste-nytt?pinnedEntry=80914&utm_medium=rss)
-
----
-
 ## Joint Statement from the International Contact Group for the Great Lakes region (ICG)
 **Outlet:** Government.se
-**Category:** Ministry for Foreign Affairs | **Date:** 2026-12-07 (today)
+**Category:** Ministry for Foreign Affairs | **Date:** 2026-12-07 (2 days old)
 
 Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, Sweden, Switzerland, the United Kingdom and the United States of America as members of the International Contact Group (ICG) for the Great Lakes region, chaired by France, issue the following statement on the situation in the Democratic Republic of the Congo.
 
@@ -1368,80 +1758,9 @@ Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, 
 
 ---
 
-## Avhoppet var bara en tidsfråga – men väcker nya frågor
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-_No summary text available from RSS._
-
-[Read Full Article](https://www.tv4.se/artikel/5x3t108v8KECOLWKsiKcqG/avhoppet-var-bara-en-tidsfraga-men-vaecker-nya-fragor)
-
----
-
-## Man skjuten av polis i Surahammar
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Polisen larmades i natt till en villa i centrala Surahammar där en man tagit sig in. – Mannen var utåtagerande, vi åkte dit med bland annat förhandlare. När han kom ut ur villan gjorde han utfall mot polispersonal, säger Maria Hall, presstalesperson vid polisen i Västmanland. Polisen avlossade då verkanseld och mannen träffades. Han fördes till sjukhus och är enligt uppgifter till TV4 Nyheterna allvarligt skadad. Oklart varför mannen tog sig in Varför mannen tagit sig in i villan är i nuläget oklart. – Det var ingen i bostaden vid tillfället. Vad han hade för koppling till platsen får utredningen utvisa, säger Maria Hall. Mannen misstänks för bland annat försök till mord. Avdelningen för särskilda utredningar (SU) inom polisen kommer att utreda polisens användning av tjänstevapen.
-
-[Read Full Article](https://www.tv4.se/artikel/3r4O44z41wAdwLq9NjSOUe/man-skjuten-av-polis-i-surahammar)
-
----
-
-## Så kan du få ner dina elkostnader
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Det råder ”en perfekt storm” på elmarknaden. Flera faktorer driver upp priserna så till den milda grad att de i fredags landade på den högsta dagsnivån på fyra år. För det första råder fortsatt höga gaspriser i Europa, till följd av konflikten i Mellanöstern och oroligheterna kring Hormuzsundet, vilket påverkar främst södra Sverige. För det andra har vi relativt låga vattennivåer i de nordiska vattenkraftmagasinen och då vill man gärna spara lite på produktionen till längre fram i vinter. Och för det tredje har den nordiska kärnkraften producerat mindre den senaste tiden. – Just nu står ju båda reaktorerna i Ringhals stilla. Det innebär att en hel del av elproduktionen faller bort, säger Anders Nilsson, analytiker på Energimyndigheten. Det kan du påverka själv Utöver dessa faktorer blir elsystemen alltmer väderberoende, menar han. – Dagar när det blåser lite, samtidigt som det är kallt och efterfrågan på el för uppvärmning ökar – då leder det till de här väldigt höga priserna som vi har sett och som kulminerade lite i fredags, säger Anders Nilsson. Han menar dock att det finns saker man kan påverka som elkonsument. Det första är att kolla att man har ett elavtal som verkligen passar en. Vissa kan vara mer flexibla med sin elanvändning och anpassa den till tidpunkter under dygnet då elen är som billigast. Då kan det vara klokt med ett kvartsprisavtal där priserna varierar inom dygnet, tipsar Anders Nilsson. Då kan man ladda elbilen eller köra tvättmaskinen när priset är lägre. Andra kanske inte har den möjligheten och värderar förutsägbarhet i stället – då kan fastprisavtal passa bättre. Se om ditt hus och sänk Bor man i ett hus som värms av el, vilket många gör i Sverige, står uppvärmningen för den stora kostnaden. Där kan små förändringar göra stor skillnad, säger Anders Nilsson. – Kan man göra någonting åt sin inomhustemperatur? Det kan räcka med att sänka kanske bara en grad, så kan det göra ganska stor skillnad på elräkningen när priserna är så här höga. Samma sak vad gäller varmvatten – har man möjlighet att ta kortare duschar, inte diska under rinnande vatten och sådana saker, säger han. Men det som påverkar mest är olika typer av energieffektiviserande åtgärder, menar han. – Det kan vara att man tilläggsisolerar sitt hus, tätar eller byter gamla fönster. Alltså sådana lite större åtgärder eller investeringar som ger avkastning på sikt, säger Anders Nilsson i Nyhetsmorgon.
-
-[Read Full Article](https://www.tv4.se/artikel/23mw1Fn7XhxreW5hPyBqz5/sa-kan-du-fa-ner-dina-elkostnader)
-
----
-
-## Konkurserna lägst på fyra år – men åkerier och bilhandlare går mot strömmen
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-836 aktiebolag gick i konkurs i november, tio procent färre än i fjol. I tre branscher ökar konkurserna i stället. 
- The post  Konkurserna lägst på fyra år – men åkerier och bilhandlare går mot strömmen  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/konkurserna-lagst-pa-fyra-ar-men-akerier-och-bilhandlare-gar-mot-strommen/)
-
----
-
-## Så får du extra god smak på blomkålssoppan
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Siri Barje lagar en härligt krämig blomkålssoppa med ugnsrostade grönsaker och vita bönor som gör soppan extra mättande. Brynt smör, knapriga hasselnötter, gräslök och finriven parmesan sätter guldkant på en budgetvänlig vardagsmiddag.  Se Siri Barjes recept
-
-[Read Full Article](https://www.tv4.se/artikel/4XAOIlkD6Zcq2Ua5E4EmQu/sa-far-du-extra-god-smak-pa-blomkalssoppan)
-
----
-
-## Ett bisarrt och genomvidrigt kvinnohat
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-_No summary text available from RSS._
-
-[Read Full Article](https://www.tv4.se/artikel/yHDJBeGCr6bcAWWBCc1w9/ett-bisarrt-och-genomvidrigt-kvinnohat)
-
----
-
-## C-toppen lämnar dubbla uppdrag
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-Meddelade partiledaren via sms • ”Inte hunnit prata än”
-
-[Read Full Article](https://www.tv4.se/artikel/1ZKzZ6h4iPMqPov7aXs5jT/c-toppen-martin-adahl-laemnar-dubbla-uppdrag)
-
----
-
 ## Jesus på topplista över vilken person svenskarna hade velat prata med
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 Bara två personer är före på listan, visar en ny undersökning.
 
@@ -1451,7 +1770,7 @@ Bara två personer är före på listan, visar en ny undersökning.
 
 ## Nya samfundsledaren: ”Det måste bli tydligare att Frälsningsarmén är en kyrka”
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 Frälsningsarméns Sverigeledare – danskan Lisbeth Andersen – spanar framåt i stor Dagen-intervju
 
@@ -1461,7 +1780,7 @@ Frälsningsarméns Sverigeledare – danskan Lisbeth Andersen – spanar framåt
 
 ## Den helige Ande är mer än Guds specialeffekts­avdelning
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 I avsnitt 107 av Dagens litteraturpodd Läsarpodden diskuterar teologerna Joel Halldorf och Patrik Hagman ”Glittering Images” av Susan Howatch
 
@@ -1469,19 +1788,9 @@ I avsnitt 107 av Dagens litteraturpodd Läsarpodden diskuterar teologerna Joel H
 
 ---
 
-## Trots sjukdomar och sorg vet Bernth Antonsson att Gud är trofast
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
-
-SAM-profilen fyller 75 år - och fortsätter att arbeta som pastor.
-
-[Read Full Article](https://www.dagen.se/familj/trots-sjukdomar-och-sorg-vet-bernth-antonsson-att-gud-aer-trofast/10650932)
-
----
-
 ## Även moderliga bilder för Gud kan leda fel
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 Ingen av våra bilder av Gud är tillräckligt allomfattande för att fånga in hela Guds väsen, skriver Olof Edsinger i en replik.
 
@@ -1492,7 +1801,7 @@ Ingen av våra bilder av Gud är tillräckligt allomfattande för att fånga in 
 ## Kerstin Adefjord:
 Många unga frågar AI i stället för att läsa boken
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 ”Om man vill läsa mer måste man göra det till en rutin.”
 
@@ -1502,7 +1811,7 @@ Många unga frågar AI i stället för att läsa boken
 
 ## Tacka Gud för att NT 2026 är bristfällig
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 Tobias Hadin har läst Ordet öppnar sig av Dan Nässelqvist (red).
 
@@ -1512,7 +1821,7 @@ Tobias Hadin har läst Ordet öppnar sig av Dan Nässelqvist (red).
 
 ## Malina provar på brottning: ”Det är ett jättebra sätt att bli en bättre människa”
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-07 (today)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
 Dagens reporter Malina Abrahamsson provar på Submission wrestling med Krik i Ljungby.
 
@@ -1520,316 +1829,19 @@ Dagens reporter Malina Abrahamsson provar på Submission wrestling med Krik i Lj
 
 ---
 
-## Åtalade finansmannen: Fick hjälp av Carl Bildt med affärer i Ukraina
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Den 62-årige finansmannen står åtalad för grov våldtäkt, grov misshandel, övergrepp i rättssak och grovt vapenbrott. TV4 Nyheterna har tidigare berättat om den 62-årige finansmannens internationella maktkontakter, däribland USA:s president Donald Trump, det svenska kungahuset och Monacos furste Albert II. I de omfattande förundersökningsprotokollet förekommer ytterligare ett namn: Carl Bildt. När finansmannen förhörs av svensk polis, kort efter gripandet i den afrikanska önationen São Tomé och Príncipe, får han frågor om sin internationella affärsverksamhet. Han berättar då om sitt engagemang i ett amerikanskt medicinteknikbolag, som utvecklat en behandlingsmetod som nyttjar av virtuell verklighet. Enligt finansmannen har han arbetat med att introducera tekniken i Ukraina för att bland annat hjälpa soldater att hantera posttraumatisk stress. ”Han tillägger att han har haft hjälp med att sälja in dessa för Ukraina mycket värdefulla system med bland annat Carl Bildt som var med honom i Ukraina”, står det i polisens sammanfattning av förhöret. Affärspartner berättar om Ukrainaresa Även en affärspartner till finansmannen nämner Carl Bildt när han förhörs av polisen. På frågor om hur han kom i kontakt med finansmannen berättar affärspartnern att finansmannen och Carl Bildt varit i Ukraina för att bland annat presentera en behandlingslösning för posttraumatiskt stressyndrom, PTSD. Av affärsmännens berättelse att döma ska resan ha ägt rum under 2023, även om han är osäker. Carl Bild skriver även på sin blogg under sommaren att han besökt ett rehabiliteringscenter för skadade soldater. Kontakterna han anskaffar sig via den resan ledde så småningom till att finansmannen inleder ett samarbete inom försvarsindustrin, där finansmannen företrädde ett amerikanskt investmentbolag. Bildt: ”Inte blekaste aning” När TV4 Nyheterna ringer upp Carl Bildt säger han sig inte känna igen finansmannens namn eller uppgifterna om ett samröre i Ukraina. När Bildt får höra att det ska finnas ett fotografi på honom och finansmannen utesluter han dock inte att de kan ha träffats i samband med någon näringslivsdelegation. – Det har varit olika sådana näringslivsdelegationer där det har varit grupper från näringsliv som har varit intresserade av Ukraina. – Så han har väl förmodligen varit med i någon sådan. Men att det skulle vara någon resa bara med honom, det hade jag ju vetat givetvis. På frågan om de haft några andra gemensamma affärsprojekt eller internationella uppdrag svarar Bildt: – Nej, inte minsta aning om vem mannen är. Bekräftar besök på rehabiliteringskliniker Carl Bildt har vid flera tillfällen besökt Ukraina och bland annat träffat företrädare för sjukvården i landet. Han bekräftar för TV4 Nyheterna att han besökt kliniker för rehabilitering av krigsskadade soldater i både Kyiv och Odessa. Men han har inget minne av att finansmannen skulle ha deltagit vid något sådant besök. – Har jag något minne om att det var någon svensk? Absolut inte. Kan det uteslutas? Nej, det kan det ju inte. När TV4 Nyheterna berättar om finansmannens övriga påstådda maktkontakter är Bildt skeptisk. – Han ägnar sig väl åt allmän name-dropping för tillfället, antar jag. Finansmannen hänvisar i polisförhören till sina kontakter med svenska politiker och diplomater som ett argument för att han inte försökt hålla sig undan svenska myndigheter. Det finns inga uppgifter i de aktuella förhören som visar att Carl Bildt varit delaktig i den misstänkta brottsligheten. Hundratals miljoner Finansmannen har haft en styrelsepost i ett amerikanskt medicinteknikbolag som utvecklar behandlingar med hjälp av virtuell verklighet, så kallad VR-teknik. Redan 2021 deltog det riskkapitalbolag där finansmannen haft en ledande roll i en kapitalanskaffning på motsvarande flera hundra miljoner kronor. Enligt finansmannens egna uppgifter i polisförhör skulle tekniken bland annat användas för att hjälpa ukrainska soldater att hantera posttraumatisk stress, PTSD. Det är i det sammanhanget han uppger sig ha fått hjälp av Carl Bildt. Vilken hjälp finansmannen eventuellt fått av Carl Bildt med att introducera tekniken i Ukraina är inte klarlagt. Bildt har själv inget minne av att han varit behjälplig i affären. Åtalad för flera grova brott Den 62-årige finansmannen greps i mars i São Tomé och Príncipe, där han tidigare utsetts till särskild rådgivare åt landets president och tilldelats ett diplomatpass. Han står nu åtalad för grov våldtäkt, grov misshandel, övergrepp i rättssak och grovt vapenbrott. Åtalet gäller bland annat två kvinnor som misstänks ha neddrogats på finansmannens sommarställe på en ö utanför Tjörn. Finansmannen förnekar brott. TV4 Nyheterna har utan framgång sökt både finansmannens försvarsadvokat och kammaråklagaren.
-
-[Read Full Article](https://www.tv4.se/artikel/3UfE1rKOhU4251La1O1aas/finansmannen-fick-hjaelp-av-carl-bildt-med-affaerer-i-ukraina)
-
----
-
-## Bråk om fotboll ledde till knivmordet på ung man
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Åklagaren har väckt åtal för mord och försök till mord mot fem personer, efter att en ung kille dött till följd av skadorna från en knivattack. Brotten ska ha ägt rum i somras, vid en badplats i Stenungsund. Började med Messi Enligt polisens förundersökning började bråket på sociala medier, där medlemmarna i en chattgrupp pratade om att samlas och spela fotboll tillsammans. 
-
-I polisförhör uppger ett vittne att konflikten grundade sig i att ena parten ville att Argentina skulle åka ur VM. Sedan ska Ronaldo och Messi ha nämnts, och då eskalerade bråket, enligt vittnet. – Så var det någonting om Messi och Ronaldo, jag vet inte. Någonting sånt i gruppchatten. Och så blev det typ bråk höger-vänster. Flera personer lämnar liknande vittnesmål.  – De hade tjafsat på grund av några spelare fotbollsspelare. Liksom Messi och Ronaldo, säger ett annat vittne. Även en av de åtalade menar att det var starten på bråket. – Han säger ”Jag knullar Messi och Ronaldo”. Jättelöjligt. Jättebarnsligt, säger en av de åtalade männen i polisförhör. Samlades vid badplats Enligt vittnesuppgifterna ska det hela ha slutat i att några i gruppen möttes upp för att slåss. Efter slagsmålet ska flera i gruppen ha samlats vid en badplats för att lugna situationen och lösa konflikten. Därifrån ska en bil ha rullat in med flera maskerade människor, varav flera med kniv. – På platsen fanns bland annat tre personer från Göteborg som var obekanta för de övriga och som hade kallats dit av en av personerna som varit inblandad i det tidigare bråket, säger senior åklagare Sonja Seligmann i ett pressmeddelande. ”Ingen visste att de skulle ha kniv” När bråket eskalerade knivhöggs två personer. Den ena dog till följd av sina skador. – Jag tänkte först att det skulle vara vanligt slagsmål. Jag hade aldrig förväntat mig att det skulle vara kniv inblandad, säger en person i vittnesförhör. – Man fick ju panik. Polisen kom. Man blev rädd. Ingen visste att de skulle ha kniv.
-
-De fem pojkarna som står åtalade är födda mellan 2005 och 2009 . Alla förnekar brott. Huvudförhandlingen är planerad att starta i Uddevalla tingsrätt den 9 december.
-
-[Read Full Article](https://www.tv4.se/artikel/4X6hMCOhdNUsbqMLRysejs/brak-om-fotboll-ledde-till-knivmordet-pa-ung-man)
-
----
-
-## Efter tidigare teknikfiaskot – nytt larmtest över hela landet
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Varningssystemet SE-Alert skickas direkt till uppkopplade mobiltelefoner, som ger ifrån sig en hög larmsignal. Systemet är ett komplement till VMA och Hesa Fredrik och kommer att användas vid skarpa lägen. – Först och främst används det vid flyglarm, och det får vi verkligen hoppas att vi inte ska behöva göra. Men sedan är det också vid ett VMA, viktigt meddelande till allmänheten. Det kan vara en stor gasolycka eller en kärnkraftsolycka, när det är fara för liv och hälsa, säger Mikael Frisell, generaldirektör på Myndigheten för civilt försvar. I morgon klockan 15.00 testas systemet nationellt. Då kommer alla uppdaterade och påslagna telefoner att ge ifrån sig en varningssignal i tio sekunder, och ett meddelande kommer att dyka upp på skärmen. Efter fem minuter kommer ett meddelande om att testet är över. – Vi testar egentligen av tre olika anledningar. Dels för att du och jag som medborgare ska bli medvetna om hur det fungerar. Vi testar tekniken, men vi testar också operatörerna som ser till att larmet går. Vi får se lite hur det går, men det ska givetvis testas fler gånger. Stora problem i tidigare test SE-Alert testades i Stockholm och på Gotland i början av september. Då gick det inte som förväntat och många fick ingen signal. Det berodde framförallt på ett mänskligt fel hos operatören Telia. – Inställningarna blev felaktiga, och det innebar att meddelandet hade för många tecken och inte gick igenom. Nu har vi verkligen testkört flera gånger och också fryst inställningarna, så att det inte ska kunna bli någon manuell uppdatering. Om man inte får en signal i morgon uppmanas allmänheten att felsöka på mcf.se, men man kan också höra av sig till myndigheten med frågor. – Vi har utökad telefonservice under morgondagen och i morgon kväll. Åtgärder efter varning från kvinnojourer Riksorganisationen för kvinnojourer och tjejjourer i Sverige, Roks, har tidigare varnat kvinnor som lever i en våldsam relation eller med en kontrollerande man för Sveriges nya varningssystem, SE-Alert. De uppmanas att stänga av sin telefon. Mikael Frisell är tacksam för att problemet har lyfts, och nu har man gjort riktade åtgärder. – Vi har tagit fram särskild information till utsatta grupper där vi också använt vidareförmedlare, det vill säga organisationer som normalt sett pratar med de här grupperna. Till exempel har polisen pratat med våldsutsatta kvinnor. Så vi har lagt ner mycket kraft på att få ut information så att ingen ska känna sig rädd när vi testar systemet.
-
-[Read Full Article](https://www.tv4.se/artikel/4DHNcrcU1g5ntuC1J1nKgc/efter-tidigare-teknikfiaskot-nytt-larmtest-oever-hela-landet)
-
----
-
-## Eisenkot: Har lyckats få ihop en regering
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Omröstning i knesset under måndagen • Netanyahus tid vid makten kan vara över
-
-[Read Full Article](https://www.tv4.se/artikel/tt-261206-israelregering1-c9316391/eisenkot-har-lyckats-fa-ihop-en-regering)
-
----
-
-## AI-bolagen varnar för kryptobrister – väcker frågetecken
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Under den senaste tiden har AI-modeller visat sig kunna lösa komplicerade, länge olösta matematiska problem. Nu har AI-bolagen OpenAI och Anthropic gått ut i ett gemensamt uttalande och sagt att de, oberoende av varandra, hittat brister i kryptografiska protokoll. Vilket, enligt Patrik Fältström, säkerhetschef på Netnod, väcker flera frågetecken. – Om man förstår teknik och tittar på deras text så ser man att de talar inte om exakt vad det är för svagheter, bara att de har hittat svagheter och det skapar tyvärr en hel del spekulationer och en massa panik. Inget omedelbart hot Företagen har rapporterat bristerna till den amerikanska regeringen. Nationellt Cybersäkerhetscenter har också under veckan gått ut och uppmuntrat till att öka takten i övergången till så kallad kvantsäker kryptografi: ”Behovet av prioritering gällande övergången till kvantsäker kryptografi har ökat. USA:s underrättelsetjänst NSA och flera stora techbolag har varnat för risken att känslig information kan komma att exponeras om övergången fördröjs.” OpenAI och Anthropic menar dock att det inte innebär ett omedelbart hot för allmänhetens internetanvändning. – Det främsta man är orolig för är att all trafik på internet som idag är skyddad med en kryptoalgoritm kan dekrypteras i framtiden. Det vill säga allt mellan dig och webbläsaren, till exempel mejl, säger Patrik Fältström. Rekommendationen: Uppdatera Det viktigaste för gemene man som vill skydda sig är att man hela tiden använder så aktuella kryptoalgoritmer som möjligt.
-
-– Åtgärden som man kan rekommendera alla, det är ju att se till att man faktiskt har saker uppdaterade.  Då kommer de automatiskt använda de säkraste systemen och kryptoalgoritmerna som finns. Det är det som är viktigt, säger Patrik Fältström.
-
-Samtidigt manar han till lugn och understryker att man inte i panik ska byta till kryptoalgoritmer som ännu inte har validerats och bedömts som säkra. För vanliga användare är risken liten, men de som driver exempelvis webbservrar åt myndigheter behöver löpande uppdatera sina system och använda de senaste stabila kryptoprotokollen.  – Här gäller det verkligen att ligga på tå och använda det senaste som är stabilt, men man ska inte i panik börja använda någonting som inte är testat.
-
-[Read Full Article](https://www.tv4.se/artikel/37MUPu2kfQyFUAyPLqgOGo/ai-bolagen-varnar-foer-kryptobrister-vaecker-fragetecken)
-
----
-
-## Trumps byggdrömmar hotas när Demokraterna tar över
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Sedan Donald Trump återvände till Vita huset har den amerikanska huvudstaden påbörjat en påtaglig förvandling efter att presidenten tagit initiativ till en rad byggprojekt. Mest omtalat är bygget av en ny balsal i anslutning till Vita huset, som inleddes efter att den östra flygeln plötsligt revs. Utöver det har Trump inlett processer för att bygga bland annat en golfbana och en 76 meter hög triumfbåge. Vissa statyer i staden har redan guldförgyllts och kulturinstitutionen Kennedy Centers framtid har varit föremål för strid efter att presidenten ville inleda en totalrenovering. Men byggplanerna har väckt starka reaktioner bland invånarna i Washington. – Jag tycker att det är ett misstag. Om man tittar på minnesmärket på bron här intill så handlar det om hur landet enades efter inbördeskriget. En så hög triumfbåge är alldeles för dominerande, säger Kay Croll. Stora kostnader Flera av projekten har också ifrågasatts på grund av kostnaderna – som väntas uppgå till hundratals miljoner dollar. Trump har hävdat att stora delar ska finansieras med privata donationer, men det finns även kostnader som väntas belasta offentliga medel. – Det är störande. Det finns andra saker som pengarna skulle kunna användas till, för människorna som bor här, säger Tai Yothom. När Demokraterna i januari tar kontrollen över både senaten och representanthuset väntas de bland annat använda inflytandet för att granska presidentens byggprojekt. Det handlar bland annat om att utreda finansieringen och om presidenten följt regler och riktlinjer. Vill att kongressen agerar Kay Croll har upprörts allt mer över hur projekten finansieras och vill att kongressen agerar. – De borde granska en del av projekten och försöka begränsa dem. Han har brutit mot vissa regler, om inte formella så åtminstone de oskrivna, säger hon. Men alla delar inte uppfattningen att Demokraterna bör lägga kraft på att bekämpa presidentens planer. – Jag hoppas att de kan göra något för att förbättra landet i stället för att bara försöka sätta dit Trump. Men vi får väl se, tiden får utvisa, säger Rich Cartlidge.
-
-[Read Full Article](https://www.tv4.se/artikel/NcG7b7B1eLB6ahpJj8120/golfbana-och-triumfbage-trumps-byggdroemmar-hotas)
-
----
-
-## Svensk efterlyst – misstänks ha beställt flera mord på Cypern
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Två svenska medborgare, en 22-årig kvinna och en 24-årig man, greps i staden Pafos på Cypern i förra veckan. 
-
-Gripandet skedde efter att en bilist larmat polisen om att denne förföljdes av en hyrbil. När polisen stoppade den utpekade hyrbilen satt de två svenskarna i fordonet med ett skarpladdat vapen, enligt lokala medier. Nu efterlyses en tredje svensk, en 26-årig man, i samma utredning, rapporterar landets medier.  Instruerat paret Den efterlyste 26-årigen ska ha instruerat paret via Whatsapp att tortera och döda fem personer i Pafos mot en betalning på omkring en miljon euro.  Mannen kopplas även till flera mordbränder i Pafos och Limassol i mars och april i år.  24-åringen ska ha berättat för utredarna att den efterlyste mannen ville tortera och döda de fem måltavlorna, som var skyldiga uppdragsgivaren pengar. Han ska ha fått fotografier på personerna, uppgifter om deras bostäder och vardagsrutiner samt instruktioner att övervaka en person, hans släktingar och vänner. Den 3 december ska han enligt egna uppgifter ha fått 4 000 euro från ett tredjepartskonto. Bröder utsattes för mordbränder Bakgrunden till konflikten uppges vara ekonomiska tvister värda miljontals euro. Måltavlorna omfattar bland annat två bröder i 30-årsåldern, som driver egna företag på ön.  Bröderna ska bland annat ha utsatts för mordbränder vid flera tillfällen. De gripna misstänks nu för flera brott, däribland förberedelse till mord, vapenbrott och penningtvätt. En europeisk arresteringsorder väntas skickas till Litauen och Sverige. Kvinnan uppger att hon inte kände till uppdragen eller vapnet. Enligt hennes uppgifter följde hon bara med sin partner för att titta på bilar han gillade. Svenska UD, Utrikesdepartementet, har tidigare uppgett för TV4 Nyheterna att de har kännedom om gripandena. ”UD kan bekräfta att två svenska medborgare i 20–25-årsåldern, hemmahörande i Norrland, har frihetsberövats i Cypern i december 2026. Vi går inte in i ytterligare detaljer på grund av konsulär sekretess”, skriver presstjänsten i ett mejl.
-
-[Read Full Article](https://www.tv4.se/artikel/EmdvhTf5kzZZE2E50YOyP/svensk-efterlyst-misstaenks-ha-bestaellt-flera-mord-pa-cypern)
-
----
-
-## Man ska ha tagit sig in hos Ebba Busch när hon var hemma
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-En man ska ha tagit sig in hos utrikesminister Ebba Busch (KD) under lördagskvällen, enligt uppgifter till SVT. Inbrottet ska ha skett i hennes hem utanför Uppsala. Enligt uppgifter till Aftonbladet var hon hemma och slog larm själv. Den misstänkte mannen greps senare i Stockholmsområdet misstänkt för hemfridsbrott, men har släppts på fri fot. Säpoutredning Säpo leder utredningen, skriver kanalen. De bekräftar för TT att de tagit över en förundersökning om hemfridsbrott från polisen, men vill inte säga om det har med Busch att göra. – Det stämmer att vi tagit över en förundersökning av polisen gällande misstänkt hemfridsbrott som inträffade under gårdagen, i övrigt kan jag inte ge så många fler detaljer eftersom det handlar om en pågående förundersökning, säger Jonathan Svensson, presstalesperson på Säkerhetspolisen, till TT. Andersson (S): ”Ingen ska behöva uppleva” S-ledaren Magdalena Andersson skriver att hon tänker på Ebba Busch och hennes familj ett inlägg på X. ”Ingen ska behöva uppleva att tryggheten i det egna hemmet hotas”, skriver Andersson.
-
-[Read Full Article](https://www.tv4.se/artikel/1ky8xHHtjKgSJ6jTGi10as/uppgifter-man-tog-sig-in-hos-ebba-busch-naer-hon-var-hemma)
-
----
-
-## Åtta av tio villaägare oroliga för elpriset – november dyrast i år i söder
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Spotpriset i södra Sverige är det högsta sedan krisen 2022. Men villaägare med solceller och batteri oroar sig betydligt mindre. 
- The post  Åtta av tio villaägare oroliga för elpriset – november dyrast i år i söder  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/atta-av-tio-villaagare-oroliga-for-elpriset-november-dyrast-i-ar-i-soder/)
-
----
-
-## Fler barn önskar sig vinterskor i julklapp – Stadsmissionen ser stort behov
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Minst 14 000 barn och vuxna får julklappar och matkort från Stadsmissionen i december. Allt fler barn önskar sig kläder i stället för leksaker. 
- The post  Fler barn önskar sig vinterskor i julklapp – Stadsmissionen ser stort behov  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/fler-barn-onskar-sig-vinterskor-i-julklapp-stadsmissionen-ser-stort-behov/)
-
----
-
-## Sonny försökte stoppa Vilma Andersson – dömdes
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-”Man var ju livrädd” • Åtalas för styckmordet i Rönninge
-
-[Read Full Article](https://www.tv4.se/artikel/6vzRFekVSDEyCgYtjnnF1g/sonny-foersoekte-stoppa-vilma-andersson-doemdes)
-
----
-
-## Andreas Carlson blev inte minister – får uppdrag nära Ebba Busch
+## Trots sjukdomar och sorg vet Bernth Antonsson att Gud är trofast
 **Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
+**Category:** General News | **Date:** 2026-12-07 (2 days old)
 
-KD-politikern överväldigad: ”Nu väntar nya utmaningar”
+SAM-profilen fyller 75 år - och fortsätter att arbeta som pastor.
 
-[Read Full Article](https://www.dagen.se/nyheter/andreas-carlson-blev-inte-minister-far-uppdrag-naera-ebba-busch/10668551)
-
----
-
-## Kyrkor öppnar dörren för pilgrimsvandraren – 'Ordet 'församlingshem' får ny innebörd'
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Danjel Svensson från Råda församling går för Musikhjälpen
-
-[Read Full Article](https://www.dagen.se/nyheter/kyrkor-oeppnar-doerren-foer-pilgrimsvandraren-ordet-foersamlingshem-far-ny-inneboerd/10668628)
-
----
-
-## Herr Lejon visar att alla är älskade av Gud
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Kerstin Adefjord har läst ”Ett besök hos Herr Lejon” av Elisabeth Marie Andersson.
-
-[Read Full Article](https://www.dagen.se/kultur/herr-lejon-visar-att-alla-aer-aelskade-av-gud/10651937)
-
----
-
-## Pastor bröt ihop i Allt för Sverige efter samtal om gudsmöte och övergrepp
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Rörs till tårar av sitt släktskap med Lapp-Lisa: ”Den parallellen hade jag absolut inte väntat mig”.
-
-[Read Full Article](https://www.dagen.se/livsstil/pastor-broet-ihop-i-allt-foer-sverige-efter-samtal-om-gudsmoete-och-oevergrepp/10665057)
-
----
-
-## Själavården i kläm när anstalter och häkten behöver fler platser
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Intagen på Hall anmälde JO-anstalten när andaktsrummet stängdes ned.
-
-[Read Full Article](https://www.dagen.se/nyheter/sjaelavarden-i-klaem-naer-anstalter-och-haekten-behoever-fler-platser/10661912)
-
----
-
-## Josefin Lilja:
-Rör inte min julklapp, AI!
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Hellre en spretigt skriven affisch skapad av barnahand, än en felfri syntetisk.
-
-[Read Full Article](https://www.dagen.se/kultur/josefin-lilja-roer-inte-min-julklapp-ai/10653112)
-
----
-
-## Lewi Pethrus-boken ”Sista brevet till Hitler” översätts och lanseras i USA
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Författaren Tomas Poletti Lundström: Finns likheter med den amerikanska evangelikala rörelsen.
-
-[Read Full Article](https://www.dagen.se/kultur/lewi-pethrus-boken-sista-brevet-till-hitler-oeversaetts-och-lanseras-i-usa/10663025)
-
----
-
-## Han skulle dö före 18 års ålder
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-06 (1 day old)
-
-Läkarna trodde att Øyvind Barlaup knappast skulle bli 18 år. I dag är 35-åringen missionär i Japan, efter att hjärtfelet plötsligt försvann.
-
-[Read Full Article](https://www.dagen.se/dokument/skulle-doe-foere-18-ars-alder-nu-aer-han-missionaer-i-japan/10591788)
-
----
-
-## Svantessons besked om budgeten: Regeringen överens
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-”Har goda förutsättningar”
-
-[Read Full Article](https://www.tv4.se/artikel/5UbeA7YdliEsAG0ZDUPwM6/svantessons-besked-om-budgeten-regeringen-oeverens)
-
----
-
-## Bruno Mars till Stockholm – första gången på tio år
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Den 17 juli 2027 spelar Bruno Mars på Strawberry Arena, turnéns enda stopp i Norden. Vill du ha förköp måste du registrera dig senast söndag. 
- The post  Bruno Mars till Stockholm – första gången på tio år  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/bruno-mars-till-stockholm-forsta-gangen-pa-tio-ar/)
-
----
-
-## M i Stockholm hotar med folkomröstning om dubbdäcksförbud och miljözon
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Det rödgröna styret vill förbjuda dubbdäck i hela innerstaden och stänga ute bensin- och dieselbilar. Nu öppnar Moderaterna för en folkomröstning. 
- The post  M i Stockholm hotar med folkomröstning om dubbdäcksförbud och miljözon  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/m-i-stockholm-hotar-med-folkomrostning-om-dubbdacksforbud-och-miljozon/)
-
----
-
-## Började sälja korv som tioåring – nu prisas Amokabels grundare
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Jan Blad tog över en hotad verksamhet i Alstermo 1992. I dag exporterar Amokabel kablar till flygplatser i hela världen. 
- The post  Började sälja korv som tioåring – nu prisas Amokabels grundare  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/borjade-salja-korv-som-tioaring-nu-prisas-amokabels-grundare/)
-
----
-
-## Väljarnas dom: S och C rasar i förtroende
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Andersson tappar mest • Väljaren: ”Inte schysst”
-
-[Read Full Article](https://www.tv4.se/artikel/1krBL6j2bpRjepBgaGiIBs/thand-ringqvist-rasar-i-ny-foertroendemaetning-far-bottenbetyg)
-
----
-
-## Carola sätter upp påskdrama om Jesus i Oslo
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Bygger på sångerna från Carola Häggkvists påskalbum från förra året.
-
-[Read Full Article](https://www.dagen.se/kultur/carolas-nya-satsning-saetter-upp-teaterfoerestaellning-om-jesus/10652854)
-
----
-
-## Arbetsmiljöverket: Ingen vissel­blåsning bakom inspektionen i Pingstkyrkan Linköping
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Inspektören: Arbetsmiljölagen gäller alla arbetsplatser, så även våra föreskrifter.
-
-[Read Full Article](https://www.dagen.se/nyheter/arbetsmiljoeverket-ingen-visselblasning-bakom-inspektionen-i-pingstkyrkan-linkoeping/10666963)
-
----
-
-## Frälsningsarmén får rätt till fortsatt alkoholförbud på skyddade boenden
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Förvaltningsrätten anser att förbudet inte strider mot socialtjänstenlagens krav.
-
-[Read Full Article](https://www.dagen.se/nyheter/fraelsningsarmen-far-raett-till-fortsatt-alkoholfoerbud-pa-skyddade-boenden/10666815)
-
----
-
-## Julia Forsberg:
-Det du fått i dina händer är det Gud gett dig att arbeta med
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-'Gud gör sitt och du gör ditt, och allt gör ni tillsammans.'
-
-[Read Full Article](https://www.dagen.se/livsstil/julia-forsberg-det-du-fatt-i-dina-haender-aer-det-gud-gett-dig-att-arbeta-med/10662699)
-
----
-
-## ”Ica förvanskar budskapet med krubban och gör något löjligt av det”
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-05 (2 days old)
-
-Jan Klehn, tidigare pastor, reagerar på Ica:s reklamfilm med krubban i fokus.
-
-[Read Full Article](https://www.dagen.se/kultur/ica-foervanskar-budskapet-med-krubban-och-goer-nagot-loejligt-av-det/10665711)
+[Read Full Article](https://www.dagen.se/familj/trots-sjukdomar-och-sorg-vet-bernth-antonsson-att-gud-aer-trofast/10650932)
 
 ---
 
 ## Defence cooperation with France in focus as Minister for Defence Pål Jonson visits Paris
 **Outlet:** Government.se
-**Category:** Ministry of Defence | **Date:** 2026-12-04 (3 days old)
+**Category:** Ministry of Defence | **Date:** 2026-12-04 (5 days old)
 
 On Tuesday 8 December, Minister for Defence Pål Jonson will visit Paris. During the visit, Mr Jonson will meet with France’s Minister of the Armed Forces and Veterans Affairs Catherine Vautrin.
 
@@ -1839,7 +1851,7 @@ On Tuesday 8 December, Minister for Defence Pål Jonson will visit Paris. During
 
 ## Minister for Defence takes part in US defence conference
 **Outlet:** Government.se
-**Category:** Ministry of Defence | **Date:** 2026-12-04 (3 days old)
+**Category:** Ministry of Defence | **Date:** 2026-12-04 (5 days old)
 
 Minister for Defence Pål Jonson is visiting the US on 4–5 December. During the visit, Mr Jonson is taking part in the Ronald Reagan Defense Forum near Los Angeles.
 
@@ -1847,81 +1859,9 @@ Minister for Defence Pål Jonson is visiting the US on 4–5 December. During th
 
 ---
 
-## Elisabeth Thand Ringqvists (C) svar till alla kristna borgerliga väljare
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Centerpartiet tar plats i regeringen och partiledaren blir näringsminister.
-
-[Read Full Article](https://www.dagen.se/nyheter/elisabeth-thand-ringqvists-c-svar-till-alla-kristna-borgerliga-vaeljare/10667990)
-
----
-
-## Julgranen dyrare än någonsin – priset har stigit fem gånger mer än inflationen
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-En kungsgran kostar nu i snitt drygt 500 kronor. Men samma gran kan vara nästan fyra gånger dyrare i en butik än i en annan. 
- The post  Julgranen dyrare än någonsin – priset har stigit fem gånger mer än inflationen  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/julgranen-dyrare-an-nagonsin-priset-har-stigit-fem-ganger-mer-an-inflationen/)
-
----
-
-## Moderaterna lägger beslag på kyrkornas politiska favoritfrågor
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Benjamin Dousa och Johan Forssell ansvarar för migration och bistånd i den nya regeringen.
-
-[Read Full Article](https://www.dagen.se/nyheter/moderaterna-laegger-beslag-pa-kyrkornas-politiska-favoritfragor/10667729)
-
----
-
-## Sjung Hosianna, Per-Erik Hallin är äntligen tillbaka!
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Singeln 'Sing Hosanna' måste vara julens mest efterlängtade comeback.
-
-[Read Full Article](https://www.dagen.se/kultur/sjung-hosianna-per-erik-hallin-aer-aentligen-tillbaka/10667189)
-
----
-
-## Ebba Busch lovar att lyfta förföljda kristna som ny utrikesminister
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Men trots KD-löften om att erkänna folkmordet Seyfo kan det bli svårt.
-
-[Read Full Article](https://www.dagen.se/nyheter/ebba-busch-lovar-att-lyfta-foerfoeljda-kristna-som-ny-utrikesminister/10667559)
-
----
-
-## Här är ministrarna i nya regeringen
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Statsminister Ulf Kristersson (M) presenterade sin nya regering under fredagen
-
-[Read Full Article](https://www.dagen.se/nyheter/haer-aer-ministrarna-i-nya-regeringen/10667453)
-
----
-
-## Kristersson presenterar nya regeringen – Busch blir utrikesminister
-**Outlet:** ABC Nyheter
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Moderaterna styr nu med KD, L och C. Ebba Busch blir utrikesminister och C-ledaren Elisabeth Thand Ringqvist vice statsminister. 
- The post  Kristersson presenterar nya regeringen – Busch blir utrikesminister  appeared first on  ABC Nyheter .
-
-[Read Full Article](https://www.abcnyheter.se/kristersson-presenterar-nya-regeringen-busch-blir-utrikesminister/)
-
----
-
 ## Sweden announces SEK 354 million humanitarian support package
 **Outlet:** Government.se
-**Category:** Ministry for Foreign Affairs | **Date:** 2026-12-04 (3 days old)
+**Category:** Ministry for Foreign Affairs | **Date:** 2026-12-04 (5 days old)
 
 Global humanitarian needs are at a historic high. Millions of people are being affected by war, conflicts, hunger and natural disasters, at the same time as funding for life-saving initiatives is decreasing. The Government is therefore presenting a new humanitarian support package of SEK 354 million to the United Nations World Food Programme (WFP), the United Nations Central Emergency Response Fund (CERF) and the Swedish Red Cross for initiatives in 2026.
 
@@ -1929,39 +1869,9 @@ Global humanitarian needs are at a historic high. Millions of people are being a
 
 ---
 
-## Nike Örbrink (KD) blir minister med ansvar för trossamfunden
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Tar över ansvaret från Jakob Forssmed (KD), som blir ny sjukvårdsminister.
-
-[Read Full Article](https://www.dagen.se/nyheter/nike-oerbrink-kd-blir-minister-med-ansvar-foer-trossamfunden/10666859)
-
----
-
-## Vi kristna borde stötta varandra och inte bara hylla vår egen kyrka
-**Outlet:** Dagen
-**Category:** General News | **Date:** 2026-12-04 (3 days old)
-
-Erik Helmerson: Jesusbönen gör oss till ett instrument för frid åt andra.
-
-[Read Full Article](https://www.dagen.se/ledare/vi-kristna-borde-stoetta-varandra-och-inte-bara-hylla-var-egen-kyrka/10650833)
-
----
-
-## Så betedde sig Vilma Andersson dagen efter mordet
-**Outlet:** TV4 Nyheterna
-**Category:** General News | **Date:** 2026-12-03 (3 days old)
-
-Tog jobbpass • Kollegornas ord • Spanarnas jakt
-
-[Read Full Article](https://www.tv4.se/artikel/4mDaOsdnZP6Y6u324dLK0u/sa-betedde-sig-vilma-andersson-dagen-efter-mordet-oegonen-helt-roeda)
-
----
-
 ## Förhöjda risker för den finansiella stabiliteten – viktigt att stärka motståndskraften och beredskapen
 **Outlet:** Riksbanken
-**Category:** Central Bank | **Date:** 2026-11-30 (7 days old)
+**Category:** Central Bank | **Date:** 2026-11-30 (9 days old)
 
 Geopolitisk oro, den snabba utvecklingen av avancerade AI-modeller och cyberhot, samt stigande och volatila långa marknadsräntor under året medför att riskerna för det finansiella systemet fortsatt är förhöjda. Den senaste tidens volatila utveckling på finansiella marknader med fokus på finansieringen av AI-utbyggnaden understryker också vikten av att beakta dessa risker. Även om det svenska finansiella systemet har goda förutsättningar att hantera störningar krävs ett fortsatt arbete för att stärka den digitala motståndskraften och den operativa beredskapen.
 
