@@ -1,32 +1,17 @@
 {
-  "generated_at": "2026-12-12T01:47:11.247862+01:00",
-  "date": "2026-12-12",
-  "item_count": 12,
+  "generated_at": "2026-12-14T00:04:11.864163+01:00",
+  "date": "2026-12-14",
+  "item_count": 10,
   "items": [
     {
       "id": 0,
-      "title": "Saudiarabien: Avvärjt attacker",
-      "summary": "Saudiarabien uppger natten mot lördag att man skjutit ned två ballistiska robotar från den…",
-      "title_original": "Saudiarabien: Avvärjt attacker",
-      "summary_original": "Saudiarabien uppger natten mot lördag att man skjutit ned två ballistiska robotar från den…",
-      "link": "https://www.svd.se/a/1vB1yl/saudiarabien-avvarjt-attacker?utm_medium=rss",
-      "date_display": "2026-12-12",
-      "date_iso": "2026-12-12T00:29:21+00:00",
-      "source": "Svenska Dagbladet (SvD)",
-      "ministry": "General News",
-      "type": "News",
-      "age_tag": "today",
-      "tags": []
-    },
-    {
-      "id": 1,
-      "title": "Joshua Idehen visar varför musiken fortfarande spelar roll",
-      "summary": "Joshua Idehens segertåg fortsätter, skriver DN:s Mattias Dahlström och ger spelningen på Slakthuskyrkan högsta betyg.",
-      "title_original": "Joshua Idehen visar varför musiken fortfarande spelar roll",
-      "summary_original": "Joshua Idehens segertåg fortsätter, skriver DN:s Mattias Dahlström och ger spelningen på Slakthuskyrkan högsta betyg.",
-      "link": "https://www.dn.se/kultur/joshua-idehen-visar-varfor-musiken-fortfarande-spelar-roll/",
-      "date_display": "2026-12-11",
-      "date_iso": "2026-12-11T23:56:08+00:00",
+      "title": "Namn och Nytt: Kaffeshot och moster Bojan",
+      "summary": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
+      "title_original": "Namn och Nytt: Kaffeshot och moster Bojan",
+      "summary_original": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
+      "link": "https://www.dn.se/kultur/namn-och-nytt-kaffeshot-och-moster-bojan/",
+      "date_display": "2026-12-13",
+      "date_iso": "2026-12-13T23:00:00+00:00",
       "source": "Dagens Nyheter (DN)",
       "ministry": "General News",
       "type": "News",
@@ -34,22 +19,7 @@
       "tags": []
     },
     {
-      "id": 2,
-      "title": "Man hittad i brinnande carport – misstänkt mord",
-      "summary": "Polisen utreder misstänkt mord sedan en man hittats död efter en brand i Kungsängen utanför Stockholm. En misstänkt person är gripen.",
-      "title_original": "Man hittad i brinnande carport – misstänkt mord",
-      "summary_original": "Polisen utreder misstänkt mord sedan en man hittats död efter en brand i Kungsängen utanför Stockholm. En misstänkt person är gripen.",
-      "link": "https://www.dn.se/sverige/man-hittad-i-brinnande-carport-misstankt-mord/",
-      "date_display": "2026-12-11",
-      "date_iso": "2026-12-11T23:15:59+00:00",
-      "source": "Dagens Nyheter (DN)",
-      "ministry": "General News",
-      "type": "News",
-      "age_tag": "today",
-      "tags": []
-    },
-    {
-      "id": 133,
+      "id": 163,
       "title": "Ebba Busch receives Jordan’s Minister of Foreign Affairs",
       "summary": "Today, 11 December, Minister for Foreign Affairs Ebba Busch is receiving Jordan’s Minister of Foreign Affairs and Expatriates Ayman Safadi to discuss developments in the Middle East.",
       "title_original": "Ebba Busch receives Jordan’s Minister of Foreign Affairs",
@@ -60,7 +30,7 @@
       "source": "Government.se",
       "ministry": "Ministry for Foreign Affairs",
       "type": "Official Information",
-      "age_tag": "today",
+      "age_tag": "2 days old",
       "tags": [
         "Press release",
         "International",
@@ -70,7 +40,7 @@
       ]
     },
     {
-      "id": 162,
+      "id": 177,
       "title": "SEK 15 million to strengthen UN peacekeeping missions",
       "summary": "The Government has instructed the Swedish Armed Forces to contribute SEK 15 million to projects in 2027 with the aim of strengthening, streamlining and modernising UN peacekeeping missions.",
       "title_original": "SEK 15 million to strengthen UN peacekeeping missions",
@@ -81,7 +51,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "1 day old",
+      "age_tag": "3 days old",
       "tags": [
         "Press release",
         "International",
@@ -93,7 +63,7 @@
       ]
     },
     {
-      "id": 163,
+      "id": 178,
       "title": "Seven Swedish companies selected for NATO DIANA innovation programme",
       "summary": "On 10 December, it was announced that seven Swedish companies have been selected to participate in NATO’s Defence Innovation Accelerator for the North Atlantic (DIANA) in 2027.",
       "title_original": "Seven Swedish companies selected for NATO DIANA innovation programme",
@@ -104,7 +74,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "1 day old",
+      "age_tag": "3 days old",
       "tags": [
         "Press release",
         "International",
@@ -116,7 +86,7 @@
       ]
     },
     {
-      "id": 191,
+      "id": 193,
       "title": "Riksbankens företagsundersökning:  ”Vi ser en uppgång, men det är inte den där schvungen”",
       "summary": "Riksbankens företagsundersökning i november visar att storföretagen upplever konjunkturläget som stabilt sedan augusti, men de betonar att utvecklingen är på rätt väg. Företagen ser överlag positivt på den fortsatta utvecklingen och bedömer att den svenska ekonomin är stark, med motståndskraftiga företag och en relativt god köpkraft hos hushållen. Samtidigt finns ett kostnadstryck som behöver hanteras.",
       "title_original": "Riksbankens företagsundersökning:  ”Vi ser en uppgång, men det är inte den där schvungen”",
@@ -127,7 +97,7 @@
       "source": "Riksbanken",
       "ministry": "Central Bank",
       "type": "Official Information",
-      "age_tag": "3 days old",
+      "age_tag": "5 days old",
       "tags": []
     },
     {
@@ -142,7 +112,7 @@
       "source": "Government.se",
       "ministry": "Ministry for Foreign Affairs",
       "type": "Official Information",
-      "age_tag": "4 days old",
+      "age_tag": "6 days old",
       "tags": [
         "International",
         "Ministry for Foreign Affairs",
@@ -162,7 +132,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "7 days old",
+      "age_tag": "9 days old",
       "tags": [
         "Press release",
         "International",
@@ -184,7 +154,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "7 days old",
+      "age_tag": "9 days old",
       "tags": [
         "Press release",
         "International",
@@ -205,7 +175,7 @@
       "source": "Government.se",
       "ministry": "Ministry for Foreign Affairs",
       "type": "Official Information",
-      "age_tag": "7 days old",
+      "age_tag": "9 days old",
       "tags": [
         "Press release",
         "International",
@@ -227,7 +197,7 @@
       "source": "Riksbanken",
       "ministry": "Central Bank",
       "type": "Official Information",
-      "age_tag": "11 days old",
+      "age_tag": "13 days old",
       "tags": []
     }
   ]
