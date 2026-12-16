@@ -1,25 +1,76 @@
 {
-  "generated_at": "2026-12-14T00:04:11.864163+01:00",
-  "date": "2026-12-14",
-  "item_count": 10,
+  "generated_at": "2026-12-16T04:08:35.194276+01:00",
+  "date": "2026-12-16",
+  "item_count": 12,
   "items": [
     {
-      "id": 0,
-      "title": "Namn och Nytt: Kaffeshot och moster Bojan",
-      "summary": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
-      "title_original": "Namn och Nytt: Kaffeshot och moster Bojan",
-      "summary_original": "Här är dagens Namn och Nytt. En klassisk avdelning i DN – varje dag sedan 1909. Nuförtiden med kåserier, serier och läsarnas bidrag.",
-      "link": "https://www.dn.se/kultur/namn-och-nytt-kaffeshot-och-moster-bojan/",
-      "date_display": "2026-12-13",
-      "date_iso": "2026-12-13T23:00:00+00:00",
-      "source": "Dagens Nyheter (DN)",
+      "id": 5,
+      "title": "”Ska jag berätta varför jag bedrog deras mor?”",
+      "summary": "Ett berusat samlag ledde till 18 års äktenskap. ”Ska jag låta barnen leva i tron att deras föräldrar…",
+      "title_original": "”Ska jag berätta varför jag bedrog deras mor?”",
+      "summary_original": "Ett berusat samlag ledde till 18 års äktenskap. ”Ska jag låta barnen leva i tron att deras föräldrar…",
+      "link": "https://www.svd.se/a/4E14y6/ska-jag-beratta-varfor-jag-bedrog-deras-mor?utm_medium=rss",
+      "date_display": "2026-12-15",
+      "date_iso": "2026-12-15T23:15:00+00:00",
+      "source": "Svenska Dagbladet (SvD)",
       "ministry": "General News",
       "type": "News",
       "age_tag": "today",
       "tags": []
     },
     {
-      "id": 163,
+      "id": 6,
+      "title": "Trump: Zelenskyj vill inte ha avtal",
+      "summary": "USA:s president Donald Trump höll presskonferens efter att G20-toppmötet avslutats.",
+      "title_original": "Trump: Zelenskyj vill inte ha avtal",
+      "summary_original": "USA:s president Donald Trump höll presskonferens efter att G20-toppmötet avslutats.",
+      "link": "https://www.svd.se/a/g30Eba/trump-zelenskyj-vill-inte-ha-avtal?utm_medium=rss",
+      "date_display": "2026-12-15",
+      "date_iso": "2026-12-15T23:13:13+00:00",
+      "source": "Svenska Dagbladet (SvD)",
+      "ministry": "General News",
+      "type": "News",
+      "age_tag": "today",
+      "tags": []
+    },
+    {
+      "id": 7,
+      "title": "Klarna i miljonförlikning – anklagas ha vilselett",
+      "summary": "Den svenska betaltjänsten Klarna har gått med på att betala drygt 168 miljoner kronor i en…",
+      "title_original": "Klarna i miljonförlikning – anklagas ha vilselett",
+      "summary_original": "Den svenska betaltjänsten Klarna har gått med på att betala drygt 168 miljoner kronor i en…",
+      "link": "https://www.svd.se/a/EbwQ7G/klarna-i-miljonforlikning-i-usa?utm_medium=rss",
+      "date_display": "2026-12-15",
+      "date_iso": "2026-12-15T23:11:15+00:00",
+      "source": "Svenska Dagbladet (SvD)",
+      "ministry": "General News",
+      "type": "News",
+      "age_tag": "today",
+      "tags": []
+    },
+    {
+      "id": 158,
+      "title": "Ebba Busch takes part in EU Foreign Affairs Council in Brussels",
+      "summary": "On Monday 14 December, Minister for Foreign Affairs Ebba Busch is taking part in the EU Foreign Affairs Council in Brussels. Russia’s aggression against Ukraine and the situation in the Middle East are on the agenda.",
+      "title_original": "Ebba Busch takes part in EU Foreign Affairs Council in Brussels",
+      "summary_original": "On Monday 14 December, Minister for Foreign Affairs Ebba Busch is taking part in the EU Foreign Affairs Council in Brussels. Russia’s aggression against Ukraine and the situation in the Middle East are on the agenda.",
+      "link": "https://www.government.se/press-releases/2026/12/ebba-busch-takes-part-in-eu-foreign-affairs-council-in-brussels/",
+      "date_display": "2026-12-14",
+      "date_iso": "2026-12-14T10:41:39+00:00",
+      "source": "Government.se",
+      "ministry": "Ministry for Foreign Affairs",
+      "type": "Official Information",
+      "age_tag": "1 day old",
+      "tags": [
+        "Press release",
+        "EU",
+        "Ministry for Foreign Affairs",
+        "Foreign and security policy",
+        "Ebba Busch"
+      ]
+    },
+    {
+      "id": 182,
       "title": "Ebba Busch receives Jordan’s Minister of Foreign Affairs",
       "summary": "Today, 11 December, Minister for Foreign Affairs Ebba Busch is receiving Jordan’s Minister of Foreign Affairs and Expatriates Ayman Safadi to discuss developments in the Middle East.",
       "title_original": "Ebba Busch receives Jordan’s Minister of Foreign Affairs",
@@ -30,7 +81,7 @@
       "source": "Government.se",
       "ministry": "Ministry for Foreign Affairs",
       "type": "Official Information",
-      "age_tag": "2 days old",
+      "age_tag": "4 days old",
       "tags": [
         "Press release",
         "International",
@@ -40,7 +91,7 @@
       ]
     },
     {
-      "id": 177,
+      "id": 191,
       "title": "SEK 15 million to strengthen UN peacekeeping missions",
       "summary": "The Government has instructed the Swedish Armed Forces to contribute SEK 15 million to projects in 2027 with the aim of strengthening, streamlining and modernising UN peacekeeping missions.",
       "title_original": "SEK 15 million to strengthen UN peacekeeping missions",
@@ -51,7 +102,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "3 days old",
+      "age_tag": "5 days old",
       "tags": [
         "Press release",
         "International",
@@ -63,7 +114,7 @@
       ]
     },
     {
-      "id": 178,
+      "id": 192,
       "title": "Seven Swedish companies selected for NATO DIANA innovation programme",
       "summary": "On 10 December, it was announced that seven Swedish companies have been selected to participate in NATO’s Defence Innovation Accelerator for the North Atlantic (DIANA) in 2027.",
       "title_original": "Seven Swedish companies selected for NATO DIANA innovation programme",
@@ -74,7 +125,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "3 days old",
+      "age_tag": "5 days old",
       "tags": [
         "Press release",
         "International",
@@ -86,7 +137,7 @@
       ]
     },
     {
-      "id": 193,
+      "id": 194,
       "title": "Riksbankens företagsundersökning:  ”Vi ser en uppgång, men det är inte den där schvungen”",
       "summary": "Riksbankens företagsundersökning i november visar att storföretagen upplever konjunkturläget som stabilt sedan augusti, men de betonar att utvecklingen är på rätt väg. Företagen ser överlag positivt på den fortsatta utvecklingen och bedömer att den svenska ekonomin är stark, med motståndskraftiga företag och en relativt god köpkraft hos hushållen. Samtidigt finns ett kostnadstryck som behöver hanteras.",
       "title_original": "Riksbankens företagsundersökning:  ”Vi ser en uppgång, men det är inte den där schvungen”",
@@ -97,11 +148,11 @@
       "source": "Riksbanken",
       "ministry": "Central Bank",
       "type": "Official Information",
-      "age_tag": "5 days old",
+      "age_tag": "7 days old",
       "tags": []
     },
     {
-      "id": 194,
+      "id": 195,
       "title": "Joint Statement from the International Contact Group for the Great Lakes region (ICG)",
       "summary": "Belgium, Canada, Denmark, the European Union, France, Germany, the Netherlands, Sweden, Switzerland, the United Kingdom and the United States of America as members of the International Contact Group (ICG) for the Great Lakes region, chaired by France, issue the following statement on the situation in the Democratic Republic of the Congo.",
       "title_original": "Joint Statement from the International Contact Group for the Great Lakes region (ICG)",
@@ -112,7 +163,7 @@
       "source": "Government.se",
       "ministry": "Ministry for Foreign Affairs",
       "type": "Official Information",
-      "age_tag": "6 days old",
+      "age_tag": "8 days old",
       "tags": [
         "International",
         "Ministry for Foreign Affairs",
@@ -121,7 +172,7 @@
       ]
     },
     {
-      "id": 195,
+      "id": 196,
       "title": "Defence cooperation with France in focus as Minister for Defence Pål Jonson visits Paris",
       "summary": "On Tuesday 8 December, Minister for Defence Pål Jonson will visit Paris. During the visit, Mr Jonson will meet with France’s Minister of the Armed Forces and Veterans Affairs Catherine Vautrin.",
       "title_original": "Defence cooperation with France in focus as Minister for Defence Pål Jonson visits Paris",
@@ -132,7 +183,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "9 days old",
+      "age_tag": "11 days old",
       "tags": [
         "Press release",
         "International",
@@ -143,7 +194,7 @@
       ]
     },
     {
-      "id": 196,
+      "id": 197,
       "title": "Minister for Defence takes part in US defence conference",
       "summary": "Minister for Defence Pål Jonson is visiting the US on 4–5 December. During the visit, Mr Jonson is taking part in the Ronald Reagan Defense Forum near Los Angeles.",
       "title_original": "Minister for Defence takes part in US defence conference",
@@ -154,7 +205,7 @@
       "source": "Government.se",
       "ministry": "Ministry of Defence",
       "type": "Official Information",
-      "age_tag": "9 days old",
+      "age_tag": "11 days old",
       "tags": [
         "Press release",
         "International",
@@ -164,7 +215,7 @@
       ]
     },
     {
-      "id": 197,
+      "id": 198,
       "title": "Sweden announces SEK 354 million humanitarian support package",
       "summary": "Global humanitarian needs are at a historic high. Millions of people are being affected by war, conflicts, hunger and natural disasters, at the same time as funding for life-saving initiatives is decreasing. The Government is therefore presenting a new humanitarian support package of SEK 354 million to the United Nations World Food Programme (WFP), the United Nations Central Emergency Response Fund (CERF) and the Swedish Red Cross for initiatives in 2026.",
       "title_original": "Sweden announces SEK 354 million humanitarian support package",
@@ -175,7 +226,7 @@
       "source": "Government.se",
       "ministry": "Ministry for Foreign Affairs",
       "type": "Official Information",
-      "age_tag": "9 days old",
+      "age_tag": "11 days old",
       "tags": [
         "Press release",
         "International",
@@ -184,21 +235,6 @@
         "Sweden's support to Ukraine",
         "Benjamin Dousa"
       ]
-    },
-    {
-      "id": 198,
-      "title": "Förhöjda risker för den finansiella stabiliteten – viktigt att stärka motståndskraften och beredskapen",
-      "summary": "Geopolitisk oro, den snabba utvecklingen av avancerade AI-modeller och cyberhot, samt stigande och volatila långa marknadsräntor under året medför att riskerna för det finansiella systemet fortsatt är förhöjda. Den senaste tidens volatila utveckling på finansiella marknader med fokus på finansieringen av AI-utbyggnaden understryker också vikten av att beakta dessa risker. Även om det svenska finansiella systemet har goda förutsättningar att hantera störningar krävs ett fortsatt arbete för att stärka den digitala motståndskraften och den operativa beredskapen.",
-      "title_original": "Förhöjda risker för den finansiella stabiliteten – viktigt att stärka motståndskraften och beredskapen",
-      "summary_original": "Geopolitisk oro, den snabba utvecklingen av avancerade AI-modeller och cyberhot, samt stigande och volatila långa marknadsräntor under året medför att riskerna för det finansiella systemet fortsatt är förhöjda. Den senaste tidens volatila utveckling på finansiella marknader med fokus på finansieringen av AI-utbyggnaden understryker också vikten av att beakta dessa risker. Även om det svenska finansiella systemet har goda förutsättningar att hantera störningar krävs ett fortsatt arbete för att stärka den digitala motståndskraften och den operativa beredskapen.",
-      "link": "https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/forhojda-risker-for-den-finansiella-stabiliteten--viktigt-att-starka-motstandskraften-och-beredskapen/",
-      "date_display": "2026-11-30",
-      "date_iso": "2026-11-30T08:30:18+00:00",
-      "source": "Riksbanken",
-      "ministry": "Central Bank",
-      "type": "Official Information",
-      "age_tag": "13 days old",
-      "tags": []
     }
   ]
 }
